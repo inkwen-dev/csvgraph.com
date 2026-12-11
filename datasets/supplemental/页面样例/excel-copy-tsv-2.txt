@@ -1,0 +1,5 @@
+Category	Actual	Budget
+Ads	4200	4000
+Content	1800	2000
+Events	950	1200
+Tools	1100	900

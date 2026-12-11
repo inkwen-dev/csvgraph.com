@@ -1,0 +1,4211 @@
+[
+  {
+    "id": "boxplot",
+    "ref": "box-and-whisker",
+    "name": "Box plot",
+    "cn": "箱线图",
+    "manual": "08-箱线图.md",
+    "slug": "/box-plot-maker/",
+    "intro": "Compare medians, quartiles and outliers. Paste a table or open a CSV or Excel file.",
+    "heading": "Make a box plot from CSV or Excel",
+    "sample": "Group,Value\nClass A,8\nClass A,12\nClass A,16\nClass A,20\nClass A,25\nClass B,12\nClass B,17\nClass B,21\nClass B,25\nClass B,30\nClass C,10\nClass C,15\nClass C,20\nClass C,24\nClass C,29",
+    "groups": [
+      {
+        "heading": "DATA SOURCE",
+        "open": true,
+        "fields": [
+          {
+            "label": "Input mode",
+            "control": "select",
+            "default": "Raw observations",
+            "options": [
+              "Raw observations",
+              "Five-number summary"
+            ],
+            "id": "boxplot.1.always.1",
+            "meaning": "切换原始观测/预计算五数，两模式分别记忆映射",
+            "condition": "always"
+          },
+          {
+            "label": "X-Axis",
+            "control": "select",
+            "default": "Group",
+            "options": [
+              "Group",
+              "Value"
+            ],
+            "id": "boxplot.1.always.2",
+            "meaning": "分类/顺序列；Bubble中为数值X，Treemap中为叶标签",
+            "condition": "always"
+          },
+          {
+            "label": "Value",
+            "control": "select",
+            "default": "Value",
+            "options": [
+              "Value"
+            ],
+            "id": "boxplot.1.always.3",
+            "meaning": "绘制数值列",
+            "condition": "always"
+          },
+          {
+            "label": "Quartile method",
+            "control": "select",
+            "default": "Inclusive (Excel INC)",
+            "options": [
+              "Inclusive (Excel INC)",
+              "Exclusive (Excel EXC)"
+            ],
+            "id": "boxplot.1.always.4",
+            "meaning": "原始观测四分位算法，INC/EXC不得混用",
+            "condition": "always"
+          },
+          {
+            "label": "Color",
+            "control": "color",
+            "default": "#4E79A7",
+            "options": null,
+            "id": "boxplot.1.always.5",
+            "meaning": "组/系列/节点颜色，标签改名不改变源数据",
+            "condition": "always"
+          }
+        ],
+        "conditional": {
+          "Five-number summary": [
+            {
+              "label": "Min",
+              "control": "select",
+              "default": "Min",
+              "options": [
+                "Min"
+              ],
+              "id": "boxplot.1.five-number-summary.1",
+              "meaning": "五数输入中的下须值列，须≤Q1",
+              "condition": "Five-number summary"
+            },
+            {
+              "label": "q1",
+              "control": "select",
+              "default": "Q1",
+              "options": [
+                "Q1"
+              ],
+              "id": "boxplot.1.five-number-summary.2",
+              "meaning": "五数输入中的第一四分位数列，不重新计算",
+              "condition": "Five-number summary"
+            },
+            {
+              "label": "Median",
+              "control": "select",
+              "default": "Median",
+              "options": [
+                "Median"
+              ],
+              "id": "boxplot.1.five-number-summary.3",
+              "meaning": "五数输入中的中位数列",
+              "condition": "Five-number summary"
+            },
+            {
+              "label": "q3",
+              "control": "select",
+              "default": "Q3",
+              "options": [
+                "Q3"
+              ],
+              "id": "boxplot.1.five-number-summary.4",
+              "meaning": "五数输入中的第三四分位数列，不重新计算",
+              "condition": "Five-number summary"
+            },
+            {
+              "label": "Max",
+              "control": "select",
+              "default": "Max",
+              "options": [
+                "Max"
+              ],
+              "id": "boxplot.1.five-number-summary.5",
+              "meaning": "五数输入中的上须值列，须≥Q3",
+              "condition": "Five-number summary"
+            }
+          ]
+        }
+      },
+      {
+        "heading": "LABELS",
+        "open": false,
+        "fields": [
+          {
+            "label": "Color set",
+            "control": "select",
+            "default": "Default",
+            "options": [
+              "Default",
+              "Ocean",
+              "Warm",
+              "Mono"
+            ],
+            "meaning": "连续蓝色或发散色；负正跨0自动发散",
+            "condition": "always",
+            "id": "boxplot.2.always.1"
+          },
+          {
+            "label": "Class A",
+            "control": "text",
+            "default": "Class A",
+            "options": null,
+            "id": "boxplot.2.always.2",
+            "meaning": "分类显示名称；只改显示，不合并/重排原始数据",
+            "condition": "always"
+          },
+          {
+            "label": "Class B",
+            "control": "text",
+            "default": "Class B",
+            "options": null,
+            "id": "boxplot.2.always.3",
+            "meaning": "分类显示名称；只改显示，不合并/重排原始数据",
+            "condition": "always"
+          },
+          {
+            "label": "Color",
+            "control": "color",
+            "default": "#4E79A7",
+            "options": null,
+            "id": "boxplot.2.always.4",
+            "meaning": "组/系列/节点颜色，标签改名不改变源数据",
+            "condition": "always"
+          }
+        ]
+      },
+      {
+        "heading": "GENERAL",
+        "open": true,
+        "fields": [
+          {
+            "label": "Title",
+            "control": "text",
+            "default": "",
+            "options": null,
+            "id": "boxplot.3.always.1",
+            "meaning": "图内标题，空不显示；不是网页H1",
+            "condition": "always"
+          },
+          {
+            "label": "X-axis title",
+            "control": "text",
+            "default": "",
+            "options": null,
+            "id": "boxplot.3.always.2",
+            "meaning": "横轴标题，不修改源列名",
+            "condition": "always"
+          },
+          {
+            "label": "Y-axis title",
+            "control": "text",
+            "default": "",
+            "options": null,
+            "id": "boxplot.3.always.3",
+            "meaning": "纵轴标题，不修改源列名",
+            "condition": "always"
+          },
+          {
+            "label": "Background Color",
+            "control": "color",
+            "default": "#ffffff",
+            "options": null,
+            "id": "boxplot.3.always.4",
+            "meaning": "绘图背景；默认随亮暗主题，手动颜色优先",
+            "condition": "always"
+          },
+          {
+            "label": "Orientation",
+            "control": "select",
+            "default": "Vertical",
+            "options": [
+              "Vertical",
+              "Horizontal"
+            ],
+            "id": "boxplot.3.always.5",
+            "meaning": "垂直/水平，交换显示方向，不重排数据",
+            "condition": "always"
+          },
+          {
+            "label": "Logarithmic Graph",
+            "control": "checkbox",
+            "default": false,
+            "options": null,
+            "id": "boxplot.3.always.6",
+            "meaning": "对数显示；数轴只接受正值，Funnel宽度使用log1p并标识",
+            "condition": "always"
+          },
+          {
+            "label": "X-Axis Sort Order",
+            "control": "select",
+            "default": "Default",
+            "options": [
+              "Default",
+              "Ascending",
+              "Descending"
+            ],
+            "id": "boxplot.3.always.7",
+            "meaning": "默认保留行序，升/降按分类键稳定排序；不改变原表",
+            "condition": "always"
+          }
+        ]
+      },
+      {
+        "heading": "FONT SIZES",
+        "open": false,
+        "fields": [
+          {
+            "label": "Default size",
+            "control": "number",
+            "default": 12,
+            "options": [
+              8,
+              48,
+              1
+            ],
+            "id": "boxplot.4.always.1",
+            "meaning": "全图字号px，专属字号空时继承",
+            "condition": "always"
+          },
+          {
+            "label": "X-axis labels",
+            "control": "number",
+            "default": "",
+            "options": [
+              8,
+              48,
+              1
+            ],
+            "id": "boxplot.4.always.2",
+            "meaning": "X轴标签字号px，空继承",
+            "condition": "always"
+          },
+          {
+            "label": "Y-axis labels",
+            "control": "number",
+            "default": "",
+            "options": [
+              8,
+              48,
+              1
+            ],
+            "id": "boxplot.4.always.3",
+            "meaning": "Y轴标签字号px，空继承",
+            "condition": "always"
+          }
+        ]
+      },
+      {
+        "heading": "AXES & GRID",
+        "open": false,
+        "fields": [
+          {
+            "label": "Y-Axis Range: Min",
+            "control": "number",
+            "default": "",
+            "options": null,
+            "id": "boxplot.5.always.1",
+            "meaning": "数值轴下界，空自动",
+            "condition": "always"
+          },
+          {
+            "label": "Y-Axis Range: Max",
+            "control": "number",
+            "default": "",
+            "options": null,
+            "id": "boxplot.5.always.2",
+            "meaning": "数值轴上界，空自动",
+            "condition": "always"
+          },
+          {
+            "label": "Show X-Axis Labels",
+            "control": "checkbox",
+            "default": true,
+            "options": null,
+            "id": "boxplot.5.always.3",
+            "meaning": "显示分类/X刻度文字",
+            "condition": "always"
+          },
+          {
+            "label": "Show X-Axis Grid Lines",
+            "control": "checkbox",
+            "default": false,
+            "options": null,
+            "id": "boxplot.5.always.4",
+            "meaning": "显示X网格",
+            "condition": "always"
+          },
+          {
+            "label": "Show Y-Axis Labels",
+            "control": "checkbox",
+            "default": true,
+            "options": null,
+            "id": "boxplot.5.always.5",
+            "meaning": "显示数值/Y刻度文字",
+            "condition": "always"
+          },
+          {
+            "label": "Show Y-Axis Grid Lines",
+            "control": "checkbox",
+            "default": true,
+            "options": null,
+            "id": "boxplot.5.always.6",
+            "meaning": "显示Y网格",
+            "condition": "always"
+          }
+        ]
+      },
+      {
+        "heading": "TREND LINE",
+        "open": false,
+        "fields": [
+          {
+            "label": "Trend Line",
+            "control": "checkbox",
+            "default": false,
+            "options": null,
+            "id": "boxplot.6.always.1",
+            "meaning": "启用拟合/统计参考线；Box对中位数拟合，Area逐系列拟合",
+            "condition": "always"
+          }
+        ],
+        "enabledBy": "Trend Line",
+        "conditional": {
+          "Trend Line = on": [
+            {
+              "label": "Type",
+              "control": "select",
+              "default": "Linear",
+              "options": [
+                "Linear",
+                "Exponential",
+                "Logarithmic",
+                "Power",
+                "Polynomial (2)",
+                "Mean",
+                "Median",
+                "Minimum",
+                "Maximum"
+              ],
+              "id": "boxplot.6.trend-line-on.1",
+              "meaning": "趋势算法；复用既有9种，按有效数值和算法定义域校验",
+              "condition": "Trend Line = on"
+            }
+          ]
+        }
+      },
+      {
+        "heading": "NUMBER FORMATTING",
+        "open": false,
+        "fields": [
+          {
+            "label": "Abbreviate large numbers",
+            "control": "checkbox",
+            "default": false,
+            "options": null,
+            "id": "boxplot.7.always.1",
+            "meaning": "K/M/B简写，仅改变显示，不改变值",
+            "condition": "always"
+          },
+          {
+            "label": "Precision",
+            "control": "select",
+            "default": "Default",
+            "options": [
+              "Default",
+              "1",
+              "0.1",
+              "0.01",
+              "0.001",
+              "0.0001",
+              "0.00001",
+              "0.000001"
+            ],
+            "id": "boxplot.7.always.2",
+            "meaning": "显示精度，1表示整数、0.1一位小数；空/Default继承",
+            "condition": "always"
+          },
+          {
+            "label": "Comma separator",
+            "control": "checkbox",
+            "default": true,
+            "options": null,
+            "id": "boxplot.7.always.3",
+            "meaning": "千分组开关；小数分隔选逗号时千分组改点",
+            "condition": "always"
+          },
+          {
+            "label": "Decimal separator",
+            "control": "select",
+            "default": ". (decimal point)",
+            "options": [
+              ". (decimal point)",
+              ", (comma)"
+            ],
+            "id": "boxplot.7.always.4",
+            "meaning": "小数点/逗号，作用于显示而非CSV分隔符",
+            "condition": "always"
+          },
+          {
+            "label": "Prefix",
+            "control": "text",
+            "default": "",
+            "options": null,
+            "id": "boxplot.7.always.5",
+            "meaning": "数值前缀，不参与计算",
+            "condition": "always"
+          },
+          {
+            "label": "Postfix",
+            "control": "text",
+            "default": "",
+            "options": null,
+            "id": "boxplot.7.always.6",
+            "meaning": "数值后缀，不参与计算",
+            "condition": "always"
+          },
+          {
+            "label": "Use source number format",
+            "control": "checkbox",
+            "default": false,
+            "options": null,
+            "id": "boxplot.7.always.7",
+            "meaning": "使用Excel单元格源格式；CSV无格式元数据则禁用并说明",
+            "condition": "always"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "radar",
+    "ref": "radar",
+    "name": "Radar chart",
+    "cn": "雷达图",
+    "manual": "09-雷达图.md",
+    "slug": "/radar-chart-maker/",
+    "intro": "Compare series across shared measures. Paste a table or open a CSV or Excel file.",
+    "heading": "Make a radar chart from CSV or Excel",
+    "sample": "Metric,Product A,Product B\nQuality,85,72\nSpeed,74,90\nSupport,92,70\nValue,80,88\nEase of use,88,82",
+    "groups": [
+      {
+        "heading": "DATA SOURCE",
+        "open": true,
+        "fields": [
+          {
+            "label": "Theta",
+            "control": "select",
+            "default": "Metric",
+            "options": [
+              "Metric"
+            ],
+            "id": "radar.1.always.1",
+            "meaning": "雷达指标列，顺序等于表格行序",
+            "condition": "always"
+          },
+          {
+            "label": "Radius",
+            "control": "select",
+            "default": "Product A",
+            "options": [
+              "Product A",
+              "Product B"
+            ],
+            "id": "radar.1.always.2",
+            "meaning": "雷达数值系列；Bubble中为点半径px",
+            "condition": "always"
+          },
+          {
+            "label": "Tooltip Label",
+            "control": "text",
+            "default": "Product A",
+            "options": null,
+            "id": "radar.1.always.3",
+            "meaning": "该系列在提示中的显示名，不是另一个数值源",
+            "condition": "always"
+          },
+          {
+            "label": "Value Labels",
+            "control": "checkbox",
+            "default": false,
+            "options": null,
+            "id": "radar.1.always.4",
+            "meaning": "该系列是否显示值，覆盖全图值标签开关",
+            "condition": "always"
+          },
+          {
+            "label": "Precision",
+            "control": "select",
+            "default": "Default",
+            "options": [
+              "Default",
+              "1",
+              "0.1",
+              "0.01",
+              "0.001",
+              "0.0001",
+              "0.00001",
+              "0.000001"
+            ],
+            "id": "radar.1.always.5",
+            "meaning": "显示精度，1表示整数、0.1一位小数；空/Default继承",
+            "condition": "always"
+          },
+          {
+            "label": "+ Radius",
+            "control": "button",
+            "default": "",
+            "options": null,
+            "id": "radar.1.always.6",
+            "meaning": "添加独立雷达数值系列，重复映射禁止",
+            "condition": "always"
+          }
+        ],
+        "conditional": {
+          "+ Radius": [
+            {
+              "label": "Radius 2",
+              "control": "select",
+              "default": "Product B",
+              "options": [
+                "Product B"
+              ],
+              "id": "radar.1.radius.1",
+              "meaning": "新增雷达数值系列，与首系列共享指标和范围",
+              "condition": "+ Radius"
+            },
+            {
+              "label": "Tooltip Label 2",
+              "control": "text",
+              "default": "Product B",
+              "options": null,
+              "id": "radar.1.radius.2",
+              "meaning": "新增系列的提示显示名",
+              "condition": "+ Radius"
+            },
+            {
+              "label": "Value Labels 2",
+              "control": "checkbox",
+              "default": false,
+              "options": null,
+              "id": "radar.1.radius.3",
+              "meaning": "新增系列的值标签覆盖",
+              "condition": "+ Radius"
+            },
+            {
+              "label": "Precision 2",
+              "control": "select",
+              "default": "Default",
+              "options": [
+                "Default",
+                "1",
+                "0.1",
+                "0.01",
+                "0.001",
+                "0.0001",
+                "0.00001",
+                "0.000001"
+              ],
+              "id": "radar.1.radius.4",
+              "meaning": "继承相应轴/系列的格式与数值显示规则",
+              "condition": "+ Radius"
+            }
+          ]
+        }
+      },
+      {
+        "heading": "LABELS",
+        "open": false,
+        "fields": [
+          {
+            "label": "Color set",
+            "control": "select",
+            "default": "Default",
+            "options": [
+              "Default",
+              "Ocean",
+              "Warm",
+              "Mono"
+            ],
+            "meaning": "连续蓝色或发散色；负正跨0自动发散",
+            "condition": "always",
+            "id": "radar.2.always.1"
+          },
+          {
+            "label": "Quality",
+            "control": "text",
+            "default": "Quality",
+            "options": null,
+            "id": "radar.2.always.2",
+            "meaning": "分类显示名称；只改显示，不合并/重排原始数据",
+            "condition": "always"
+          },
+          {
+            "label": "Speed",
+            "control": "text",
+            "default": "Speed",
+            "options": null,
+            "id": "radar.2.always.3",
+            "meaning": "分类显示名称；只改显示，不合并/重排原始数据",
+            "condition": "always"
+          },
+          {
+            "label": "Color",
+            "control": "color",
+            "default": "#4E79A7",
+            "options": null,
+            "id": "radar.2.always.4",
+            "meaning": "组/系列/节点颜色，标签改名不改变源数据",
+            "condition": "always"
+          }
+        ]
+      },
+      {
+        "heading": "GENERAL",
+        "open": true,
+        "fields": [
+          {
+            "label": "Title",
+            "control": "text",
+            "default": "",
+            "options": null,
+            "id": "radar.3.always.1",
+            "meaning": "图内标题，空不显示；不是网页H1",
+            "condition": "always"
+          },
+          {
+            "label": "Background Color",
+            "control": "color",
+            "default": "#ffffff",
+            "options": null,
+            "id": "radar.3.always.2",
+            "meaning": "绘图背景；默认随亮暗主题，手动颜色优先",
+            "condition": "always"
+          }
+        ]
+      },
+      {
+        "heading": "LEGEND",
+        "open": false,
+        "fields": [
+          {
+            "label": "Show Legend",
+            "control": "checkbox",
+            "default": true,
+            "options": null,
+            "id": "radar.4.always.1",
+            "meaning": "图例显示，关闭不隐藏对应数据",
+            "condition": "always"
+          },
+          {
+            "label": "Position",
+            "control": "select",
+            "default": "Top",
+            "options": [
+              "Top",
+              "Bottom",
+              "Left",
+              "Right"
+            ],
+            "id": "radar.4.always.2",
+            "meaning": "图例上/下/左/右，继承已有能力",
+            "condition": "always"
+          },
+          {
+            "label": "Show Summary Section",
+            "control": "checkbox",
+            "default": false,
+            "options": null,
+            "id": "radar.4.always.3",
+            "meaning": "绘图区外列出有效分类/系列汇总；不导入额外数据",
+            "condition": "always"
+          }
+        ]
+      },
+      {
+        "heading": "VALUE LABELS",
+        "open": false,
+        "fields": [
+          {
+            "label": "Show values on Graph",
+            "control": "checkbox",
+            "default": false,
+            "options": null,
+            "id": "radar.5.always.1",
+            "meaning": "全图值标签；系列显式设置覆盖它",
+            "condition": "always"
+          }
+        ],
+        "enabledBy": "Show values on Graph",
+        "conditional": {
+          "Show values on Graph = on": [
+            {
+              "label": "Show as Percentage",
+              "control": "checkbox",
+              "default": false,
+              "options": null,
+              "id": "radar.5.show-values-on-graph-on.1",
+              "meaning": "以有效值合计为分母显示占比；不是归一化坐标",
+              "condition": "Show values on Graph = on"
+            }
+          ]
+        }
+      },
+      {
+        "heading": "FONT SIZES",
+        "open": false,
+        "fields": [
+          {
+            "label": "Default size",
+            "control": "number",
+            "default": 12,
+            "options": [
+              8,
+              48,
+              1
+            ],
+            "id": "radar.6.always.1",
+            "meaning": "全图字号px，专属字号空时继承",
+            "condition": "always"
+          },
+          {
+            "label": "Point labels",
+            "control": "number",
+            "default": "",
+            "options": [
+              8,
+              48,
+              1
+            ],
+            "id": "radar.6.always.2",
+            "meaning": "雷达指标文字字号px",
+            "condition": "always"
+          },
+          {
+            "label": "Scale labels",
+            "control": "number",
+            "default": "",
+            "options": [
+              8,
+              48,
+              1
+            ],
+            "id": "radar.6.always.3",
+            "meaning": "径向刻度字号px",
+            "condition": "always"
+          }
+        ]
+      },
+      {
+        "heading": "AXES & GRID",
+        "open": false,
+        "fields": [
+          {
+            "label": "Radius Range: Min",
+            "control": "number",
+            "default": 0,
+            "options": null,
+            "id": "radar.7.always.1",
+            "meaning": "数值边界，空自动；Min必须小于Max",
+            "condition": "always"
+          },
+          {
+            "label": "Radius Range: Max",
+            "control": "number",
+            "default": "",
+            "options": null,
+            "id": "radar.7.always.2",
+            "meaning": "数值边界，空自动；Min必须小于Max",
+            "condition": "always"
+          }
+        ]
+      },
+      {
+        "heading": "NUMBER FORMATTING",
+        "open": false,
+        "fields": [
+          {
+            "label": "Abbreviate large numbers",
+            "control": "checkbox",
+            "default": false,
+            "options": null,
+            "id": "radar.8.always.1",
+            "meaning": "K/M/B简写，仅改变显示，不改变值",
+            "condition": "always"
+          },
+          {
+            "label": "Precision",
+            "control": "select",
+            "default": "Default",
+            "options": [
+              "Default",
+              "1",
+              "0.1",
+              "0.01",
+              "0.001",
+              "0.0001",
+              "0.00001",
+              "0.000001"
+            ],
+            "id": "radar.8.always.2",
+            "meaning": "显示精度，1表示整数、0.1一位小数；空/Default继承",
+            "condition": "always"
+          },
+          {
+            "label": "Comma separator",
+            "control": "checkbox",
+            "default": true,
+            "options": null,
+            "id": "radar.8.always.3",
+            "meaning": "千分组开关；小数分隔选逗号时千分组改点",
+            "condition": "always"
+          },
+          {
+            "label": "Decimal separator",
+            "control": "select",
+            "default": ". (decimal point)",
+            "options": [
+              ". (decimal point)",
+              ", (comma)"
+            ],
+            "id": "radar.8.always.4",
+            "meaning": "小数点/逗号，作用于显示而非CSV分隔符",
+            "condition": "always"
+          },
+          {
+            "label": "Prefix",
+            "control": "text",
+            "default": "",
+            "options": null,
+            "id": "radar.8.always.5",
+            "meaning": "数值前缀，不参与计算",
+            "condition": "always"
+          },
+          {
+            "label": "Postfix",
+            "control": "text",
+            "default": "",
+            "options": null,
+            "id": "radar.8.always.6",
+            "meaning": "数值后缀，不参与计算",
+            "condition": "always"
+          },
+          {
+            "label": "Use source number format",
+            "control": "checkbox",
+            "default": false,
+            "options": null,
+            "id": "radar.8.always.7",
+            "meaning": "使用Excel单元格源格式；CSV无格式元数据则禁用并说明",
+            "condition": "always"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bubble",
+    "ref": "scatter-bubble",
+    "name": "Bubble chart",
+    "cn": "气泡图",
+    "manual": "12-气泡图.md",
+    "slug": "/bubble-chart-maker/",
+    "intro": "Compare X, Y and bubble size. Paste a table or open a CSV or Excel file.",
+    "heading": "Make a bubble chart from CSV or Excel",
+    "sample": "Spend,Signups,Customers,Campaign\n1200,42,10,Search\n2500,76,25,Email\n4200,110,45,Social\n6500,150,70,Partners",
+    "groups": [
+      {
+        "heading": "DATA SOURCE",
+        "open": true,
+        "fields": [
+          {
+            "label": "X-Axis",
+            "control": "select",
+            "default": "Spend",
+            "options": [
+              "Spend",
+              "Signups"
+            ],
+            "id": "bubble.1.always.1",
+            "meaning": "分类/顺序列；Bubble中为数值X，Treemap中为叶标签",
+            "condition": "always"
+          },
+          {
+            "label": "Y-Axis",
+            "control": "select",
+            "default": "Signups",
+            "options": [
+              "Signups"
+            ],
+            "id": "bubble.1.always.2",
+            "meaning": "选中数值系列，顺序决定默认颜色和图例顺序",
+            "condition": "always"
+          },
+          {
+            "label": "Tooltip Label",
+            "control": "text",
+            "default": "Signups",
+            "options": null,
+            "id": "bubble.1.always.3",
+            "meaning": "该系列在提示中的显示名，不是另一个数值源",
+            "condition": "always"
+          },
+          {
+            "label": "+ Y-Axis",
+            "control": "button",
+            "default": "",
+            "options": null,
+            "id": "bubble.1.always.4",
+            "meaning": "添加独立Y系列，具有自己的覆盖设置",
+            "condition": "always"
+          },
+          {
+            "label": "Radius",
+            "control": "select",
+            "default": "Customers",
+            "options": [
+              "Customers"
+            ],
+            "id": "bubble.1.always.5",
+            "meaning": "雷达数值系列；Bubble中为点半径px",
+            "condition": "always"
+          },
+          {
+            "label": "Label (Optional)",
+            "control": "select",
+            "default": "Campaign",
+            "options": [
+              "None",
+              "Campaign"
+            ],
+            "id": "bubble.1.always.6",
+            "meaning": "Bubble每行点的可选标签",
+            "condition": "always"
+          }
+        ],
+        "conditional": {
+          "+ Y-Axis": [
+            {
+              "label": "Y-Axis 2",
+              "control": "select",
+              "default": "Other signups",
+              "options": [
+                "Other signups"
+              ],
+              "id": "bubble.1.y-axis.1",
+              "meaning": "新增Y系列，具有独立颜色与显示名",
+              "condition": "+ Y-Axis"
+            },
+            {
+              "label": "Tooltip Label 2",
+              "control": "text",
+              "default": "Other signups",
+              "options": null,
+              "id": "bubble.1.y-axis.2",
+              "meaning": "新增系列的提示显示名",
+              "condition": "+ Y-Axis"
+            }
+          ]
+        }
+      },
+      {
+        "heading": "LABELS & COLORS",
+        "open": false,
+        "fields": [
+          {
+            "label": "Color set",
+            "control": "select",
+            "default": "Default",
+            "options": [
+              "Default",
+              "Ocean",
+              "Warm",
+              "Mono"
+            ],
+            "meaning": "连续蓝色或发散色；负正跨0自动发散",
+            "condition": "always",
+            "id": "bubble.2.always.1"
+          },
+          {
+            "label": "Signups",
+            "control": "text",
+            "default": "Signups",
+            "options": null,
+            "id": "bubble.2.always.2",
+            "meaning": "分类显示名称；只改显示，不合并/重排原始数据",
+            "condition": "always"
+          },
+          {
+            "label": "Color",
+            "control": "color",
+            "default": "#4E79A7",
+            "options": null,
+            "id": "bubble.2.always.4",
+            "meaning": "组/系列/节点颜色，标签改名不改变源数据",
+            "condition": "always"
+          }
+        ],
+        "conditional": {
+          "two-y-series": [
+            {
+              "label": "Other signups",
+              "control": "text",
+              "default": "Other signups",
+              "options": null,
+              "id": "bubble.2.always.3",
+              "meaning": "增加第二个Y系列后才出现：通过该系列Tooltip Label修改系列显示名，不虚构类别维度",
+              "condition": "two-y-series"
+            }
+          ]
+        }
+      },
+      {
+        "heading": "GENERAL",
+        "open": true,
+        "fields": [
+          {
+            "label": "Title",
+            "control": "text",
+            "default": "",
+            "options": null,
+            "id": "bubble.3.always.1",
+            "meaning": "图内标题，空不显示；不是网页H1",
+            "condition": "always"
+          },
+          {
+            "label": "X-axis title",
+            "control": "text",
+            "default": "",
+            "options": null,
+            "id": "bubble.3.always.2",
+            "meaning": "横轴标题，不修改源列名",
+            "condition": "always"
+          },
+          {
+            "label": "Y-axis title",
+            "control": "text",
+            "default": "",
+            "options": null,
+            "id": "bubble.3.always.3",
+            "meaning": "纵轴标题，不修改源列名",
+            "condition": "always"
+          },
+          {
+            "label": "Background Color",
+            "control": "color",
+            "default": "#ffffff",
+            "options": null,
+            "id": "bubble.3.always.4",
+            "meaning": "绘图背景；默认随亮暗主题，手动颜色优先",
+            "condition": "always"
+          },
+          {
+            "label": "Logarithmic Graph",
+            "control": "checkbox",
+            "default": false,
+            "options": null,
+            "id": "bubble.3.always.5",
+            "meaning": "对数显示；数轴只接受正值，Funnel宽度使用log1p并标识",
+            "condition": "always"
+          }
+        ]
+      },
+      {
+        "heading": "LEGEND",
+        "open": false,
+        "fields": [
+          {
+            "label": "Show Legend",
+            "control": "checkbox",
+            "default": true,
+            "options": null,
+            "id": "bubble.4.always.1",
+            "meaning": "图例显示，关闭不隐藏对应数据",
+            "condition": "always"
+          },
+          {
+            "label": "Position",
+            "control": "select",
+            "default": "Top",
+            "options": [
+              "Top",
+              "Bottom",
+              "Left",
+              "Right"
+            ],
+            "id": "bubble.4.always.2",
+            "meaning": "图例上/下/左/右，继承已有能力",
+            "condition": "always"
+          }
+        ]
+      },
+      {
+        "heading": "FONT SIZES",
+        "open": false,
+        "fields": [
+          {
+            "label": "Default size",
+            "control": "number",
+            "default": 12,
+            "options": [
+              8,
+              48,
+              1
+            ],
+            "id": "bubble.5.always.1",
+            "meaning": "全图字号px，专属字号空时继承",
+            "condition": "always"
+          },
+          {
+            "label": "X-axis labels",
+            "control": "number",
+            "default": "",
+            "options": [
+              8,
+              48,
+              1
+            ],
+            "id": "bubble.5.always.2",
+            "meaning": "X轴标签字号px，空继承",
+            "condition": "always"
+          },
+          {
+            "label": "Y-axis labels",
+            "control": "number",
+            "default": "",
+            "options": [
+              8,
+              48,
+              1
+            ],
+            "id": "bubble.5.always.3",
+            "meaning": "Y轴标签字号px，空继承",
+            "condition": "always"
+          }
+        ]
+      },
+      {
+        "heading": "AXES & GRID",
+        "open": false,
+        "fields": [
+          {
+            "label": "Y-Axis Range: Min",
+            "control": "number",
+            "default": "",
+            "options": null,
+            "id": "bubble.6.always.1",
+            "meaning": "数值轴下界，空自动",
+            "condition": "always"
+          },
+          {
+            "label": "Y-Axis Range: Max",
+            "control": "number",
+            "default": "",
+            "options": null,
+            "id": "bubble.6.always.2",
+            "meaning": "数值轴上界，空自动",
+            "condition": "always"
+          },
+          {
+            "label": "Show X-Axis Labels",
+            "control": "checkbox",
+            "default": true,
+            "options": null,
+            "id": "bubble.6.always.3",
+            "meaning": "显示分类/X刻度文字",
+            "condition": "always"
+          },
+          {
+            "label": "Show X-Axis Grid Lines",
+            "control": "checkbox",
+            "default": false,
+            "options": null,
+            "id": "bubble.6.always.4",
+            "meaning": "显示X网格",
+            "condition": "always"
+          },
+          {
+            "label": "Show Y-Axis Labels",
+            "control": "checkbox",
+            "default": true,
+            "options": null,
+            "id": "bubble.6.always.5",
+            "meaning": "显示数值/Y刻度文字",
+            "condition": "always"
+          },
+          {
+            "label": "Show Y-Axis Grid Lines",
+            "control": "checkbox",
+            "default": true,
+            "options": null,
+            "id": "bubble.6.always.6",
+            "meaning": "显示Y网格",
+            "condition": "always"
+          }
+        ]
+      },
+      {
+        "heading": "NUMBER FORMATTING",
+        "open": false,
+        "fields": [
+          {
+            "label": "Abbreviate large numbers",
+            "control": "checkbox",
+            "default": false,
+            "options": null,
+            "id": "bubble.7.always.1",
+            "meaning": "K/M/B简写，仅改变显示，不改变值",
+            "condition": "always"
+          },
+          {
+            "label": "Precision",
+            "control": "select",
+            "default": "Default",
+            "options": [
+              "Default",
+              "1",
+              "0.1",
+              "0.01",
+              "0.001",
+              "0.0001",
+              "0.00001",
+              "0.000001"
+            ],
+            "id": "bubble.7.always.2",
+            "meaning": "显示精度，1表示整数、0.1一位小数；空/Default继承",
+            "condition": "always"
+          },
+          {
+            "label": "Comma separator",
+            "control": "checkbox",
+            "default": true,
+            "options": null,
+            "id": "bubble.7.always.3",
+            "meaning": "千分组开关；小数分隔选逗号时千分组改点",
+            "condition": "always"
+          },
+          {
+            "label": "Decimal separator",
+            "control": "select",
+            "default": ". (decimal point)",
+            "options": [
+              ". (decimal point)",
+              ", (comma)"
+            ],
+            "id": "bubble.7.always.4",
+            "meaning": "小数点/逗号，作用于显示而非CSV分隔符",
+            "condition": "always"
+          },
+          {
+            "label": "Prefix",
+            "control": "text",
+            "default": "",
+            "options": null,
+            "id": "bubble.7.always.5",
+            "meaning": "数值前缀，不参与计算",
+            "condition": "always"
+          },
+          {
+            "label": "Postfix",
+            "control": "text",
+            "default": "",
+            "options": null,
+            "id": "bubble.7.always.6",
+            "meaning": "数值后缀，不参与计算",
+            "condition": "always"
+          },
+          {
+            "label": "Use source number format",
+            "control": "checkbox",
+            "default": false,
+            "options": null,
+            "id": "bubble.7.always.7",
+            "meaning": "使用Excel单元格源格式；CSV无格式元数据则禁用并说明",
+            "condition": "always"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "doughnut",
+    "ref": "doughnut",
+    "name": "Doughnut chart",
+    "cn": "圆环图",
+    "manual": "13-圆环图.md",
+    "slug": "/donut-chart-maker/",
+    "intro": "Show shares with an optional center total. Paste a table or open a CSV or Excel file.",
+    "heading": "Make a doughnut chart from CSV or Excel",
+    "sample": "Channel,Visits\nSearch,50\nDirect,30\nEmail,12\nSocial,8",
+    "groups": [
+      {
+        "heading": "DATA SOURCE",
+        "open": true,
+        "fields": [
+          {
+            "label": "Label",
+            "control": "select",
+            "default": "Channel",
+            "options": [
+              "Channel"
+            ],
+            "id": "doughnut.1.always.1",
+            "meaning": "分类标签列",
+            "condition": "always"
+          },
+          {
+            "label": "Value",
+            "control": "select",
+            "default": "Visits",
+            "options": [
+              "Visits"
+            ],
+            "id": "doughnut.1.always.2",
+            "meaning": "绘制数值列",
+            "condition": "always"
+          },
+          {
+            "label": "Tooltip Label",
+            "control": "text",
+            "default": "Visits",
+            "options": null,
+            "id": "doughnut.1.always.3",
+            "meaning": "该系列在提示中的显示名，不是另一个数值源",
+            "condition": "always"
+          }
+        ]
+      },
+      {
+        "heading": "LABELS & COLORS",
+        "open": false,
+        "fields": [
+          {
+            "label": "Color set",
+            "control": "select",
+            "default": "Default",
+            "options": [
+              "Default",
+              "Ocean",
+              "Warm",
+              "Mono"
+            ],
+            "meaning": "连续蓝色或发散色；负正跨0自动发散",
+            "condition": "always",
+            "id": "doughnut.2.always.1"
+          },
+          {
+            "label": "Search",
+            "control": "text",
+            "default": "Search",
+            "options": null,
+            "id": "doughnut.2.always.2",
+            "meaning": "分类显示名称；只改显示，不合并/重排原始数据",
+            "condition": "always"
+          },
+          {
+            "label": "Direct",
+            "control": "text",
+            "default": "Direct",
+            "options": null,
+            "id": "doughnut.2.always.3",
+            "meaning": "分类显示名称；只改显示，不合并/重排原始数据",
+            "condition": "always"
+          },
+          {
+            "label": "Email",
+            "control": "text",
+            "default": "Email",
+            "options": null,
+            "id": "doughnut.2.always.4",
+            "meaning": "分类显示名称；只改显示，不合并/重排原始数据",
+            "condition": "always"
+          },
+          {
+            "label": "Social",
+            "control": "text",
+            "default": "Social",
+            "options": null,
+            "id": "doughnut.2.always.5",
+            "meaning": "分类显示名称；只改显示，不合并/重排原始数据",
+            "condition": "always"
+          },
+          {
+            "label": "Color",
+            "control": "color",
+            "default": "#4E79A7",
+            "options": null,
+            "id": "doughnut.2.always.6",
+            "meaning": "组/系列/节点颜色，标签改名不改变源数据",
+            "condition": "always"
+          }
+        ]
+      },
+      {
+        "heading": "GENERAL",
+        "open": true,
+        "fields": [
+          {
+            "label": "Title",
+            "control": "text",
+            "default": "",
+            "options": null,
+            "id": "doughnut.3.always.1",
+            "meaning": "图内标题，空不显示；不是网页H1",
+            "condition": "always"
+          },
+          {
+            "label": "Background Color",
+            "control": "color",
+            "default": "#ffffff",
+            "options": null,
+            "id": "doughnut.3.always.2",
+            "meaning": "绘图背景；默认随亮暗主题，手动颜色优先",
+            "condition": "always"
+          },
+          {
+            "label": "Show Total",
+            "control": "checkbox",
+            "default": true,
+            "options": null,
+            "id": "doughnut.3.always.3",
+            "meaning": "在圆环中心显示有效总值",
+            "condition": "always"
+          }
+        ]
+      },
+      {
+        "heading": "SLICES",
+        "open": true,
+        "fields": [
+          {
+            "label": "Inner radius",
+            "control": "range",
+            "default": 50,
+            "options": [
+              0,
+              90,
+              1
+            ],
+            "id": "doughnut.4.always.1",
+            "meaning": "内孔相对外半径百分比，不改变总值",
+            "condition": "always"
+          },
+          {
+            "label": "Start angle",
+            "control": "range",
+            "default": 0,
+            "options": [
+              0,
+              360,
+              5
+            ],
+            "id": "doughnut.4.always.2",
+            "meaning": "起始角度，0为12点顺时针；转成库坐标时适配",
+            "condition": "always"
+          },
+          {
+            "label": "Sweep",
+            "control": "range",
+            "default": 360,
+            "options": [
+              30,
+              360,
+              5
+            ],
+            "id": "doughnut.4.always.3",
+            "meaning": "总绘制角度，1–360°；值占比仍按原总数",
+            "condition": "always"
+          },
+          {
+            "label": "Slice spacing",
+            "control": "range",
+            "default": 0,
+            "options": [
+              0,
+              30,
+              1
+            ],
+            "id": "doughnut.4.always.4",
+            "meaning": "相邻切片空隙px",
+            "condition": "always"
+          },
+          {
+            "label": "Explode slices",
+            "control": "range",
+            "default": 0,
+            "options": [
+              0,
+              50,
+              1
+            ],
+            "id": "doughnut.4.always.5",
+            "meaning": "切片从中心外移px",
+            "condition": "always"
+          },
+          {
+            "label": "Corner radius",
+            "control": "range",
+            "default": 0,
+            "options": [
+              0,
+              40,
+              1
+            ],
+            "id": "doughnut.4.always.6",
+            "meaning": "切片圆角px",
+            "condition": "always"
+          },
+          {
+            "label": "Hover pop",
+            "control": "range",
+            "default": 20,
+            "options": [
+              0,
+              40,
+              1
+            ],
+            "id": "doughnut.4.always.7",
+            "meaning": "悬停时切片扩大量px；静态导出不含悬停态",
+            "condition": "always"
+          },
+          {
+            "label": "Border width",
+            "control": "number",
+            "default": 0,
+            "options": [
+              0,
+              20,
+              1
+            ],
+            "id": "doughnut.4.always.8",
+            "meaning": "切片/区域边线宽px",
+            "condition": "always"
+          }
+        ]
+      },
+      {
+        "heading": "LEGEND",
+        "open": false,
+        "fields": [
+          {
+            "label": "Show Legend",
+            "control": "checkbox",
+            "default": true,
+            "options": null,
+            "id": "doughnut.5.always.1",
+            "meaning": "图例显示，关闭不隐藏对应数据",
+            "condition": "always"
+          },
+          {
+            "label": "Position",
+            "control": "select",
+            "default": "Top",
+            "options": [
+              "Top",
+              "Bottom",
+              "Left",
+              "Right"
+            ],
+            "id": "doughnut.5.always.2",
+            "meaning": "图例上/下/左/右，继承已有能力",
+            "condition": "always"
+          },
+          {
+            "label": "Show Summary Section",
+            "control": "checkbox",
+            "default": false,
+            "options": null,
+            "id": "doughnut.5.always.3",
+            "meaning": "绘图区外列出有效分类/系列汇总；不导入额外数据",
+            "condition": "always"
+          }
+        ]
+      },
+      {
+        "heading": "VALUE LABELS",
+        "open": false,
+        "fields": [
+          {
+            "label": "Show values on Graph",
+            "control": "checkbox",
+            "default": false,
+            "options": null,
+            "id": "doughnut.6.always.1",
+            "meaning": "全图值标签；系列显式设置覆盖它",
+            "condition": "always"
+          }
+        ],
+        "enabledBy": "Show values on Graph",
+        "conditional": {
+          "Show values on Graph = on": [
+            {
+              "label": "Show as Percentage",
+              "control": "checkbox",
+              "default": false,
+              "options": null,
+              "id": "doughnut.6.show-values-on-graph-on.1",
+              "meaning": "以有效值合计为分母显示占比；不是归一化坐标",
+              "condition": "Show values on Graph = on"
+            },
+            {
+              "label": "Max Labels",
+              "control": "number",
+              "default": "",
+              "options": [
+                1,
+                2000,
+                1
+              ],
+              "id": "doughnut.6.show-values-on-graph-on.2",
+              "meaning": "最大值标签数量，空表示不设数量上限；冲突仍避让",
+              "condition": "Show values on Graph = on"
+            }
+          ]
+        }
+      },
+      {
+        "heading": "FONT SIZES",
+        "open": false,
+        "fields": [
+          {
+            "label": "Default size",
+            "control": "number",
+            "default": 12,
+            "options": [
+              8,
+              48,
+              1
+            ],
+            "id": "doughnut.7.always.1",
+            "meaning": "全图字号px，专属字号空时继承",
+            "condition": "always"
+          }
+        ]
+      },
+      {
+        "heading": "NUMBER FORMATTING",
+        "open": false,
+        "fields": [
+          {
+            "label": "Abbreviate large numbers",
+            "control": "checkbox",
+            "default": false,
+            "options": null,
+            "id": "doughnut.8.always.1",
+            "meaning": "K/M/B简写，仅改变显示，不改变值",
+            "condition": "always"
+          },
+          {
+            "label": "Precision",
+            "control": "select",
+            "default": "Default",
+            "options": [
+              "Default",
+              "1",
+              "0.1",
+              "0.01",
+              "0.001",
+              "0.0001",
+              "0.00001",
+              "0.000001"
+            ],
+            "id": "doughnut.8.always.2",
+            "meaning": "显示精度，1表示整数、0.1一位小数；空/Default继承",
+            "condition": "always"
+          },
+          {
+            "label": "Comma separator",
+            "control": "checkbox",
+            "default": true,
+            "options": null,
+            "id": "doughnut.8.always.3",
+            "meaning": "千分组开关；小数分隔选逗号时千分组改点",
+            "condition": "always"
+          },
+          {
+            "label": "Decimal separator",
+            "control": "select",
+            "default": ". (decimal point)",
+            "options": [
+              ". (decimal point)",
+              ", (comma)"
+            ],
+            "id": "doughnut.8.always.4",
+            "meaning": "小数点/逗号，作用于显示而非CSV分隔符",
+            "condition": "always"
+          },
+          {
+            "label": "Prefix",
+            "control": "text",
+            "default": "",
+            "options": null,
+            "id": "doughnut.8.always.5",
+            "meaning": "数值前缀，不参与计算",
+            "condition": "always"
+          },
+          {
+            "label": "Postfix",
+            "control": "text",
+            "default": "",
+            "options": null,
+            "id": "doughnut.8.always.6",
+            "meaning": "数值后缀，不参与计算",
+            "condition": "always"
+          },
+          {
+            "label": "Use source number format",
+            "control": "checkbox",
+            "default": false,
+            "options": null,
+            "id": "doughnut.8.always.7",
+            "meaning": "使用Excel单元格源格式；CSV无格式元数据则禁用并说明",
+            "condition": "always"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "area",
+    "ref": "area",
+    "name": "Area chart",
+    "cn": "面积图",
+    "manual": "14-面积图.md",
+    "slug": "/area-chart-maker/",
+    "intro": "Show change and magnitude over ordered rows. Paste a table or open a CSV or Excel file.",
+    "heading": "Make a area chart from CSV or Excel",
+    "sample": "Month,Online,Retail\nJan,25,15\nFeb,38,22\nMar,34,20\nApr,52,31\nMay,65,40",
+    "groups": [
+      {
+        "heading": "DATA SOURCE",
+        "open": true,
+        "fields": [
+          {
+            "label": "X-Axis",
+            "control": "select",
+            "default": "Month",
+            "options": [
+              "Month"
+            ],
+            "id": "area.1.always.1",
+            "meaning": "分类/顺序列；Bubble中为数值X，Treemap中为叶标签",
+            "condition": "always"
+          },
+          {
+            "label": "Secondary X-Axis (Optional)",
+            "control": "select",
+            "default": "None",
+            "options": [
+              "None"
+            ],
+            "id": "area.1.always.2",
+            "meaning": "第二级分类/父级列，不是第二根数值轴",
+            "condition": "always"
+          },
+          {
+            "label": "Y-Axis",
+            "control": "select",
+            "default": "Online",
+            "options": [
+              "Online",
+              "Retail"
+            ],
+            "id": "area.1.always.3",
+            "meaning": "选中数值系列，顺序决定默认颜色和图例顺序",
+            "condition": "always"
+          },
+          {
+            "label": "Y-axis Position",
+            "control": "select",
+            "default": "Left",
+            "options": [
+              "Left",
+              "Right"
+            ],
+            "id": "area.1.always.4",
+            "meaning": "该系列使用Left或Right轴；Right触发独立轴范围和格式",
+            "condition": "always"
+          },
+          {
+            "label": "Tooltip Label",
+            "control": "text",
+            "default": "Online",
+            "options": null,
+            "id": "area.1.always.5",
+            "meaning": "该系列在提示中的显示名，不是另一个数值源",
+            "condition": "always"
+          },
+          {
+            "label": "Tooltip",
+            "control": "checkbox",
+            "default": true,
+            "options": null,
+            "id": "area.1.always.6",
+            "meaning": "该系列是否加入提示",
+            "condition": "always"
+          },
+          {
+            "label": "Value Labels",
+            "control": "checkbox",
+            "default": false,
+            "options": null,
+            "id": "area.1.always.7",
+            "meaning": "该系列是否显示值，覆盖全图值标签开关",
+            "condition": "always"
+          },
+          {
+            "label": "Precision",
+            "control": "select",
+            "default": "Default",
+            "options": [
+              "Default",
+              "1",
+              "0.1",
+              "0.01",
+              "0.001",
+              "0.0001",
+              "0.00001",
+              "0.000001"
+            ],
+            "id": "area.1.always.8",
+            "meaning": "显示精度，1表示整数、0.1一位小数；空/Default继承",
+            "condition": "always"
+          },
+          {
+            "label": "Prefix",
+            "control": "text",
+            "default": "",
+            "options": null,
+            "id": "area.1.always.9",
+            "meaning": "数值前缀，不参与计算",
+            "condition": "always"
+          },
+          {
+            "label": "Postfix",
+            "control": "text",
+            "default": "",
+            "options": null,
+            "id": "area.1.always.10",
+            "meaning": "数值后缀，不参与计算",
+            "condition": "always"
+          },
+          {
+            "label": "Line Style",
+            "control": "select",
+            "default": "Solid",
+            "options": [
+              "Solid",
+              "Dashed",
+              "Dotted"
+            ],
+            "id": "area.1.always.11",
+            "meaning": "系列线型覆盖，空继承全图",
+            "condition": "always"
+          },
+          {
+            "label": "Line Width",
+            "control": "number",
+            "default": "",
+            "options": [
+              1,
+              10,
+              1
+            ],
+            "id": "area.1.always.12",
+            "meaning": "系列线宽覆盖，空继承全图",
+            "condition": "always"
+          },
+          {
+            "label": "Show Points",
+            "control": "select",
+            "default": "Default",
+            "options": [
+              "Default",
+              "Show",
+              "Hide"
+            ],
+            "id": "area.1.always.13",
+            "meaning": "默认继承全图Show Points（关闭），可为此系列显式显示或隐藏",
+            "condition": "always"
+          },
+          {
+            "label": "+ Y-Axis",
+            "control": "button",
+            "default": "",
+            "options": null,
+            "id": "area.1.always.14",
+            "meaning": "添加独立Y系列，具有自己的覆盖设置",
+            "condition": "always"
+          }
+        ],
+        "conditional": {
+          "Show Points": [
+            {
+              "label": "Point Size",
+              "control": "number",
+              "default": 4,
+              "options": [
+                1,
+                20,
+                1
+              ],
+              "id": "area.1.show-points.1",
+              "meaning": "系列点直径px，覆盖全图默认",
+              "condition": "Show Points"
+            }
+          ]
+        }
+      },
+      {
+        "heading": "LABELS",
+        "open": false,
+        "fields": [
+          {
+            "label": "Color set",
+            "control": "select",
+            "default": "Default",
+            "options": [
+              "Default",
+              "Ocean",
+              "Warm",
+              "Mono"
+            ],
+            "meaning": "连续蓝色或发散色；负正跨0自动发散",
+            "condition": "always",
+            "id": "area.2.always.1"
+          },
+          {
+            "label": "Jan",
+            "control": "text",
+            "default": "Jan",
+            "options": null,
+            "id": "area.2.always.2",
+            "meaning": "重命名类别显示，不改变输入月份或系列身份",
+            "condition": "always"
+          },
+          {
+            "label": "Feb",
+            "control": "text",
+            "default": "Feb",
+            "options": null,
+            "id": "area.2.always.3",
+            "meaning": "重命名类别显示，不改变输入月份或系列身份",
+            "condition": "always"
+          },
+          {
+            "label": "Color",
+            "control": "color",
+            "default": "#4E79A7",
+            "options": null,
+            "id": "area.2.always.4",
+            "meaning": "组/系列/节点颜色，标签改名不改变源数据",
+            "condition": "always"
+          }
+        ]
+      },
+      {
+        "heading": "GENERAL",
+        "open": true,
+        "fields": [
+          {
+            "label": "Title",
+            "control": "text",
+            "default": "",
+            "options": null,
+            "id": "area.3.always.1",
+            "meaning": "图内标题，空不显示；不是网页H1",
+            "condition": "always"
+          },
+          {
+            "label": "X-axis title",
+            "control": "text",
+            "default": "",
+            "options": null,
+            "id": "area.3.always.2",
+            "meaning": "横轴标题，不修改源列名",
+            "condition": "always"
+          },
+          {
+            "label": "Y-axis title",
+            "control": "text",
+            "default": "",
+            "options": null,
+            "id": "area.3.always.3",
+            "meaning": "纵轴标题，不修改源列名",
+            "condition": "always"
+          },
+          {
+            "label": "Background Color",
+            "control": "color",
+            "default": "#ffffff",
+            "options": null,
+            "id": "area.3.always.4",
+            "meaning": "绘图背景；默认随亮暗主题，手动颜色优先",
+            "condition": "always"
+          }
+        ]
+      },
+      {
+        "heading": "AREA STYLE",
+        "open": false,
+        "fields": [
+          {
+            "label": "Smoothing",
+            "control": "range",
+            "default": 0.4,
+            "options": [
+              0,
+              0.5,
+              0.05
+            ],
+            "id": "area.4.always.1",
+            "meaning": "曲线平滑0–1，不能改变原始观测值",
+            "condition": "always"
+          },
+          {
+            "label": "Line width",
+            "control": "number",
+            "default": 2,
+            "options": [
+              1,
+              10,
+              1
+            ],
+            "id": "area.4.always.2",
+            "meaning": "全图边线宽px",
+            "condition": "always"
+          },
+          {
+            "label": "Line style",
+            "control": "select",
+            "default": "Solid",
+            "options": [
+              "Solid",
+              "Dashed",
+              "Dotted"
+            ],
+            "id": "area.4.always.3",
+            "meaning": "全图实/虚/点线",
+            "condition": "always"
+          },
+          {
+            "label": "Stepped",
+            "control": "checkbox",
+            "default": false,
+            "options": null,
+            "id": "area.4.always.4",
+            "meaning": "阶梯连接，不做平滑；开启时忽略平滑但保留设置值",
+            "condition": "always"
+          },
+          {
+            "label": "Show points",
+            "control": "checkbox",
+            "default": false,
+            "options": null,
+            "id": "area.4.always.5",
+            "meaning": "全图点标记开关",
+            "condition": "always"
+          },
+          {
+            "label": "Orientation",
+            "control": "select",
+            "default": "Vertical",
+            "options": [
+              "Vertical",
+              "Horizontal"
+            ],
+            "id": "area.4.always.6",
+            "meaning": "垂直/水平，交换显示方向，不重排数据",
+            "condition": "always"
+          }
+        ],
+        "conditional": {
+          "Show points = on": [
+            {
+              "label": "Point size",
+              "control": "number",
+              "default": 4,
+              "options": [
+                1,
+                20,
+                1
+              ],
+              "id": "area.4.show-points-on.1",
+              "meaning": "点直径px，仅显示点时生效",
+              "condition": "Show points = on"
+            }
+          ]
+        }
+      },
+      {
+        "heading": "LEGEND",
+        "open": false,
+        "fields": [
+          {
+            "label": "Show Legend",
+            "control": "checkbox",
+            "default": true,
+            "options": null,
+            "id": "area.5.always.1",
+            "meaning": "图例显示，关闭不隐藏对应数据",
+            "condition": "always"
+          },
+          {
+            "label": "Position",
+            "control": "select",
+            "default": "Top",
+            "options": [
+              "Top",
+              "Bottom",
+              "Left",
+              "Right"
+            ],
+            "id": "area.5.always.2",
+            "meaning": "图例上/下/左/右，继承已有能力",
+            "condition": "always"
+          },
+          {
+            "label": "Show Summary Section",
+            "control": "checkbox",
+            "default": false,
+            "options": null,
+            "id": "area.5.always.3",
+            "meaning": "绘图区外列出有效分类/系列汇总；不导入额外数据",
+            "condition": "always"
+          }
+        ]
+      },
+      {
+        "heading": "VALUE LABELS",
+        "open": false,
+        "fields": [
+          {
+            "label": "Show values on Graph",
+            "control": "checkbox",
+            "default": false,
+            "options": null,
+            "id": "area.6.always.1",
+            "meaning": "全图值标签；系列显式设置覆盖它",
+            "condition": "always"
+          }
+        ],
+        "enabledBy": "Show values on Graph"
+      },
+      {
+        "heading": "FONT SIZES",
+        "open": false,
+        "fields": [
+          {
+            "label": "Default size",
+            "control": "number",
+            "default": 12,
+            "options": [
+              8,
+              48,
+              1
+            ],
+            "id": "area.7.always.1",
+            "meaning": "全图字号px，专属字号空时继承",
+            "condition": "always"
+          },
+          {
+            "label": "X-axis labels",
+            "control": "number",
+            "default": "",
+            "options": [
+              8,
+              48,
+              1
+            ],
+            "id": "area.7.always.2",
+            "meaning": "X轴标签字号px，空继承",
+            "condition": "always"
+          },
+          {
+            "label": "Y-axis labels",
+            "control": "number",
+            "default": "",
+            "options": [
+              8,
+              48,
+              1
+            ],
+            "id": "area.7.always.3",
+            "meaning": "Y轴标签字号px，空继承",
+            "condition": "always"
+          }
+        ]
+      },
+      {
+        "heading": "AXES & GRID",
+        "open": false,
+        "fields": [
+          {
+            "label": "Start axis at zero",
+            "control": "checkbox",
+            "default": true,
+            "options": null,
+            "id": "area.8.always.1",
+            "meaning": "自动轴范围含0；显式范围优先",
+            "condition": "always"
+          },
+          {
+            "label": "X-Axis Sort Order",
+            "control": "select",
+            "default": "Default",
+            "options": [
+              "Default",
+              "Ascending",
+              "Descending"
+            ],
+            "id": "area.8.always.2",
+            "meaning": "默认保留行序，升/降按分类键稳定排序；不改变原表",
+            "condition": "always"
+          },
+          {
+            "label": "Logarithmic Graph",
+            "control": "checkbox",
+            "default": false,
+            "options": null,
+            "id": "area.8.always.3",
+            "meaning": "对数显示；数轴只接受正值，Funnel宽度使用log1p并标识",
+            "condition": "always"
+          },
+          {
+            "label": "Left Y-axis: Min",
+            "control": "number",
+            "default": "",
+            "options": null,
+            "id": "area.8.always.4",
+            "meaning": "数值边界，空自动；Min必须小于Max",
+            "condition": "always"
+          },
+          {
+            "label": "Left Y-axis: Max",
+            "control": "number",
+            "default": "",
+            "options": null,
+            "id": "area.8.always.5",
+            "meaning": "数值边界，空自动；Min必须小于Max",
+            "condition": "always"
+          },
+          {
+            "label": "Left Y-axis: Prefix",
+            "control": "text",
+            "default": "",
+            "options": null,
+            "id": "area.8.always.6",
+            "meaning": "继承相应轴/系列的格式与数值显示规则",
+            "condition": "always"
+          },
+          {
+            "label": "Left Y-axis: Postfix",
+            "control": "text",
+            "default": "",
+            "options": null,
+            "id": "area.8.always.7",
+            "meaning": "继承相应轴/系列的格式与数值显示规则",
+            "condition": "always"
+          },
+          {
+            "label": "Left Y-axis: Precision",
+            "control": "select",
+            "default": "Default",
+            "options": [
+              "Default",
+              "1",
+              "0.1",
+              "0.01",
+              "0.001",
+              "0.0001",
+              "0.00001",
+              "0.000001"
+            ],
+            "id": "area.8.always.8",
+            "meaning": "继承相应轴/系列的格式与数值显示规则",
+            "condition": "always"
+          },
+          {
+            "label": "Show X-Axis Labels",
+            "control": "checkbox",
+            "default": true,
+            "options": null,
+            "id": "area.8.always.9",
+            "meaning": "显示分类/X刻度文字",
+            "condition": "always"
+          },
+          {
+            "label": "Show X-Axis Grid Lines",
+            "control": "checkbox",
+            "default": false,
+            "options": null,
+            "id": "area.8.always.10",
+            "meaning": "显示X网格",
+            "condition": "always"
+          },
+          {
+            "label": "Show Y-Axis Labels",
+            "control": "checkbox",
+            "default": true,
+            "options": null,
+            "id": "area.8.always.11",
+            "meaning": "显示数值/Y刻度文字",
+            "condition": "always"
+          },
+          {
+            "label": "Show Y-Axis Grid Lines",
+            "control": "checkbox",
+            "default": true,
+            "options": null,
+            "id": "area.8.always.12",
+            "meaning": "显示Y网格",
+            "condition": "always"
+          },
+          {
+            "label": "X-Axis Label Angle",
+            "control": "select",
+            "default": "0°",
+            "options": [
+              "0°",
+              "Auto",
+              "30°",
+              "45°",
+              "60°",
+              "90°"
+            ],
+            "id": "area.8.always.13",
+            "meaning": "分类文字角度；Auto按可用空间避让",
+            "condition": "always"
+          },
+          {
+            "label": "Grid line style",
+            "control": "select",
+            "default": "Default",
+            "options": [
+              "Default",
+              "Dashed",
+              "Solid"
+            ],
+            "id": "area.8.always.14",
+            "meaning": "网格实/虚线",
+            "condition": "always"
+          },
+          {
+            "label": "Grid color",
+            "control": "color",
+            "default": "#d7e2dd",
+            "options": null,
+            "id": "area.8.always.15",
+            "meaning": "网格色，默认随主题",
+            "condition": "always"
+          }
+        ],
+        "conditional": {
+          "Any series uses Right Y-axis": [
+            {
+              "label": "Right Y-axis: Min",
+              "control": "number",
+              "default": "",
+              "options": null,
+              "id": "area.8.any-series-uses-right-y-axis.1",
+              "meaning": "数值边界，空自动；Min必须小于Max",
+              "condition": "Any series uses Right Y-axis"
+            },
+            {
+              "label": "Right Y-axis: Max",
+              "control": "number",
+              "default": "",
+              "options": null,
+              "id": "area.8.any-series-uses-right-y-axis.2",
+              "meaning": "数值边界，空自动；Min必须小于Max",
+              "condition": "Any series uses Right Y-axis"
+            },
+            {
+              "label": "Right Y-axis: Prefix",
+              "control": "text",
+              "default": "",
+              "options": null,
+              "id": "area.8.any-series-uses-right-y-axis.3",
+              "meaning": "继承相应轴/系列的格式与数值显示规则",
+              "condition": "Any series uses Right Y-axis"
+            },
+            {
+              "label": "Right Y-axis: Postfix",
+              "control": "text",
+              "default": "",
+              "options": null,
+              "id": "area.8.any-series-uses-right-y-axis.4",
+              "meaning": "继承相应轴/系列的格式与数值显示规则",
+              "condition": "Any series uses Right Y-axis"
+            },
+            {
+              "label": "Right Y-axis: Precision",
+              "control": "select",
+              "default": "Default",
+              "options": [
+                "Default",
+                "1",
+                "0.1",
+                "0.01",
+                "0.001",
+                "0.0001",
+                "0.00001",
+                "0.000001"
+              ],
+              "id": "area.8.any-series-uses-right-y-axis.5",
+              "meaning": "继承相应轴/系列的格式与数值显示规则",
+              "condition": "Any series uses Right Y-axis"
+            }
+          ]
+        }
+      },
+      {
+        "heading": "TREND LINE",
+        "open": false,
+        "fields": [
+          {
+            "label": "Trend Line",
+            "control": "checkbox",
+            "default": false,
+            "options": null,
+            "id": "area.9.always.1",
+            "meaning": "启用拟合/统计参考线；Box对中位数拟合，Area逐系列拟合",
+            "condition": "always"
+          }
+        ],
+        "enabledBy": "Trend Line",
+        "conditional": {
+          "Trend Line = on": [
+            {
+              "label": "Type",
+              "control": "select",
+              "default": "Linear",
+              "options": [
+                "Linear",
+                "Exponential",
+                "Logarithmic",
+                "Power",
+                "Polynomial (2)",
+                "Mean",
+                "Median",
+                "Minimum",
+                "Maximum"
+              ],
+              "id": "area.9.trend-line-on.1",
+              "meaning": "趋势算法；复用既有9种，按有效数值和算法定义域校验",
+              "condition": "Trend Line = on"
+            }
+          ]
+        }
+      },
+      {
+        "heading": "TIME FORMATTING",
+        "open": false,
+        "fields": [
+          {
+            "label": "Time Formatting",
+            "control": "select",
+            "default": "Original",
+            "options": [
+              "Original",
+              "DD MMM, YYYY",
+              "DD/MM/YYYY",
+              "MM/DD/YYYY",
+              "MMM YYYY",
+              "YYYY",
+              "Q1 YYYY",
+              "Weekday"
+            ],
+            "id": "area.10.always.1",
+            "meaning": "主X日期显示格式，原值始终保留，文本不误转日期",
+            "condition": "always"
+          },
+          {
+            "label": "Secondary time formatting",
+            "control": "select",
+            "default": "Original",
+            "options": [
+              "Original",
+              "MMM YYYY",
+              "YYYY"
+            ],
+            "id": "area.10.always.2",
+            "meaning": "第二级分类日期格式，仅绑定真实日期列时有效",
+            "condition": "always"
+          }
+        ]
+      },
+      {
+        "heading": "NUMBER FORMATTING",
+        "open": false,
+        "fields": [
+          {
+            "label": "Abbreviate large numbers",
+            "control": "checkbox",
+            "default": false,
+            "options": null,
+            "id": "area.11.always.1",
+            "meaning": "K/M/B简写，仅改变显示，不改变值",
+            "condition": "always"
+          },
+          {
+            "label": "Precision",
+            "control": "select",
+            "default": "Default",
+            "options": [
+              "Default",
+              "1",
+              "0.1",
+              "0.01",
+              "0.001",
+              "0.0001",
+              "0.00001",
+              "0.000001"
+            ],
+            "id": "area.11.always.2",
+            "meaning": "显示精度，1表示整数、0.1一位小数；空/Default继承",
+            "condition": "always"
+          },
+          {
+            "label": "Comma separator",
+            "control": "checkbox",
+            "default": true,
+            "options": null,
+            "id": "area.11.always.3",
+            "meaning": "千分组开关；小数分隔选逗号时千分组改点",
+            "condition": "always"
+          },
+          {
+            "label": "Decimal separator",
+            "control": "select",
+            "default": ". (decimal point)",
+            "options": [
+              ". (decimal point)",
+              ", (comma)"
+            ],
+            "id": "area.11.always.4",
+            "meaning": "小数点/逗号，作用于显示而非CSV分隔符",
+            "condition": "always"
+          },
+          {
+            "label": "Prefix",
+            "control": "text",
+            "default": "",
+            "options": null,
+            "id": "area.11.always.5",
+            "meaning": "数值前缀，不参与计算",
+            "condition": "always"
+          },
+          {
+            "label": "Postfix",
+            "control": "text",
+            "default": "",
+            "options": null,
+            "id": "area.11.always.6",
+            "meaning": "数值后缀，不参与计算",
+            "condition": "always"
+          },
+          {
+            "label": "Use source number format",
+            "control": "checkbox",
+            "default": false,
+            "options": null,
+            "id": "area.11.always.7",
+            "meaning": "使用Excel单元格源格式；CSV无格式元数据则禁用并说明",
+            "condition": "always"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "treemap",
+    "ref": "tree-map",
+    "name": "Treemap",
+    "cn": "矩形树图",
+    "manual": "18-矩形树图.md",
+    "slug": "/treemap-generator/",
+    "intro": "Compare parts within a hierarchy. Paste a table or open a CSV or Excel file.",
+    "heading": "Make a treemap from CSV or Excel",
+    "sample": "Department,Team,Budget\nProduct,Design,42\nProduct,Engineering,68\nOperations,Support,28\nOperations,Success,22\nSales,Sales,40",
+    "groups": [
+      {
+        "heading": "DATA SOURCE",
+        "open": true,
+        "fields": [
+          {
+            "label": "X-Axis",
+            "control": "select",
+            "default": "Team",
+            "options": [
+              "Team",
+              "Department"
+            ],
+            "id": "treemap.1.always.1",
+            "meaning": "分类/顺序列；Bubble中为数值X，Treemap中为叶标签",
+            "condition": "always"
+          },
+          {
+            "label": "Secondary X-Axis (Optional)",
+            "control": "select",
+            "default": "Department",
+            "options": [
+              "None",
+              "Department"
+            ],
+            "id": "treemap.1.always.2",
+            "meaning": "第二级分类/父级列，不是第二根数值轴",
+            "condition": "always"
+          },
+          {
+            "label": "Y-Axis",
+            "control": "select",
+            "default": "Budget",
+            "options": [
+              "Budget"
+            ],
+            "id": "treemap.1.always.3",
+            "meaning": "选中数值系列，顺序决定默认颜色和图例顺序",
+            "condition": "always"
+          },
+          {
+            "label": "Tooltip Label",
+            "control": "text",
+            "default": "Budget",
+            "options": null,
+            "id": "treemap.1.always.4",
+            "meaning": "该系列在提示中的显示名，不是另一个数值源",
+            "condition": "always"
+          }
+        ]
+      },
+      {
+        "heading": "LABELS",
+        "open": false,
+        "fields": [
+          {
+            "label": "Color set",
+            "control": "select",
+            "default": "Default",
+            "options": [
+              "Default",
+              "Ocean",
+              "Warm",
+              "Mono"
+            ],
+            "meaning": "连续蓝色或发散色；负正跨0自动发散",
+            "condition": "always",
+            "id": "treemap.2.always.1"
+          },
+          {
+            "label": "Product",
+            "control": "text",
+            "default": "Product",
+            "options": null,
+            "id": "treemap.2.always.2",
+            "meaning": "分类显示名称；只改显示，不合并/重排原始数据",
+            "condition": "always"
+          },
+          {
+            "label": "Operations",
+            "control": "text",
+            "default": "Operations",
+            "options": null,
+            "id": "treemap.2.always.3",
+            "meaning": "分类显示名称；只改显示，不合并/重排原始数据",
+            "condition": "always"
+          },
+          {
+            "label": "Color",
+            "control": "color",
+            "default": "#4E79A7",
+            "options": null,
+            "id": "treemap.2.always.4",
+            "meaning": "组/系列/节点颜色，标签改名不改变源数据",
+            "condition": "always"
+          }
+        ]
+      },
+      {
+        "heading": "GENERAL",
+        "open": true,
+        "fields": [
+          {
+            "label": "Title",
+            "control": "text",
+            "default": "",
+            "options": null,
+            "id": "treemap.3.always.1",
+            "meaning": "图内标题，空不显示；不是网页H1",
+            "condition": "always"
+          },
+          {
+            "label": "Background Color",
+            "control": "color",
+            "default": "#ffffff",
+            "options": null,
+            "id": "treemap.3.always.2",
+            "meaning": "绘图背景；默认随亮暗主题，手动颜色优先",
+            "condition": "always"
+          }
+        ]
+      },
+      {
+        "heading": "VALUE LABELS",
+        "open": false,
+        "fields": [
+          {
+            "label": "Show values on Graph",
+            "control": "checkbox",
+            "default": false,
+            "options": null,
+            "id": "treemap.4.always.1",
+            "meaning": "全图值标签；系列显式设置覆盖它",
+            "condition": "always"
+          }
+        ],
+        "enabledBy": "Show values on Graph"
+      },
+      {
+        "heading": "FONT SIZES",
+        "open": false,
+        "fields": [
+          {
+            "label": "Default size",
+            "control": "number",
+            "default": 12,
+            "options": [
+              8,
+              48,
+              1
+            ],
+            "id": "treemap.5.always.1",
+            "meaning": "全图字号px，专属字号空时继承",
+            "condition": "always"
+          },
+          {
+            "label": "Value labels",
+            "control": "number",
+            "default": "",
+            "options": [
+              8,
+              48,
+              1
+            ],
+            "id": "treemap.5.always.2",
+            "meaning": "数值文字字号px",
+            "condition": "always"
+          }
+        ]
+      },
+      {
+        "heading": "NUMBER FORMATTING",
+        "open": false,
+        "fields": [
+          {
+            "label": "Abbreviate large numbers",
+            "control": "checkbox",
+            "default": false,
+            "options": null,
+            "id": "treemap.6.always.1",
+            "meaning": "K/M/B简写，仅改变显示，不改变值",
+            "condition": "always"
+          },
+          {
+            "label": "Precision",
+            "control": "select",
+            "default": "Default",
+            "options": [
+              "Default",
+              "1",
+              "0.1",
+              "0.01",
+              "0.001",
+              "0.0001",
+              "0.00001",
+              "0.000001"
+            ],
+            "id": "treemap.6.always.2",
+            "meaning": "显示精度，1表示整数、0.1一位小数；空/Default继承",
+            "condition": "always"
+          },
+          {
+            "label": "Comma separator",
+            "control": "checkbox",
+            "default": true,
+            "options": null,
+            "id": "treemap.6.always.3",
+            "meaning": "千分组开关；小数分隔选逗号时千分组改点",
+            "condition": "always"
+          },
+          {
+            "label": "Decimal separator",
+            "control": "select",
+            "default": ". (decimal point)",
+            "options": [
+              ". (decimal point)",
+              ", (comma)"
+            ],
+            "id": "treemap.6.always.4",
+            "meaning": "小数点/逗号，作用于显示而非CSV分隔符",
+            "condition": "always"
+          },
+          {
+            "label": "Prefix",
+            "control": "text",
+            "default": "",
+            "options": null,
+            "id": "treemap.6.always.5",
+            "meaning": "数值前缀，不参与计算",
+            "condition": "always"
+          },
+          {
+            "label": "Postfix",
+            "control": "text",
+            "default": "",
+            "options": null,
+            "id": "treemap.6.always.6",
+            "meaning": "数值后缀，不参与计算",
+            "condition": "always"
+          },
+          {
+            "label": "Use source number format",
+            "control": "checkbox",
+            "default": false,
+            "options": null,
+            "id": "treemap.6.always.7",
+            "meaning": "使用Excel单元格源格式；CSV无格式元数据则禁用并说明",
+            "condition": "always"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "funnel",
+    "ref": "funnel",
+    "name": "Funnel chart",
+    "cn": "漏斗图",
+    "manual": "19-漏斗图.md",
+    "slug": "/funnel-chart-maker/",
+    "intro": "Compare values across ordered stages. Paste a table or open a CSV or Excel file.",
+    "heading": "Make a funnel chart from CSV or Excel",
+    "sample": "Stage,People\nVisited,1000\nViewed product,720\nAdded to cart,410\nCheckout,240\nPurchased,180",
+    "groups": [
+      {
+        "heading": "DATA SOURCE",
+        "open": true,
+        "fields": [
+          {
+            "label": "Label",
+            "control": "select",
+            "default": "Stage",
+            "options": [
+              "Stage"
+            ],
+            "id": "funnel.1.always.1",
+            "meaning": "分类标签列",
+            "condition": "always"
+          },
+          {
+            "label": "Value",
+            "control": "select",
+            "default": "People",
+            "options": [
+              "People"
+            ],
+            "id": "funnel.1.always.2",
+            "meaning": "绘制数值列",
+            "condition": "always"
+          },
+          {
+            "label": "Tooltip Label",
+            "control": "text",
+            "default": "People",
+            "options": null,
+            "id": "funnel.1.always.3",
+            "meaning": "该系列在提示中的显示名，不是另一个数值源",
+            "condition": "always"
+          }
+        ]
+      },
+      {
+        "heading": "LABELS & COLORS",
+        "open": false,
+        "fields": [
+          {
+            "label": "Color set",
+            "control": "select",
+            "default": "Default",
+            "options": [
+              "Default",
+              "Ocean",
+              "Warm",
+              "Mono"
+            ],
+            "meaning": "连续蓝色或发散色；负正跨0自动发散",
+            "condition": "always",
+            "id": "funnel.2.always.1"
+          },
+          {
+            "label": "Visited",
+            "control": "text",
+            "default": "Visited",
+            "options": null,
+            "id": "funnel.2.always.2",
+            "meaning": "分类显示名称；只改显示，不合并/重排原始数据",
+            "condition": "always"
+          },
+          {
+            "label": "Viewed product",
+            "control": "text",
+            "default": "Viewed product",
+            "options": null,
+            "id": "funnel.2.always.3",
+            "meaning": "分类显示名称；只改显示，不合并/重排原始数据",
+            "condition": "always"
+          },
+          {
+            "label": "Color",
+            "control": "color",
+            "default": "#4E79A7",
+            "options": null,
+            "id": "funnel.2.always.4",
+            "meaning": "组/系列/节点颜色，标签改名不改变源数据",
+            "condition": "always"
+          }
+        ]
+      },
+      {
+        "heading": "GENERAL",
+        "open": true,
+        "fields": [
+          {
+            "label": "Title",
+            "control": "text",
+            "default": "",
+            "options": null,
+            "id": "funnel.3.always.1",
+            "meaning": "图内标题，空不显示；不是网页H1",
+            "condition": "always"
+          },
+          {
+            "label": "Background Color",
+            "control": "color",
+            "default": "#ffffff",
+            "options": null,
+            "id": "funnel.3.always.2",
+            "meaning": "绘图背景；默认随亮暗主题，手动颜色优先",
+            "condition": "always"
+          },
+          {
+            "label": "Orientation",
+            "control": "select",
+            "default": "Vertical",
+            "options": [
+              "Vertical",
+              "Horizontal"
+            ],
+            "id": "funnel.3.always.3",
+            "meaning": "垂直/水平，交换显示方向，不重排数据",
+            "condition": "always"
+          },
+          {
+            "label": "Logarithmic Graph",
+            "control": "checkbox",
+            "default": false,
+            "options": null,
+            "id": "funnel.3.always.4",
+            "meaning": "对数显示；数轴只接受正值，Funnel宽度使用log1p并标识",
+            "condition": "always"
+          }
+        ]
+      },
+      {
+        "heading": "LEGEND",
+        "open": false,
+        "fields": [
+          {
+            "label": "Show Legend",
+            "control": "checkbox",
+            "default": true,
+            "options": null,
+            "id": "funnel.4.always.1",
+            "meaning": "图例显示，关闭不隐藏对应数据",
+            "condition": "always"
+          },
+          {
+            "label": "Position",
+            "control": "select",
+            "default": "Top",
+            "options": [
+              "Top",
+              "Bottom",
+              "Left",
+              "Right"
+            ],
+            "id": "funnel.4.always.2",
+            "meaning": "图例上/下/左/右，继承已有能力",
+            "condition": "always"
+          }
+        ]
+      },
+      {
+        "heading": "VALUE LABELS",
+        "open": false,
+        "fields": [
+          {
+            "label": "Show values on Graph",
+            "control": "checkbox",
+            "default": false,
+            "options": null,
+            "id": "funnel.5.always.1",
+            "meaning": "全图值标签；系列显式设置覆盖它",
+            "condition": "always"
+          }
+        ],
+        "enabledBy": "Show values on Graph",
+        "conditional": {
+          "Show values on Graph = on": [
+            {
+              "label": "Label position",
+              "control": "select",
+              "default": "Center",
+              "options": [
+                "Center",
+                "Right"
+              ],
+              "id": "funnel.5.show-values-on-graph-on.1",
+              "meaning": "漏斗值标签居中/右侧",
+              "condition": "Show values on Graph = on"
+            }
+          ]
+        }
+      },
+      {
+        "heading": "FONT SIZES",
+        "open": false,
+        "fields": [
+          {
+            "label": "Default size",
+            "control": "number",
+            "default": 12,
+            "options": [
+              8,
+              48,
+              1
+            ],
+            "id": "funnel.6.always.1",
+            "meaning": "全图字号px，专属字号空时继承",
+            "condition": "always"
+          }
+        ]
+      },
+      {
+        "heading": "NUMBER FORMATTING",
+        "open": false,
+        "fields": [
+          {
+            "label": "Abbreviate large numbers",
+            "control": "checkbox",
+            "default": false,
+            "options": null,
+            "id": "funnel.7.always.1",
+            "meaning": "K/M/B简写，仅改变显示，不改变值",
+            "condition": "always"
+          },
+          {
+            "label": "Precision",
+            "control": "select",
+            "default": "Default",
+            "options": [
+              "Default",
+              "1",
+              "0.1",
+              "0.01",
+              "0.001",
+              "0.0001",
+              "0.00001",
+              "0.000001"
+            ],
+            "id": "funnel.7.always.2",
+            "meaning": "显示精度，1表示整数、0.1一位小数；空/Default继承",
+            "condition": "always"
+          },
+          {
+            "label": "Comma separator",
+            "control": "checkbox",
+            "default": true,
+            "options": null,
+            "id": "funnel.7.always.3",
+            "meaning": "千分组开关；小数分隔选逗号时千分组改点",
+            "condition": "always"
+          },
+          {
+            "label": "Decimal separator",
+            "control": "select",
+            "default": ". (decimal point)",
+            "options": [
+              ". (decimal point)",
+              ", (comma)"
+            ],
+            "id": "funnel.7.always.4",
+            "meaning": "小数点/逗号，作用于显示而非CSV分隔符",
+            "condition": "always"
+          },
+          {
+            "label": "Prefix",
+            "control": "text",
+            "default": "",
+            "options": null,
+            "id": "funnel.7.always.5",
+            "meaning": "数值前缀，不参与计算",
+            "condition": "always"
+          },
+          {
+            "label": "Postfix",
+            "control": "text",
+            "default": "",
+            "options": null,
+            "id": "funnel.7.always.6",
+            "meaning": "数值后缀，不参与计算",
+            "condition": "always"
+          },
+          {
+            "label": "Use source number format",
+            "control": "checkbox",
+            "default": false,
+            "options": null,
+            "id": "funnel.7.always.7",
+            "meaning": "使用Excel单元格源格式；CSV无格式元数据则禁用并说明",
+            "condition": "always"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "polar",
+    "ref": "polar",
+    "name": "Polar area chart",
+    "cn": "极坐标面积图",
+    "manual": "20-极坐标图.md",
+    "slug": "/polar-chart-generator/",
+    "intro": "Compare values in equal-angle sectors. Paste a table or open a CSV or Excel file.",
+    "heading": "Make a polar area chart from CSV or Excel",
+    "sample": "Season,Value\nSpring,40\nSummer,70\nAutumn,55\nWinter,30",
+    "groups": [
+      {
+        "heading": "DATA SOURCE",
+        "open": true,
+        "fields": [
+          {
+            "label": "Label",
+            "control": "select",
+            "default": "Season",
+            "options": [
+              "Season"
+            ],
+            "id": "polar.1.always.1",
+            "meaning": "分类标签列",
+            "condition": "always"
+          },
+          {
+            "label": "Value",
+            "control": "select",
+            "default": "Value",
+            "options": [
+              "Value"
+            ],
+            "id": "polar.1.always.2",
+            "meaning": "绘制数值列",
+            "condition": "always"
+          },
+          {
+            "label": "Tooltip Label",
+            "control": "text",
+            "default": "Value",
+            "options": null,
+            "id": "polar.1.always.3",
+            "meaning": "该系列在提示中的显示名，不是另一个数值源",
+            "condition": "always"
+          }
+        ]
+      },
+      {
+        "heading": "LABELS & COLORS",
+        "open": false,
+        "fields": [
+          {
+            "label": "Color set",
+            "control": "select",
+            "default": "Default",
+            "options": [
+              "Default",
+              "Ocean",
+              "Warm",
+              "Mono"
+            ],
+            "meaning": "连续蓝色或发散色；负正跨0自动发散",
+            "condition": "always",
+            "id": "polar.2.always.1"
+          },
+          {
+            "label": "Spring",
+            "control": "text",
+            "default": "Spring",
+            "options": null,
+            "id": "polar.2.always.2",
+            "meaning": "分类显示名称；只改显示，不合并/重排原始数据",
+            "condition": "always"
+          },
+          {
+            "label": "Summer",
+            "control": "text",
+            "default": "Summer",
+            "options": null,
+            "id": "polar.2.always.3",
+            "meaning": "分类显示名称；只改显示，不合并/重排原始数据",
+            "condition": "always"
+          },
+          {
+            "label": "Color",
+            "control": "color",
+            "default": "#4E79A7",
+            "options": null,
+            "id": "polar.2.always.4",
+            "meaning": "组/系列/节点颜色，标签改名不改变源数据",
+            "condition": "always"
+          }
+        ]
+      },
+      {
+        "heading": "GENERAL",
+        "open": true,
+        "fields": [
+          {
+            "label": "Title",
+            "control": "text",
+            "default": "",
+            "options": null,
+            "id": "polar.3.always.1",
+            "meaning": "图内标题，空不显示；不是网页H1",
+            "condition": "always"
+          },
+          {
+            "label": "Background Color",
+            "control": "color",
+            "default": "#ffffff",
+            "options": null,
+            "id": "polar.3.always.2",
+            "meaning": "绘图背景；默认随亮暗主题，手动颜色优先",
+            "condition": "always"
+          }
+        ]
+      },
+      {
+        "heading": "POLAR",
+        "open": true,
+        "fields": [
+          {
+            "label": "Start angle",
+            "control": "range",
+            "default": 0,
+            "options": [
+              0,
+              360,
+              5
+            ],
+            "id": "polar.4.always.1",
+            "meaning": "起始角度，0为12点顺时针；转成库坐标时适配",
+            "condition": "always"
+          },
+          {
+            "label": "Fill opacity",
+            "control": "range",
+            "default": 1,
+            "options": [
+              0,
+              1,
+              0.05
+            ],
+            "id": "polar.4.always.2",
+            "meaning": "极坐标扇区不透明度0–1",
+            "condition": "always"
+          },
+          {
+            "label": "Border width",
+            "control": "number",
+            "default": 0,
+            "options": [
+              0,
+              20,
+              1
+            ],
+            "id": "polar.4.always.3",
+            "meaning": "切片/区域边线宽px",
+            "condition": "always"
+          },
+          {
+            "label": "Grid color",
+            "control": "color",
+            "default": "#d7e2dd",
+            "options": null,
+            "id": "polar.4.always.4",
+            "meaning": "网格色，默认随主题",
+            "condition": "always"
+          },
+          {
+            "label": "Value Range: Min",
+            "control": "number",
+            "default": 0,
+            "options": null,
+            "id": "polar.4.always.5",
+            "meaning": "数值边界，空自动；Min必须小于Max",
+            "condition": "always"
+          },
+          {
+            "label": "Value Range: Max",
+            "control": "number",
+            "default": "",
+            "options": null,
+            "id": "polar.4.always.6",
+            "meaning": "数值边界，空自动；Min必须小于Max",
+            "condition": "always"
+          }
+        ]
+      },
+      {
+        "heading": "LEGEND",
+        "open": false,
+        "fields": [
+          {
+            "label": "Show Legend",
+            "control": "checkbox",
+            "default": true,
+            "options": null,
+            "id": "polar.5.always.1",
+            "meaning": "图例显示，关闭不隐藏对应数据",
+            "condition": "always"
+          },
+          {
+            "label": "Position",
+            "control": "select",
+            "default": "Top",
+            "options": [
+              "Top",
+              "Bottom",
+              "Left",
+              "Right"
+            ],
+            "id": "polar.5.always.2",
+            "meaning": "图例上/下/左/右，继承已有能力",
+            "condition": "always"
+          },
+          {
+            "label": "Show Summary Section",
+            "control": "checkbox",
+            "default": false,
+            "options": null,
+            "id": "polar.5.always.3",
+            "meaning": "绘图区外列出有效分类/系列汇总；不导入额外数据",
+            "condition": "always"
+          }
+        ]
+      },
+      {
+        "heading": "VALUE LABELS",
+        "open": false,
+        "fields": [
+          {
+            "label": "Show values on Graph",
+            "control": "checkbox",
+            "default": false,
+            "options": null,
+            "id": "polar.6.always.1",
+            "meaning": "全图值标签；系列显式设置覆盖它",
+            "condition": "always"
+          }
+        ],
+        "enabledBy": "Show values on Graph",
+        "conditional": {
+          "Show values on Graph = on": [
+            {
+              "label": "Show as Percentage",
+              "control": "checkbox",
+              "default": false,
+              "options": null,
+              "id": "polar.6.show-values-on-graph-on.1",
+              "meaning": "以有效值合计为分母显示占比；不是归一化坐标",
+              "condition": "Show values on Graph = on"
+            },
+            {
+              "label": "Max Labels",
+              "control": "number",
+              "default": "",
+              "options": [
+                1,
+                2000,
+                1
+              ],
+              "id": "polar.6.show-values-on-graph-on.2",
+              "meaning": "最大值标签数量，空表示不设数量上限；冲突仍避让",
+              "condition": "Show values on Graph = on"
+            }
+          ]
+        }
+      },
+      {
+        "heading": "FONT SIZES",
+        "open": false,
+        "fields": [
+          {
+            "label": "Default size",
+            "control": "number",
+            "default": 12,
+            "options": [
+              8,
+              48,
+              1
+            ],
+            "id": "polar.7.always.1",
+            "meaning": "全图字号px，专属字号空时继承",
+            "condition": "always"
+          },
+          {
+            "label": "Scale labels",
+            "control": "number",
+            "default": "",
+            "options": [
+              8,
+              48,
+              1
+            ],
+            "id": "polar.7.always.2",
+            "meaning": "径向刻度字号px",
+            "condition": "always"
+          }
+        ]
+      },
+      {
+        "heading": "NUMBER FORMATTING",
+        "open": false,
+        "fields": [
+          {
+            "label": "Abbreviate large numbers",
+            "control": "checkbox",
+            "default": false,
+            "options": null,
+            "id": "polar.8.always.1",
+            "meaning": "K/M/B简写，仅改变显示，不改变值",
+            "condition": "always"
+          },
+          {
+            "label": "Precision",
+            "control": "select",
+            "default": "Default",
+            "options": [
+              "Default",
+              "1",
+              "0.1",
+              "0.01",
+              "0.001",
+              "0.0001",
+              "0.00001",
+              "0.000001"
+            ],
+            "id": "polar.8.always.2",
+            "meaning": "显示精度，1表示整数、0.1一位小数；空/Default继承",
+            "condition": "always"
+          },
+          {
+            "label": "Comma separator",
+            "control": "checkbox",
+            "default": true,
+            "options": null,
+            "id": "polar.8.always.3",
+            "meaning": "千分组开关；小数分隔选逗号时千分组改点",
+            "condition": "always"
+          },
+          {
+            "label": "Decimal separator",
+            "control": "select",
+            "default": ". (decimal point)",
+            "options": [
+              ". (decimal point)",
+              ", (comma)"
+            ],
+            "id": "polar.8.always.4",
+            "meaning": "小数点/逗号，作用于显示而非CSV分隔符",
+            "condition": "always"
+          },
+          {
+            "label": "Prefix",
+            "control": "text",
+            "default": "",
+            "options": null,
+            "id": "polar.8.always.5",
+            "meaning": "数值前缀，不参与计算",
+            "condition": "always"
+          },
+          {
+            "label": "Postfix",
+            "control": "text",
+            "default": "",
+            "options": null,
+            "id": "polar.8.always.6",
+            "meaning": "数值后缀，不参与计算",
+            "condition": "always"
+          },
+          {
+            "label": "Use source number format",
+            "control": "checkbox",
+            "default": false,
+            "options": null,
+            "id": "polar.8.always.7",
+            "meaning": "使用Excel单元格源格式；CSV无格式元数据则禁用并说明",
+            "condition": "always"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "map",
+    "ref": "map",
+    "name": "World map",
+    "cn": "世界地图",
+    "manual": "21-世界地图.md",
+    "slug": "/world-map-generator/",
+    "intro": "Compare values by country. Paste country codes and values, or open a CSV or Excel file.",
+    "heading": "Make a world map from CSV or Excel",
+    "sample": "Country,Visitors\nUSA,1200\nCAN,650\nBRA,470\nGBR,820\nFRA,710\nDEU,900\nIND,1100\nCHN,1400\nAUS,600",
+    "groups": [
+      {
+        "heading": "DATA SOURCE",
+        "open": true,
+        "fields": [
+          {
+            "label": "Country",
+            "control": "select",
+            "default": "Country",
+            "options": [
+              "Country"
+            ],
+            "id": "map.1.always.1",
+            "meaning": "国家代码/名称列",
+            "condition": "always"
+          },
+          {
+            "label": "Value",
+            "control": "select",
+            "default": "Visitors",
+            "options": [
+              "Visitors"
+            ],
+            "id": "map.1.always.2",
+            "meaning": "绘制数值列",
+            "condition": "always"
+          },
+          {
+            "label": "Country format",
+            "control": "select",
+            "default": "Auto",
+            "options": [
+              "Auto",
+              "ISO alpha-2",
+              "ISO alpha-3",
+              "Country name"
+            ],
+            "id": "map.1.always.3",
+            "meaning": "Auto/ISO2/ISO3/Name精确字典识别",
+            "condition": "always"
+          },
+          {
+            "label": "Duplicate countries",
+            "control": "select",
+            "default": "Sum",
+            "options": [
+              "Sum",
+              "Average",
+              "Last value"
+            ],
+            "id": "map.1.always.4",
+            "meaning": "重复国家聚合Sum/Mean/Last",
+            "condition": "always"
+          },
+          {
+            "label": "Tooltip Label",
+            "control": "text",
+            "default": "Visitors",
+            "options": null,
+            "id": "map.1.always.5",
+            "meaning": "该系列在提示中的显示名，不是另一个数值源",
+            "condition": "always"
+          }
+        ]
+      },
+      {
+        "heading": "LABELS & COLORS",
+        "open": false,
+        "fields": [
+          {
+            "label": "Color set",
+            "control": "select",
+            "default": "Default",
+            "options": [
+              "Default",
+              "Ocean",
+              "Warm",
+              "Mono"
+            ],
+            "meaning": "连续蓝色或发散色；负正跨0自动发散",
+            "condition": "always",
+            "id": "map.2.always.1"
+          }
+        ]
+      },
+      {
+        "heading": "GENERAL",
+        "open": true,
+        "fields": [
+          {
+            "label": "Title",
+            "control": "text",
+            "default": "",
+            "options": null,
+            "id": "map.3.always.1",
+            "meaning": "图内标题，空不显示；不是网页H1",
+            "condition": "always"
+          },
+          {
+            "label": "Background Color",
+            "control": "color",
+            "default": "#ffffff",
+            "options": null,
+            "id": "map.3.always.2",
+            "meaning": "绘图背景；默认随亮暗主题，手动颜色优先",
+            "condition": "always"
+          }
+        ]
+      },
+      {
+        "heading": "MAP",
+        "open": true,
+        "fields": [
+          {
+            "label": "Show country borders",
+            "control": "checkbox",
+            "default": true,
+            "options": null,
+            "id": "map.4.always.1",
+            "meaning": "显示国家边界",
+            "condition": "always"
+          },
+          {
+            "label": "Border width",
+            "control": "number",
+            "default": 0.5,
+            "options": [
+              0,
+              4,
+              0.5
+            ],
+            "id": "map.4.always.2",
+            "meaning": "切片/区域边线宽px",
+            "condition": "always"
+          },
+          {
+            "label": "No-data color",
+            "control": "color",
+            "default": "#e4eae6",
+            "options": null,
+            "id": "map.4.always.3",
+            "meaning": "无数据区域颜色，不能与数值0混同",
+            "condition": "always"
+          },
+          {
+            "label": "Pan and zoom",
+            "control": "checkbox",
+            "default": false,
+            "options": null,
+            "id": "map.4.always.4",
+            "meaning": "允许平移缩放，导出当前视图",
+            "condition": "always"
+          },
+          {
+            "label": "Reset view",
+            "control": "button",
+            "default": "",
+            "options": null,
+            "id": "map.4.always.5",
+            "meaning": "恢复世界全图，不改数据和样式",
+            "condition": "always"
+          }
+        ]
+      },
+      {
+        "heading": "COLOR SCALE",
+        "open": false,
+        "fields": [
+          {
+            "label": "Color set",
+            "control": "select",
+            "default": "Blue",
+            "options": [
+              "Blue",
+              "Green",
+              "Warm"
+            ],
+            "id": "map.5.always.1",
+            "meaning": "连续蓝色或发散色；负正跨0自动发散",
+            "condition": "always"
+          },
+          {
+            "label": "Value Range: Min",
+            "control": "number",
+            "default": "",
+            "options": null,
+            "id": "map.5.always.2",
+            "meaning": "数值边界，空自动；Min必须小于Max",
+            "condition": "always"
+          },
+          {
+            "label": "Value Range: Max",
+            "control": "number",
+            "default": "",
+            "options": null,
+            "id": "map.5.always.3",
+            "meaning": "数值边界，空自动；Min必须小于Max",
+            "condition": "always"
+          },
+          {
+            "label": "Show scale",
+            "control": "checkbox",
+            "default": true,
+            "options": null,
+            "id": "map.5.always.4",
+            "meaning": "显示颜色数值标尺",
+            "condition": "always"
+          }
+        ]
+      },
+      {
+        "heading": "VALUE LABELS",
+        "open": false,
+        "fields": [
+          {
+            "label": "Show values on Graph",
+            "control": "checkbox",
+            "default": false,
+            "options": null,
+            "id": "map.6.always.1",
+            "meaning": "全图值标签；系列显式设置覆盖它",
+            "condition": "always"
+          }
+        ],
+        "enabledBy": "Show values on Graph"
+      },
+      {
+        "heading": "FONT SIZES",
+        "open": false,
+        "fields": [
+          {
+            "label": "Default size",
+            "control": "number",
+            "default": 12,
+            "options": [
+              8,
+              48,
+              1
+            ],
+            "id": "map.7.always.1",
+            "meaning": "全图字号px，专属字号空时继承",
+            "condition": "always"
+          },
+          {
+            "label": "Country labels",
+            "control": "number",
+            "default": "",
+            "options": [
+              8,
+              48,
+              1
+            ],
+            "id": "map.7.always.2",
+            "meaning": "国家名称字号px",
+            "condition": "always"
+          }
+        ]
+      },
+      {
+        "heading": "NUMBER FORMATTING",
+        "open": false,
+        "fields": [
+          {
+            "label": "Abbreviate large numbers",
+            "control": "checkbox",
+            "default": false,
+            "options": null,
+            "id": "map.8.always.1",
+            "meaning": "K/M/B简写，仅改变显示，不改变值",
+            "condition": "always"
+          },
+          {
+            "label": "Precision",
+            "control": "select",
+            "default": "Default",
+            "options": [
+              "Default",
+              "1",
+              "0.1",
+              "0.01",
+              "0.001",
+              "0.0001",
+              "0.00001",
+              "0.000001"
+            ],
+            "id": "map.8.always.2",
+            "meaning": "显示精度，1表示整数、0.1一位小数；空/Default继承",
+            "condition": "always"
+          },
+          {
+            "label": "Comma separator",
+            "control": "checkbox",
+            "default": true,
+            "options": null,
+            "id": "map.8.always.3",
+            "meaning": "千分组开关；小数分隔选逗号时千分组改点",
+            "condition": "always"
+          },
+          {
+            "label": "Decimal separator",
+            "control": "select",
+            "default": ". (decimal point)",
+            "options": [
+              ". (decimal point)",
+              ", (comma)"
+            ],
+            "id": "map.8.always.4",
+            "meaning": "小数点/逗号，作用于显示而非CSV分隔符",
+            "condition": "always"
+          },
+          {
+            "label": "Prefix",
+            "control": "text",
+            "default": "",
+            "options": null,
+            "id": "map.8.always.5",
+            "meaning": "数值前缀，不参与计算",
+            "condition": "always"
+          },
+          {
+            "label": "Postfix",
+            "control": "text",
+            "default": "",
+            "options": null,
+            "id": "map.8.always.6",
+            "meaning": "数值后缀，不参与计算",
+            "condition": "always"
+          },
+          {
+            "label": "Use source number format",
+            "control": "checkbox",
+            "default": false,
+            "options": null,
+            "id": "map.8.always.7",
+            "meaning": "使用Excel单元格源格式；CSV无格式元数据则禁用并说明",
+            "condition": "always"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sankey",
+    "ref": "sankey",
+    "name": "Sankey diagram",
+    "cn": "桑基图",
+    "manual": "22-桑基图.md",
+    "slug": "/sankey-diagram-maker/",
+    "intro": "Trace amounts from sources to destinations. Paste a table or open a CSV or Excel file.",
+    "heading": "Make a Sankey diagram from CSV or Excel",
+    "sample": "Source,Target,Flow\nSearch,Product,60\nSocial,Product,40\nProduct,Cart,70\nProduct,Exit,30\nCart,Purchase,50\nCart,Exit,20",
+    "groups": [
+      {
+        "heading": "DATA SOURCE",
+        "open": true,
+        "fields": [
+          {
+            "label": "Source",
+            "control": "select",
+            "default": "Source",
+            "options": [
+              "Source",
+              "Target"
+            ],
+            "id": "sankey.1.always.1",
+            "meaning": "流的起点列",
+            "condition": "always"
+          },
+          {
+            "label": "Target",
+            "control": "select",
+            "default": "Target",
+            "options": [
+              "Target",
+              "Source"
+            ],
+            "id": "sankey.1.always.2",
+            "meaning": "流的终点列",
+            "condition": "always"
+          },
+          {
+            "label": "Flow",
+            "control": "select",
+            "default": "Flow",
+            "options": [
+              "Flow"
+            ],
+            "id": "sankey.1.always.3",
+            "meaning": "有向边正流量列",
+            "condition": "always"
+          }
+        ]
+      },
+      {
+        "heading": "LABELS & COLORS",
+        "open": false,
+        "fields": [
+          {
+            "label": "Color set",
+            "control": "select",
+            "default": "Default",
+            "options": [
+              "Default",
+              "Ocean",
+              "Warm",
+              "Mono"
+            ],
+            "meaning": "连续蓝色或发散色；负正跨0自动发散",
+            "condition": "always",
+            "id": "sankey.2.always.1"
+          },
+          {
+            "label": "Search",
+            "control": "text",
+            "default": "Search",
+            "options": null,
+            "id": "sankey.2.always.2",
+            "meaning": "分类显示名称；只改显示，不合并/重排原始数据",
+            "condition": "always"
+          },
+          {
+            "label": "Social",
+            "control": "text",
+            "default": "Social",
+            "options": null,
+            "id": "sankey.2.always.3",
+            "meaning": "分类显示名称；只改显示，不合并/重排原始数据",
+            "condition": "always"
+          },
+          {
+            "label": "Color",
+            "control": "color",
+            "default": "#4E79A7",
+            "options": null,
+            "id": "sankey.2.always.4",
+            "meaning": "组/系列/节点颜色，标签改名不改变源数据",
+            "condition": "always"
+          }
+        ]
+      },
+      {
+        "heading": "GENERAL",
+        "open": true,
+        "fields": [
+          {
+            "label": "Title",
+            "control": "text",
+            "default": "",
+            "options": null,
+            "id": "sankey.3.always.1",
+            "meaning": "图内标题，空不显示；不是网页H1",
+            "condition": "always"
+          },
+          {
+            "label": "Background Color",
+            "control": "color",
+            "default": "#ffffff",
+            "options": null,
+            "id": "sankey.3.always.2",
+            "meaning": "绘图背景；默认随亮暗主题，手动颜色优先",
+            "condition": "always"
+          }
+        ]
+      },
+      {
+        "heading": "LEGEND",
+        "open": false,
+        "fields": [
+          {
+            "label": "Show Legend",
+            "control": "checkbox",
+            "default": true,
+            "options": null,
+            "id": "sankey.4.always.1",
+            "meaning": "图例显示，关闭不隐藏对应数据",
+            "condition": "always"
+          },
+          {
+            "label": "Position",
+            "control": "select",
+            "default": "Top",
+            "options": [
+              "Top",
+              "Bottom",
+              "Left",
+              "Right"
+            ],
+            "id": "sankey.4.always.2",
+            "meaning": "图例上/下/左/右，继承已有能力",
+            "condition": "always"
+          }
+        ]
+      },
+      {
+        "heading": "VALUE LABELS",
+        "open": false,
+        "fields": [
+          {
+            "label": "Show values on Graph",
+            "control": "checkbox",
+            "default": false,
+            "options": null,
+            "id": "sankey.5.always.1",
+            "meaning": "全图值标签；系列显式设置覆盖它",
+            "condition": "always"
+          }
+        ],
+        "enabledBy": "Show values on Graph"
+      },
+      {
+        "heading": "FONT SIZES",
+        "open": false,
+        "fields": [
+          {
+            "label": "Default size",
+            "control": "number",
+            "default": 12,
+            "options": [
+              8,
+              48,
+              1
+            ],
+            "id": "sankey.6.always.1",
+            "meaning": "全图字号px，专属字号空时继承",
+            "condition": "always"
+          },
+          {
+            "label": "Node labels",
+            "control": "number",
+            "default": "",
+            "options": [
+              8,
+              48,
+              1
+            ],
+            "id": "sankey.6.always.2",
+            "meaning": "桑基节点名称字号px",
+            "condition": "always"
+          }
+        ]
+      },
+      {
+        "heading": "NUMBER FORMATTING",
+        "open": false,
+        "fields": [
+          {
+            "label": "Abbreviate large numbers",
+            "control": "checkbox",
+            "default": false,
+            "options": null,
+            "id": "sankey.7.always.1",
+            "meaning": "K/M/B简写，仅改变显示，不改变值",
+            "condition": "always"
+          },
+          {
+            "label": "Precision",
+            "control": "select",
+            "default": "Default",
+            "options": [
+              "Default",
+              "1",
+              "0.1",
+              "0.01",
+              "0.001",
+              "0.0001",
+              "0.00001",
+              "0.000001"
+            ],
+            "id": "sankey.7.always.2",
+            "meaning": "显示精度，1表示整数、0.1一位小数；空/Default继承",
+            "condition": "always"
+          },
+          {
+            "label": "Comma separator",
+            "control": "checkbox",
+            "default": true,
+            "options": null,
+            "id": "sankey.7.always.3",
+            "meaning": "千分组开关；小数分隔选逗号时千分组改点",
+            "condition": "always"
+          },
+          {
+            "label": "Decimal separator",
+            "control": "select",
+            "default": ". (decimal point)",
+            "options": [
+              ". (decimal point)",
+              ", (comma)"
+            ],
+            "id": "sankey.7.always.4",
+            "meaning": "小数点/逗号，作用于显示而非CSV分隔符",
+            "condition": "always"
+          },
+          {
+            "label": "Prefix",
+            "control": "text",
+            "default": "",
+            "options": null,
+            "id": "sankey.7.always.5",
+            "meaning": "数值前缀，不参与计算",
+            "condition": "always"
+          },
+          {
+            "label": "Postfix",
+            "control": "text",
+            "default": "",
+            "options": null,
+            "id": "sankey.7.always.6",
+            "meaning": "数值后缀，不参与计算",
+            "condition": "always"
+          },
+          {
+            "label": "Use source number format",
+            "control": "checkbox",
+            "default": false,
+            "options": null,
+            "id": "sankey.7.always.7",
+            "meaning": "使用Excel单元格源格式；CSV无格式元数据则禁用并说明",
+            "condition": "always"
+          }
+        ]
+      }
+    ]
+  }
+]

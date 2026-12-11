@@ -1,0 +1,73 @@
+<svg width="800" height="500" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" baseProfile="full" viewBox="0 0 800 500">
+<rect width="800" height="500" x="0" y="0" fill="#ffffff"></rect>
+<path d="M56 444.5L776 444.5" fill="none" pointer-events="visible" stroke="#e6eee9" class="zr7-cls-30"></path>
+<path d="M56 340.5L776 340.5" fill="none" pointer-events="visible" stroke="#e6eee9" class="zr7-cls-30"></path>
+<path d="M56 237.5L776 237.5" fill="none" pointer-events="visible" stroke="#e6eee9" class="zr7-cls-30"></path>
+<path d="M56 133.5L776 133.5" fill="none" pointer-events="visible" stroke="#e6eee9" class="zr7-cls-30"></path>
+<path d="M56 30.5L776 30.5" fill="none" pointer-events="visible" stroke="#e6eee9" class="zr7-cls-30"></path>
+<path d="M56 444.5L776 444.5" fill="none" pointer-events="visible" stroke="#CFDAD3" stroke-linecap="round" class="zr7-cls-30"></path>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Instrument Sans, system-ui, -apple-system, Segoe UI, Helvetica Neue, Arial, sans-serif;" transform="translate(48 444)" fill="#182421">0</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Instrument Sans, system-ui, -apple-system, Segoe UI, Helvetica Neue, Arial, sans-serif;" transform="translate(48 340.5)" fill="#182421">10</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Instrument Sans, system-ui, -apple-system, Segoe UI, Helvetica Neue, Arial, sans-serif;" transform="translate(48 237)" fill="#182421">20</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Instrument Sans, system-ui, -apple-system, Segoe UI, Helvetica Neue, Arial, sans-serif;" transform="translate(48 133.5)" fill="#182421">30</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Instrument Sans, system-ui, -apple-system, Segoe UI, Helvetica Neue, Arial, sans-serif;" transform="translate(48 30)" fill="#182421">40</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Instrument Sans, system-ui, -apple-system, Segoe UI, Helvetica Neue, Arial, sans-serif;" y="6" transform="translate(176 452)" fill="#182421">Jan</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Instrument Sans, system-ui, -apple-system, Segoe UI, Helvetica Neue, Arial, sans-serif;" y="6" transform="translate(416 452)" fill="#182421">Feb</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Instrument Sans, system-ui, -apple-system, Segoe UI, Helvetica Neue, Arial, sans-serif;" y="6" transform="translate(656 452)" fill="#182421">Mar</text>
+<g clip-path="url(#zr7-c0)">
+<path d="M176 185.3C176 185.3 314.2 50.7 416 50.7C506.2 50.7 656 92.1 656 92.1L656 444L416 444L176 444Z" fill="#4E79A7" fill-opacity="0.25" class="zr7-cls-32"></path>
+</g>
+<g clip-path="url(#zr7-c1)">
+<path d="M176 288.8C176 288.8 318.1 216.3 416 216.3C510.1 216.3 656 237 656 237L656 444L416 444L176 444Z" fill="#F28E2C" fill-opacity="0.25" class="zr7-cls-33"></path>
+</g>
+<g clip-path="url(#zr7-c0)">
+<path d="M176 185.3C176 185.3 314.2 50.7 416 50.7C506.2 50.7 656 92.1 656 92.1" fill="none" pointer-events="visible" stroke="#4E79A7" stroke-width="2" stroke-linejoin="bevel" class="zr7-cls-34"></path>
+</g>
+<g clip-path="url(#zr7-c1)">
+<path d="M176 288.8C176 288.8 318.1 216.3 416 216.3C510.1 216.3 656 237 656 237" fill="none" pointer-events="visible" stroke="#F28E2C" stroke-width="2" stroke-linejoin="bevel" class="zr7-cls-34"></path>
+</g>
+<path d="M-5 -5l145.5 0l0 23.2l-145.5 0Z" transform="translate(332.24 5)" fill="rgb(0,0,0)" fill-opacity="0" stroke="#b7b9be" stroke-width="0" class="zr7-cls-30"></path>
+<path d="M0 7L25 7" transform="translate(333.24 4.6)" fill="#000" stroke="#4E79A7" stroke-width="2" stroke-linecap="butt" stroke-miterlimit="10" class="zr7-cls-30"></path>
+<path d="M18.1 7A5.6 5.6 0 1 1 18.1 6.4A5.6 5.6 0 0 1 18.1 7" transform="translate(333.24 4.6)" fill="#fff" stroke="#4E79A7" stroke-width="2" stroke-linecap="butt" stroke-miterlimit="10" class="zr7-cls-30"></path>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Instrument Sans, system-ui, -apple-system, Segoe UI, Helvetica Neue, Arial, sans-serif;" x="30" y="7" transform="translate(333.24 4.6)" fill="#182421">Online</text>
+<path d="M-1 0.4l65.8 0l0 13.2l-65.8 0Z" transform="translate(333.24 4.6)" fill="none" pointer-events="visible" ecmeta_series_index="0" ecmeta_data_index="0" ecmeta_ssr_type="legend" class="zr7-cls-35"></path>
+<path d="M0 7L25 7" transform="translate(407.04 4.6)" fill="#000" stroke="#F28E2C" stroke-width="2" stroke-linecap="butt" stroke-miterlimit="10" class="zr7-cls-30"></path>
+<path d="M18.1 7A5.6 5.6 0 1 1 18.1 6.4A5.6 5.6 0 0 1 18.1 7" transform="translate(407.04 4.6)" fill="#fff" stroke="#F28E2C" stroke-width="2" stroke-linecap="butt" stroke-miterlimit="10" class="zr7-cls-30"></path>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Instrument Sans, system-ui, -apple-system, Segoe UI, Helvetica Neue, Arial, sans-serif;" x="30" y="7" transform="translate(407.04 4.6)" fill="#182421">Retail</text>
+<path d="M-1 0.4l61.7 0l0 13.2l-61.7 0Z" transform="translate(407.04 4.6)" fill="none" pointer-events="visible" ecmeta_series_index="1" ecmeta_data_index="1" ecmeta_ssr_type="legend" class="zr7-cls-35"></path>
+<defs >
+<clipPath id="zr7-c0">
+<path d="M55 29l722 0l0 416l-722 0Z" fill="#000" class="zr7-cls-31"></path>
+</clipPath>
+<clipPath id="zr7-c1">
+<path d="M55 29l722 0l0 416l-722 0Z" fill="#000" class="zr7-cls-31"></path>
+</clipPath>
+</defs>
+<style ><![CDATA[
+.zr7-cls-30:hover {
+pointer-events:none;
+}
+.zr7-cls-31:hover {
+cursor:pointer;
+fill:rgba(0,0,0,1);
+}
+.zr7-cls-32:hover {
+cursor:pointer;
+fill:rgba(85,133,183,1);
+}
+.zr7-cls-33:hover {
+cursor:pointer;
+fill:rgba(255,156,48,1);
+}
+.zr7-cls-34:hover {
+cursor:pointer;
+}
+.zr7-cls-35:hover {
+cursor:pointer;
+fill:rgba(0,0,0,0);
+}
+
+]]>
+
+</style>
+</svg>

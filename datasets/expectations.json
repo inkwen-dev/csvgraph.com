@@ -1,0 +1,5167 @@
+{
+  "note": "Data rows are edited in workbooks; metadata and independent answers here. _source controls faithful generated representations.",
+  "charts": {
+    "bar": {
+      "family": "basic",
+      "scenarios": [
+        {
+          "id": "bar-01-regional",
+          "chart": "bar",
+          "sheet": "01-regional",
+          "title": "区域经营月报：对比订单与收入",
+          "csv": "01-regional.csv",
+          "tsv": "01-regional.tsv",
+          "workbook": "业务场景.xlsx",
+          "headers": [
+            "Region",
+            "Orders",
+            "Revenue"
+          ],
+          "mapping": {
+            "category": "Region",
+            "series": [
+              "Orders",
+              "Revenue"
+            ]
+          },
+          "expected": {
+            "rows": 6,
+            "parsedRows": 6,
+            "columns": 3,
+            "totals": {
+              "Orders": 285.0,
+              "Revenue": 11850.0
+            }
+          },
+          "checks": [
+            "Revenue放Right轴，货币前缀不改变Orders",
+            "改横向、排序、柱宽和描边，预览与PNG/SVG对应"
+          ],
+          "titles": {
+            "en": "Regional orders and revenue",
+            "zh-CN": "地区订单与收入"
+          },
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 6,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "publicId": "bar--bar-01-regional",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "bar-02-multilevel",
+          "chart": "bar",
+          "sheet": "02-multilevel",
+          "title": "多地区季度报：分组与异常值",
+          "csv": "02-multilevel.csv",
+          "tsv": "02-multilevel.tsv",
+          "workbook": "业务场景.xlsx",
+          "headers": [
+            "Quarter",
+            "Region",
+            "Orders",
+            "Revenue"
+          ],
+          "mapping": {
+            "category": "Quarter",
+            "secondary": "Region",
+            "series": [
+              "Orders",
+              "Revenue"
+            ]
+          },
+          "expected": {
+            "rows": 16,
+            "parsedRows": 16,
+            "columns": 4,
+            "totals": {
+              "Orders": 386.0,
+              "Revenue": 30350.0
+            }
+          },
+          "checks": [
+            "第二分类按行对应，不自动聚合重复季度",
+            "零、缺值、负数不同；同轴堆叠和右轴分别验"
+          ],
+          "titles": {
+            "en": "Quarterly report with missing and negative values",
+            "zh-CN": "带缺失与负值的季度报表"
+          },
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 16,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "publicId": "bar--bar-02-multilevel",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "bar-03-budget",
+          "chart": "bar",
+          "sheet": "03-budget",
+          "title": "部门预算与实际：长名称和差额",
+          "csv": "03-budget.csv",
+          "tsv": "03-budget.tsv",
+          "workbook": "业务场景.xlsx",
+          "headers": [
+            "Department",
+            "Budget",
+            "Actual"
+          ],
+          "mapping": {
+            "category": "Department",
+            "series": [
+              "Budget",
+              "Actual"
+            ]
+          },
+          "expected": {
+            "rows": 18,
+            "parsedRows": 18,
+            "columns": 3,
+            "totals": {
+              "Budget": 113310.0,
+              "Actual": 114030.0
+            }
+          },
+          "checks": [
+            "长标签旋转、图例汇总完整表格",
+            "分类颜色、数值标签、最大厚度和下载尺寸"
+          ],
+          "titles": {
+            "en": "Budget versus actual spending",
+            "zh-CN": "预算与实际支出"
+          },
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 18,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "publicId": "bar--bar-03-budget",
+          "outcome": "inspect-result"
+        }
+      ]
+    },
+    "line": {
+      "family": "basic",
+      "scenarios": [
+        {
+          "id": "line-01-monthly",
+          "chart": "line",
+          "sheet": "01-monthly",
+          "title": "两年订单趋势：多系列",
+          "csv": "01-monthly.csv",
+          "tsv": "01-monthly.tsv",
+          "workbook": "业务场景.xlsx",
+          "headers": [
+            "Month",
+            "Orders",
+            "Revenue"
+          ],
+          "mapping": {
+            "category": "Month",
+            "series": [
+              "Orders",
+              "Revenue"
+            ]
+          },
+          "expected": {
+            "rows": 24,
+            "parsedRows": 24,
+            "columns": 3,
+            "totals": {
+              "Orders": 4728.0,
+              "Revenue": 61668.0
+            }
+          },
+          "checks": [
+            "Revenue右轴，独立范围与精度",
+            "时间格式只改变文字，不重排日期"
+          ],
+          "titles": {
+            "en": "Two years of monthly orders",
+            "zh-CN": "两年月度订单"
+          },
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 24,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "publicId": "line--line-01-monthly",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "line-02-missing",
+          "chart": "line",
+          "sheet": "02-missing",
+          "title": "周报缺测：断点、零与未排序日期",
+          "csv": "02-missing.csv",
+          "tsv": "02-missing.tsv",
+          "workbook": "业务场景.xlsx",
+          "headers": [
+            "Date",
+            "Visits",
+            "Conversions"
+          ],
+          "mapping": {
+            "category": "Date",
+            "series": [
+              "Visits",
+              "Conversions"
+            ]
+          },
+          "expected": {
+            "rows": 6,
+            "parsedRows": 6,
+            "columns": 3,
+            "totals": {
+              "Visits": 78.0,
+              "Conversions": 15.0
+            }
+          },
+          "checks": [
+            "默认按行序；显式排序整行联动",
+            "缺测断线，0是有效值，阶梯和平滑互斥"
+          ],
+          "titles": {
+            "en": "Missing visits, real zero and unsorted dates",
+            "zh-CN": "缺测访问、真实零与未排序日期"
+          },
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 6,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "publicId": "line--line-02-missing",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "line-03-experiment",
+          "chart": "line",
+          "sheet": "03-experiment",
+          "title": "实验时序：已知线性关系",
+          "csv": "03-experiment.csv",
+          "tsv": "03-experiment.tsv",
+          "workbook": "业务场景.xlsx",
+          "headers": [
+            "Step",
+            "Observed",
+            "Reference"
+          ],
+          "mapping": {
+            "category": "Step",
+            "series": [
+              "Observed",
+              "Reference"
+            ]
+          },
+          "expected": {
+            "rows": 40,
+            "parsedRows": 40,
+            "columns": 3,
+            "totals": {
+              "Observed": 1760.0,
+              "Reference": 1640.0
+            }
+          },
+          "checks": [
+            "趋势、参考线和逐系列覆盖",
+            "线宽、点大小、虚线和导出保持"
+          ],
+          "titles": {
+            "en": "Observed and reference measurements",
+            "zh-CN": "观测与参考测量"
+          },
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 40,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "publicId": "line--line-03-experiment",
+          "outcome": "inspect-result"
+        }
+      ]
+    },
+    "pie": {
+      "family": "basic",
+      "scenarios": [
+        {
+          "id": "pie-01-channels",
+          "chart": "pie",
+          "sheet": "01-channels",
+          "title": "网站渠道：流量份额",
+          "csv": "01-channels.csv",
+          "tsv": "01-channels.tsv",
+          "workbook": "业务场景.xlsx",
+          "headers": [
+            "Channel",
+            "Sessions"
+          ],
+          "mapping": {
+            "label": "Channel",
+            "value": "Sessions"
+          },
+          "expected": {
+            "rows": 6,
+            "parsedRows": 6,
+            "columns": 2,
+            "total": 1000.0,
+            "positiveSlices": 5,
+            "values": [
+              500.0,
+              300.0,
+              120.0,
+              50.0,
+              30.0,
+              0.0
+            ]
+          },
+          "checks": [
+            "总数1000，Search50%，零类无非零扇区",
+            "名称、颜色、图例和百分比"
+          ],
+          "titles": {
+            "en": "Share of traffic by source",
+            "zh-CN": "访问渠道占比"
+          },
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 6,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "publicId": "pie--pie-01-channels",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "pie-02-budget",
+          "chart": "pie",
+          "sheet": "02-budget",
+          "title": "年度预算：12类支出",
+          "csv": "02-budget.csv",
+          "tsv": "02-budget.tsv",
+          "workbook": "业务场景.xlsx",
+          "headers": [
+            "Category",
+            "Amount"
+          ],
+          "mapping": {
+            "label": "Category",
+            "value": "Amount"
+          },
+          "expected": {
+            "rows": 12,
+            "parsedRows": 12,
+            "columns": 2,
+            "total": 3642.0,
+            "positiveSlices": 12,
+            "values": [
+              100.0,
+              137.0,
+              174.0,
+              211.0,
+              248.0,
+              285.0,
+              322.0,
+              359.0,
+              396.0,
+              433.0,
+              470.0,
+              507.0
+            ]
+          },
+          "checks": [
+            "摘要全量查看，标签数量上限",
+            "角度、间距、圆角、内半径与拉开不改总额"
+          ],
+          "titles": {
+            "en": "Twelve budget categories",
+            "zh-CN": "12类预算构成"
+          },
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 12,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "publicId": "pie--pie-02-budget",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "pie-03-small-slices",
+          "chart": "pie",
+          "sheet": "03-small-slices",
+          "title": "大小悬殊：极小份额和长标签",
+          "csv": "03-small-slices.csv",
+          "tsv": "03-small-slices.tsv",
+          "workbook": "业务场景.xlsx",
+          "headers": [
+            "Segment",
+            "Value"
+          ],
+          "mapping": {
+            "label": "Segment",
+            "value": "Value"
+          },
+          "expected": {
+            "rows": 5,
+            "parsedRows": 5,
+            "columns": 2,
+            "total": 1000.0,
+            "positiveSlices": 4,
+            "values": [
+              990.0,
+              8.0,
+              1.0,
+              1.0,
+              0.0
+            ]
+          },
+          "checks": [
+            "99:0.8:0.1:0.1，间距不会吞掉正值扇区",
+            "390px和最大拉开；静态下载不含瞬时悬停"
+          ],
+          "titles": {
+            "en": "One large share and tiny slices",
+            "zh-CN": "大份额与极小扇区"
+          },
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 5,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "publicId": "pie--pie-03-small-slices",
+          "outcome": "inspect-result"
+        }
+      ]
+    },
+    "grouped-bar": {
+      "family": "comparison",
+      "scenarios": [
+        {
+          "id": "grouped-bar-01",
+          "chart": "grouped-bar",
+          "scenario": "逐柱已知值",
+          "csv": "grouped-bar-01.csv",
+          "tsv": "grouped-bar-01.tsv",
+          "expected": {
+            "bars": [
+              [
+                36,
+                44
+              ],
+              [
+                41,
+                39
+              ]
+            ],
+            "seriesOrder": [
+              "Last year",
+              "This year"
+            ]
+          },
+          "xlsx": "业务场景.xlsx",
+          "status": "fixture-written-not-product-tested",
+          "sheet": "grouped-bar-01",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 2,
+            "emitData": false,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Known bar values",
+            "zh-CN": "逐柱已知值"
+          },
+          "publicId": "grouped-bar--grouped-bar-01",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "grouped-bar-02",
+          "chart": "grouped-bar",
+          "scenario": "缺位不能横移",
+          "csv": "grouped-bar-02.csv",
+          "tsv": "grouped-bar-02.tsv",
+          "expected": {
+            "A": [
+              null,
+              30
+            ],
+            "B": [
+              20,
+              25
+            ],
+            "keepSeriesSlots": true
+          },
+          "xlsx": "业务场景.xlsx",
+          "status": "fixture-written-not-product-tested",
+          "sheet": "grouped-bar-02",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 2,
+            "emitData": false,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Missing series slots",
+            "zh-CN": "缺测系列留位"
+          },
+          "publicId": "grouped-bar--grouped-bar-02",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "grouped-bar-03",
+          "chart": "grouped-bar",
+          "scenario": "整行缺测",
+          "csv": "grouped-bar-03.csv",
+          "tsv": "grouped-bar-03.tsv",
+          "expected": {
+            "rowA": "missing",
+            "chartValid": true,
+            "categoryRows": 2
+          },
+          "xlsx": "业务场景.xlsx",
+          "status": "fixture-written-not-product-tested",
+          "sheet": "grouped-bar-03",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 2,
+            "emitData": false,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "An entirely missing category",
+            "zh-CN": "整行缺测类别"
+          },
+          "publicId": "grouped-bar--grouped-bar-03",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "grouped-bar-04",
+          "chart": "grouped-bar",
+          "scenario": "正负零",
+          "csv": "grouped-bar-04.csv",
+          "tsv": "grouped-bar-04.tsv",
+          "expected": {
+            "bars": [
+              [
+                -10,
+                20
+              ],
+              [
+                0,
+                -5
+              ]
+            ],
+            "rangeIncludes": [
+              -10,
+              20
+            ]
+          },
+          "xlsx": "业务场景.xlsx",
+          "status": "fixture-written-not-product-tested",
+          "sheet": "grouped-bar-04",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 2,
+            "emitData": false,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Positive, negative and zero values",
+            "zh-CN": "正负与零"
+          },
+          "publicId": "grouped-bar--grouped-bar-04",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "grouped-bar-05",
+          "chart": "grouped-bar",
+          "scenario": "重复分类汇总",
+          "csv": "grouped-bar-05.csv",
+          "tsv": "grouped-bar-05.tsv",
+          "expected": {
+            "sumA": [
+              25,
+              25
+            ],
+            "sumB": [
+              30,
+              40
+            ],
+            "keepRows": 3
+          },
+          "xlsx": "业务场景.xlsx",
+          "status": "fixture-written-not-product-tested",
+          "sheet": "grouped-bar-05",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 3,
+            "emitData": false,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Repeated categories and explicit sums",
+            "zh-CN": "重复类别与明确求和"
+          },
+          "publicId": "grouped-bar--grouped-bar-05",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "grouped-bar-06",
+          "chart": "grouped-bar",
+          "scenario": "仅一个有效数值列也可自动出图",
+          "csv": "grouped-bar-06.csv",
+          "tsv": "grouped-bar-06.tsv",
+          "expected": {
+            "bars": [
+              [
+                10
+              ],
+              [
+                20
+              ]
+            ],
+            "export": true
+          },
+          "xlsx": "业务场景.xlsx",
+          "status": "fixture-written-not-product-tested",
+          "sheet": "grouped-bar-06",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 2,
+            "emitData": false,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "One selected value column",
+            "zh-CN": "仅一个数值列"
+          },
+          "publicId": "grouped-bar--grouped-bar-06",
+          "outcome": "inspect-result"
+        }
+      ]
+    },
+    "stacked-bar": {
+      "family": "comparison",
+      "scenarios": [
+        {
+          "id": "stacked-bar-01",
+          "chart": "stacked-bar",
+          "scenario": "渠道总量",
+          "csv": "stacked-bar-01.csv",
+          "tsv": "stacked-bar-01.tsv",
+          "expected": {
+            "totals": [
+              50,
+              55
+            ],
+            "percentNorth": [
+              60,
+              40
+            ],
+            "percentSouth": [
+              72.72727272727273,
+              27.272727272727273
+            ]
+          },
+          "xlsx": "业务场景.xlsx",
+          "status": "fixture-written-not-product-tested",
+          "sheet": "stacked-bar-01",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 2,
+            "emitData": false,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Channel totals and shares",
+            "zh-CN": "渠道总量与占比"
+          },
+          "publicId": "stacked-bar--stacked-bar-01",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "stacked-bar-02",
+          "chart": "stacked-bar",
+          "scenario": "正负分堆",
+          "csv": "stacked-bar-02.csv",
+          "tsv": "stacked-bar-02.tsv",
+          "expected": {
+            "positive": [
+              30,
+              20
+            ],
+            "negative": [
+              -10,
+              -5
+            ],
+            "net": [
+              20,
+              15
+            ],
+            "percentError": "negative-value"
+          },
+          "xlsx": "业务场景.xlsx",
+          "status": "fixture-written-not-product-tested",
+          "sheet": "stacked-bar-02",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 2,
+            "emitData": false,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Separate positive and negative stacks",
+            "zh-CN": "正负分堆"
+          },
+          "publicId": "stacked-bar--stacked-bar-02",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "stacked-bar-03",
+          "chart": "stacked-bar",
+          "scenario": "缺测与零",
+          "csv": "stacked-bar-03.csv",
+          "tsv": "stacked-bar-03.tsv",
+          "expected": {
+            "knownTotals": [
+              20,
+              40
+            ],
+            "partial": [
+              false,
+              true
+            ],
+            "percentSouth": "gap"
+          },
+          "xlsx": "业务场景.xlsx",
+          "status": "fixture-written-not-product-tested",
+          "sheet": "stacked-bar-03",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 2,
+            "emitData": false,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Missing values versus zero",
+            "zh-CN": "缺测与零"
+          },
+          "publicId": "stacked-bar--stacked-bar-03",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "stacked-bar-04",
+          "chart": "stacked-bar",
+          "scenario": "重复类别",
+          "csv": "stacked-bar-04.csv",
+          "tsv": "stacked-bar-04.tsv",
+          "expected": {
+            "keepRows": 3,
+            "sumRows": 2,
+            "sumA": [
+              30,
+              10
+            ]
+          },
+          "xlsx": "业务场景.xlsx",
+          "status": "fixture-written-not-product-tested",
+          "sheet": "stacked-bar-04",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 3,
+            "emitData": false,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Repeated categories",
+            "zh-CN": "重复类别"
+          },
+          "publicId": "stacked-bar--stacked-bar-04",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "stacked-bar-05",
+          "chart": "stacked-bar",
+          "scenario": "零分母",
+          "csv": "stacked-bar-05.csv",
+          "tsv": "stacked-bar-05.tsv",
+          "expected": {
+            "percentA": "gap",
+            "percentB": [
+              50,
+              50
+            ]
+          },
+          "xlsx": "业务场景.xlsx",
+          "status": "fixture-written-not-product-tested",
+          "sheet": "stacked-bar-05",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 2,
+            "emitData": false,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Zero percentage denominator",
+            "zh-CN": "零百分比分母"
+          },
+          "publicId": "stacked-bar--stacked-bar-05",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "stacked-bar-06",
+          "chart": "stacked-bar",
+          "scenario": "汇总不能补零",
+          "csv": "stacked-bar-06.csv",
+          "tsv": "stacked-bar-06.tsv",
+          "expected": {
+            "sumA": [
+              30,
+              null
+            ],
+            "knownTotalA": 30,
+            "partialA": true
+          },
+          "xlsx": "业务场景.xlsx",
+          "status": "fixture-written-not-product-tested",
+          "sheet": "stacked-bar-06",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 3,
+            "emitData": false,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Missing values in aggregation",
+            "zh-CN": "汇总中的缺值"
+          },
+          "publicId": "stacked-bar--stacked-bar-06",
+          "outcome": "inspect-result"
+        }
+      ]
+    },
+    "doughnut": {
+      "family": "extended",
+      "scenarios": [
+        {
+          "id": "01-marketing",
+          "sheet": "01-marketing",
+          "headers": [
+            "Label",
+            "Value"
+          ],
+          "expectedValues": [
+            50,
+            30,
+            20
+          ],
+          "chart": "doughnut",
+          "csv": "01-marketing.csv",
+          "tsv": "01-marketing.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 3,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Marketing shares",
+            "zh-CN": "营销份额"
+          },
+          "publicId": "doughnut--01-marketing",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "02-survey",
+          "sheet": "02-survey",
+          "headers": [
+            "Label",
+            "Value"
+          ],
+          "expectedValues": [
+            7,
+            2,
+            1
+          ],
+          "chart": "doughnut",
+          "csv": "02-survey.csv",
+          "tsv": "02-survey.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 3,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Survey shares",
+            "zh-CN": "问卷份额"
+          },
+          "publicId": "doughnut--02-survey",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "03-repeat-zero",
+          "sheet": "03-repeat-zero",
+          "headers": [
+            "Label",
+            "Value"
+          ],
+          "expectedValues": [
+            10,
+            0,
+            20
+          ],
+          "chart": "doughnut",
+          "csv": "03-repeat-zero.csv",
+          "tsv": "03-repeat-zero.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 3,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Repeated labels and zero",
+            "zh-CN": "重名与零"
+          },
+          "publicId": "doughnut--03-repeat-zero",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "04-decimals",
+          "sheet": "04-decimals",
+          "headers": [
+            "Label",
+            "Value"
+          ],
+          "expectedValues": [
+            0.125,
+            0.375
+          ],
+          "chart": "doughnut",
+          "csv": "04-decimals.csv",
+          "tsv": "04-decimals.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 2,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Decimal amounts",
+            "zh-CN": "小数数量"
+          },
+          "publicId": "doughnut--04-decimals",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "05-negative",
+          "sheet": "05-negative",
+          "headers": [
+            "Label",
+            "Value"
+          ],
+          "error": "category_value",
+          "chart": "doughnut",
+          "csv": "05-negative.csv",
+          "tsv": "05-negative.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 2,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Reject negative shares",
+            "zh-CN": "拒绝负份额"
+          },
+          "publicId": "doughnut--05-negative",
+          "outcome": "correction-required"
+        },
+        {
+          "id": "06-empty-total",
+          "sheet": "06-empty-total",
+          "headers": [
+            "Label",
+            "Value"
+          ],
+          "error": "category_total",
+          "chart": "doughnut",
+          "csv": "06-empty-total.csv",
+          "tsv": "06-empty-total.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 2,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Empty or zero total",
+            "zh-CN": "空或零总量"
+          },
+          "publicId": "doughnut--06-empty-total",
+          "outcome": "correction-required"
+        }
+      ]
+    },
+    "area": {
+      "family": "extended",
+      "scenarios": [
+        {
+          "id": "01-sales",
+          "sheet": "01-sales",
+          "headers": [
+            "Month",
+            "Online",
+            "Retail"
+          ],
+          "expectedSeries": [
+            [
+              25,
+              38,
+              34
+            ],
+            [
+              15,
+              22,
+              20
+            ]
+          ],
+          "chart": "area",
+          "csv": "01-sales.csv",
+          "tsv": "01-sales.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 3,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Sales by month",
+            "zh-CN": "月度销售"
+          },
+          "publicId": "area--01-sales",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "02-gaps-negative",
+          "sheet": "02-gaps-negative",
+          "headers": [
+            "Month",
+            "Net"
+          ],
+          "expectedSeries": [
+            [
+              3,
+              null,
+              -2
+            ]
+          ],
+          "chart": "area",
+          "csv": "02-gaps-negative.csv",
+          "tsv": "02-gaps-negative.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 3,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Gaps and negative measurements",
+            "zh-CN": "断点与负数"
+          },
+          "publicId": "area--02-gaps-negative",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "03-dates",
+          "sheet": "03-dates",
+          "headers": [
+            "Date",
+            "Orders"
+          ],
+          "expectedSeries": [
+            [
+              12,
+              19,
+              16
+            ]
+          ],
+          "chart": "area",
+          "csv": "03-dates.csv",
+          "tsv": "03-dates.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 3,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Ordered dates",
+            "zh-CN": "有序日期"
+          },
+          "publicId": "area--03-dates",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "04-identifiers",
+          "sheet": "04-identifiers",
+          "headers": [
+            "Stage",
+            "Value"
+          ],
+          "expectedSeries": [
+            [
+              1,
+              2,
+              0
+            ]
+          ],
+          "chart": "area",
+          "csv": "04-identifiers.csv",
+          "tsv": "04-identifiers.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 3,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Numeric-looking identifiers",
+            "zh-CN": "像数字的编号"
+          },
+          "publicId": "area--04-identifiers",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "05-nonnumeric",
+          "sheet": "05-nonnumeric",
+          "headers": [
+            "Label",
+            "Value"
+          ],
+          "error": "mapping",
+          "errorsByFormat": {
+            "xlsx": "series_empty"
+          },
+          "chart": "area",
+          "csv": "05-nonnumeric.csv",
+          "tsv": "05-nonnumeric.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 2,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Non-numeric measurements",
+            "zh-CN": "非数值观测"
+          },
+          "publicId": "area--05-nonnumeric",
+          "outcome": "correction-required"
+        },
+        {
+          "id": "06-2000-rows",
+          "sheet": "06-2000-rows",
+          "headers": [
+            "Day",
+            "Sales"
+          ],
+          "expectedRows": 2000,
+          "chart": "area",
+          "csv": "06-2000-rows.csv",
+          "tsv": "06-2000-rows.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 2000,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "2000-row example",
+            "zh-CN": "2000行示例"
+          },
+          "publicId": "area--06-2000-rows",
+          "outcome": "inspect-result"
+        }
+      ]
+    },
+    "scatter": {
+      "family": "basic",
+      "scenarios": [
+        {
+          "id": "scatter-01-lab",
+          "chart": "scatter",
+          "sheet": "01-lab",
+          "title": "实验测量：负坐标、缺测和样本名",
+          "csv": "01-lab.csv",
+          "tsv": "01-lab.tsv",
+          "workbook": "业务场景.xlsx",
+          "headers": [
+            "Temperature",
+            "Response",
+            "Sample"
+          ],
+          "mapping": {
+            "x": "Temperature",
+            "y": "Response",
+            "label": "Sample"
+          },
+          "expected": {
+            "rows": 60,
+            "parsedRows": 60,
+            "columns": 3,
+            "validPoints": 56
+          },
+          "checks": [
+            "缺Y整对跳过，样本名不串行",
+            "0和负坐标保留；轴范围及点样式"
+          ],
+          "titles": {
+            "en": "Lab measurements with missing responses",
+            "zh-CN": "含缺测响应的实验测量"
+          },
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 60,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "publicId": "scatter--scatter-01-lab",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "scatter-02-regression",
+          "chart": "scatter",
+          "sheet": "02-regression",
+          "title": "校准曲线：可手算的线性拟合",
+          "csv": "02-regression.csv",
+          "tsv": "02-regression.tsv",
+          "workbook": "业务场景.xlsx",
+          "headers": [
+            "X",
+            "Y",
+            "Sample"
+          ],
+          "mapping": {
+            "x": "X",
+            "y": "Y",
+            "label": "Sample"
+          },
+          "expected": {
+            "rows": 21,
+            "parsedRows": 21,
+            "columns": 3,
+            "validPoints": 21
+          },
+          "checks": [
+            "真实X拟合应为y=2x+3",
+            "调换输入行不改变拟合关系"
+          ],
+          "titles": {
+            "en": "Known calibration line",
+            "zh-CN": "已知关系的校准线"
+          },
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 21,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "publicId": "scatter--scatter-02-regression",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "scatter-03-campaign",
+          "chart": "scatter",
+          "sheet": "03-campaign",
+          "title": "投放活动：费用与注册",
+          "csv": "03-campaign.csv",
+          "tsv": "03-campaign.tsv",
+          "workbook": "业务场景.xlsx",
+          "headers": [
+            "Spend",
+            "Signups",
+            "Campaign"
+          ],
+          "mapping": {
+            "x": "Spend",
+            "y": "Signups",
+            "label": "Campaign"
+          },
+          "expected": {
+            "rows": 100,
+            "parsedRows": 100,
+            "columns": 3,
+            "validPoints": 100
+          },
+          "checks": [
+            "点名和提示别名、数值格式",
+            "密集点、趋势和PNG/SVG"
+          ],
+          "titles": {
+            "en": "Campaign spend and signups",
+            "zh-CN": "推广费用与注册数"
+          },
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 100,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "publicId": "scatter--scatter-03-campaign",
+          "outcome": "inspect-result"
+        }
+      ]
+    },
+    "histogram": {
+      "family": "basic",
+      "scenarios": [
+        {
+          "id": "histogram-01-duration",
+          "chart": "histogram",
+          "sheet": "01-duration",
+          "title": "会话时长：偏态分布",
+          "csv": "01-duration.csv",
+          "tsv": "01-duration.tsv",
+          "workbook": "业务场景.xlsx",
+          "headers": [
+            "Minutes"
+          ],
+          "mapping": {
+            "value": "Minutes"
+          },
+          "expected": {
+            "rows": 180,
+            "parsedRows": 180,
+            "columns": 1,
+            "validPoints": 180,
+            "minimum": 0.07,
+            "maximum": 52.93
+          },
+          "checks": [
+            "Auto与手动分箱总计始终180",
+            "长尾、连续箱、PNG/SVG"
+          ],
+          "titles": {
+            "en": "Session durations",
+            "zh-CN": "会话时长分布"
+          },
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 180,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "publicId": "histogram--histogram-01-duration",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "histogram-02-boundaries",
+          "chart": "histogram",
+          "sheet": "02-boundaries",
+          "title": "测量区间：端点归属",
+          "csv": "02-boundaries.csv",
+          "tsv": "02-boundaries.tsv",
+          "workbook": "业务场景.xlsx",
+          "headers": [
+            "Value"
+          ],
+          "mapping": {
+            "value": "Value"
+          },
+          "expected": {
+            "rows": 8,
+            "parsedRows": 8,
+            "columns": 1,
+            "validPoints": 8,
+            "minimum": 0,
+            "maximum": 4
+          },
+          "checks": [
+            "在现有界面选5箱，计数依次2、1、2、1、2，总计8",
+            "最大值进入最后一箱，不重复计数；内部2箱算法断言不等于界面可选2箱"
+          ],
+          "titles": {
+            "en": "Bin boundary values",
+            "zh-CN": "分箱边界值"
+          },
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 8,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "publicId": "histogram--histogram-02-boundaries",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "histogram-03-constant",
+          "chart": "histogram",
+          "sheet": "03-constant",
+          "title": "校准常量：零宽范围",
+          "csv": "03-constant.csv",
+          "tsv": "03-constant.tsv",
+          "workbook": "业务场景.xlsx",
+          "headers": [
+            "Value"
+          ],
+          "mapping": {
+            "value": "Value"
+          },
+          "expected": {
+            "rows": 40,
+            "parsedRows": 40,
+            "columns": 1,
+            "validPoints": 40,
+            "minimum": 7,
+            "maximum": 7
+          },
+          "checks": [
+            "单箱总计40，没有NaN或零宽坏图",
+            "切换箱数不丢观测"
+          ],
+          "titles": {
+            "en": "Forty identical observations",
+            "zh-CN": "40条相同观测"
+          },
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 40,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "publicId": "histogram--histogram-03-constant",
+          "outcome": "inspect-result"
+        }
+      ]
+    },
+    "stacked-area": {
+      "family": "comparison",
+      "scenarios": [
+        {
+          "id": "stacked-area-01",
+          "chart": "stacked-area",
+          "scenario": "已知累计层",
+          "csv": "stacked-area-01.csv",
+          "tsv": "stacked-area-01.tsv",
+          "expected": {
+            "totals": [
+              30,
+              45,
+              42
+            ],
+            "storeThickness": [
+              10,
+              15,
+              18
+            ]
+          },
+          "xlsx": "业务场景.xlsx",
+          "status": "fixture-written-not-product-tested",
+          "sheet": "stacked-area-01",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 3,
+            "emitData": false,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Known cumulative layers",
+            "zh-CN": "已知累计层"
+          },
+          "publicId": "stacked-area--stacked-area-01",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "stacked-area-02",
+          "chart": "stacked-area",
+          "scenario": "不等时间间隔",
+          "csv": "stacked-area-02.csv",
+          "tsv": "stacked-area-02.tsv",
+          "expected": {
+            "categoryIntervals": [
+              1,
+              1
+            ],
+            "timeIntervalsDays": [
+              1,
+              6
+            ],
+            "totals": [
+              15,
+              30,
+              45
+            ]
+          },
+          "xlsx": "业务场景.xlsx",
+          "status": "fixture-written-not-product-tested",
+          "sheet": "stacked-area-02",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 3,
+            "emitData": false,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Unequal time intervals",
+            "zh-CN": "不等时间间隔"
+          },
+          "publicId": "stacked-area--stacked-area-02",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "stacked-area-03",
+          "chart": "stacked-area",
+          "scenario": "重复连续X",
+          "csv": "stacked-area-03.csv",
+          "tsv": "stacked-area-03.tsv",
+          "expected": {
+            "timeKeepError": "duplicate-x",
+            "sumFirst": [
+              30,
+              15
+            ],
+            "categoryRows": 3
+          },
+          "xlsx": "业务场景.xlsx",
+          "status": "fixture-written-not-product-tested",
+          "sheet": "stacked-area-03",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 3,
+            "emitData": false,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Repeated continuous X",
+            "zh-CN": "重复连续横轴值"
+          },
+          "publicId": "stacked-area--stacked-area-03",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "stacked-area-04",
+          "chart": "stacked-area",
+          "scenario": "缺测与补零",
+          "csv": "stacked-area-04.csv",
+          "tsv": "stacked-area-04.tsv",
+          "expected": {
+            "gapTotals": [
+              30,
+              null,
+              42
+            ],
+            "zeroTotals": [
+              30,
+              30,
+              42
+            ],
+            "originalCellPreserved": true
+          },
+          "xlsx": "业务场景.xlsx",
+          "status": "fixture-written-not-product-tested",
+          "sheet": "stacked-area-04",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 3,
+            "emitData": false,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Gaps versus explicit zero filling",
+            "zh-CN": "断点与明确补零"
+          },
+          "publicId": "stacked-area--stacked-area-04",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "stacked-area-05",
+          "chart": "stacked-area",
+          "scenario": "负值拒绝",
+          "csv": "stacked-area-05.csv",
+          "tsv": "stacked-area-05.tsv",
+          "expected": {
+            "error": "negative-value",
+            "export": false
+          },
+          "xlsx": "业务场景.xlsx",
+          "status": "fixture-written-not-product-tested",
+          "sheet": "stacked-area-05",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 2,
+            "emitData": false,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Reject negative parts",
+            "zh-CN": "拒绝负组成"
+          },
+          "publicId": "stacked-area--stacked-area-05",
+          "outcome": "correction-required"
+        },
+        {
+          "id": "stacked-area-06",
+          "chart": "stacked-area",
+          "scenario": "乱序与零分母",
+          "csv": "stacked-area-06.csv",
+          "tsv": "stacked-area-06.tsv",
+          "expected": {
+            "numberUnsortedError": "x-not-increasing",
+            "sortByX": [
+              1,
+              2,
+              3
+            ],
+            "percentZero": "gap"
+          },
+          "xlsx": "业务场景.xlsx",
+          "status": "fixture-written-not-product-tested",
+          "sheet": "stacked-area-06",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 3,
+            "emitData": false,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Unsorted X and zero totals",
+            "zh-CN": "乱序横轴与零总量"
+          },
+          "publicId": "stacked-area--stacked-area-06",
+          "outcome": "inspect-result"
+        }
+      ]
+    },
+    "bubble": {
+      "family": "extended",
+      "scenarios": [
+        {
+          "id": "01-campaigns",
+          "sheet": "Campaigns",
+          "headers": [
+            "Spend",
+            "Signups",
+            "Customers",
+            "Campaign"
+          ],
+          "x": "Spend",
+          "ys": [
+            "Signups"
+          ],
+          "radius": "Customers",
+          "label": "Campaign",
+          "expected": [
+            [
+              [
+                1200,
+                42,
+                10
+              ],
+              [
+                2500,
+                76,
+                25
+              ],
+              [
+                4200,
+                110,
+                45
+              ],
+              [
+                6500,
+                150,
+                70
+              ]
+            ]
+          ],
+          "chart": "bubble",
+          "csv": "01-campaigns.csv",
+          "tsv": "01-campaigns.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 4,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Campaign outcomes",
+            "zh-CN": "活动结果"
+          },
+          "publicId": "bubble--01-campaigns",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "02-multiple-outcomes",
+          "sheet": "Multiple outcomes",
+          "headers": [
+            "X",
+            "Y1",
+            "Y2",
+            "Radius"
+          ],
+          "x": "X",
+          "ys": [
+            "Y1",
+            "Y2"
+          ],
+          "radius": "Radius",
+          "expected": [
+            [
+              [
+                1,
+                2,
+                2
+              ],
+              [
+                2,
+                3,
+                4
+              ],
+              [
+                3,
+                4,
+                3
+              ]
+            ],
+            [
+              [
+                1,
+                5,
+                2
+              ],
+              [
+                2,
+                7,
+                4
+              ],
+              [
+                3,
+                9,
+                3
+              ]
+            ]
+          ],
+          "chart": "bubble",
+          "csv": "02-multiple-outcomes.csv",
+          "tsv": "02-multiple-outcomes.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 3,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Multiple outcome columns",
+            "zh-CN": "多个结果列"
+          },
+          "publicId": "bubble--02-multiple-outcomes",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "03-large-and-overlap",
+          "sheet": "Large and overlap",
+          "headers": [
+            "X",
+            "Y",
+            "Radius"
+          ],
+          "x": "X",
+          "ys": [
+            "Y"
+          ],
+          "radius": "Radius",
+          "expected": [
+            [
+              [
+                0,
+                0,
+                100
+              ],
+              [
+                10,
+                10,
+                200
+              ],
+              [
+                10,
+                10,
+                50
+              ]
+            ]
+          ],
+          "chart": "bubble",
+          "csv": "03-large-and-overlap.csv",
+          "tsv": "03-large-and-overlap.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 3,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Large and overlapping bubbles",
+            "zh-CN": "大小悬殊与重叠"
+          },
+          "publicId": "bubble--03-large-and-overlap",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "04-zero-and-invalid",
+          "sheet": "Zero and invalid",
+          "headers": [
+            "X",
+            "Y",
+            "Radius"
+          ],
+          "x": "X",
+          "ys": [
+            "Y"
+          ],
+          "radius": "Radius",
+          "expected": [
+            [
+              [
+                -1,
+                -2,
+                3
+              ]
+            ]
+          ],
+          "chart": "bubble",
+          "csv": "04-zero-and-invalid.csv",
+          "tsv": "04-zero-and-invalid.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 4,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Zero sizes and invalid observations",
+            "zh-CN": "零大小与无效观测"
+          },
+          "publicId": "bubble--04-zero-and-invalid",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "05-no-visible-radius",
+          "sheet": "No visible radius",
+          "headers": [
+            "X",
+            "Y",
+            "Radius"
+          ],
+          "x": "X",
+          "ys": [
+            "Y"
+          ],
+          "radius": "Radius",
+          "error": "bubble_empty",
+          "chart": "bubble",
+          "csv": "05-no-visible-radius.csv",
+          "tsv": "05-no-visible-radius.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 2,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "No visible bubble sizes",
+            "zh-CN": "没有可见气泡大小"
+          },
+          "publicId": "bubble--05-no-visible-radius",
+          "outcome": "correction-required"
+        },
+        {
+          "id": "06-missing-coordinate",
+          "sheet": "Missing coordinate",
+          "headers": [
+            "X",
+            "Y",
+            "Radius"
+          ],
+          "x": "X",
+          "ys": [
+            "Y"
+          ],
+          "radius": "Radius",
+          "error": "bubble_empty",
+          "chart": "bubble",
+          "csv": "06-missing-coordinate.csv",
+          "tsv": "06-missing-coordinate.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 2,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Missing coordinates",
+            "zh-CN": "缺失坐标"
+          },
+          "publicId": "bubble--06-missing-coordinate",
+          "outcome": "correction-required"
+        }
+      ]
+    },
+    "frequency": {
+      "family": "basic",
+      "scenarios": [
+        {
+          "id": "frequency-01-support",
+          "chart": "frequency",
+          "sheet": "01-support",
+          "title": "客服工单：重复主题与空值",
+          "csv": "01-support.csv",
+          "tsv": "01-support.tsv",
+          "workbook": "业务场景.xlsx",
+          "headers": [
+            "Topic"
+          ],
+          "mapping": {
+            "count": "Topic"
+          },
+          "expected": {
+            "rows": 240,
+            "parsedRows": 206,
+            "columns": 1,
+            "counts": {
+              "Billing": 69,
+              "Login": 69,
+              "Shipping": 34,
+              "退款": 34
+            }
+          },
+          "checks": [
+            "空值跳过；大小写与不同文本不自动合并",
+            "排序和横向只改变呈现，整数计数"
+          ],
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 240,
+            "emitData": true,
+            "emptyStringCells": [
+              [
+                6,
+                0
+              ],
+              [
+                13,
+                0
+              ],
+              [
+                20,
+                0
+              ],
+              [
+                27,
+                0
+              ],
+              [
+                34,
+                0
+              ],
+              [
+                41,
+                0
+              ],
+              [
+                48,
+                0
+              ],
+              [
+                55,
+                0
+              ],
+              [
+                62,
+                0
+              ],
+              [
+                69,
+                0
+              ],
+              [
+                76,
+                0
+              ],
+              [
+                83,
+                0
+              ],
+              [
+                90,
+                0
+              ],
+              [
+                97,
+                0
+              ],
+              [
+                104,
+                0
+              ],
+              [
+                111,
+                0
+              ],
+              [
+                118,
+                0
+              ],
+              [
+                125,
+                0
+              ],
+              [
+                132,
+                0
+              ],
+              [
+                139,
+                0
+              ],
+              [
+                146,
+                0
+              ],
+              [
+                153,
+                0
+              ],
+              [
+                160,
+                0
+              ],
+              [
+                167,
+                0
+              ],
+              [
+                174,
+                0
+              ],
+              [
+                181,
+                0
+              ],
+              [
+                188,
+                0
+              ],
+              [
+                195,
+                0
+              ],
+              [
+                202,
+                0
+              ],
+              [
+                209,
+                0
+              ],
+              [
+                216,
+                0
+              ],
+              [
+                223,
+                0
+              ],
+              [
+                230,
+                0
+              ],
+              [
+                237,
+                0
+              ]
+            ]
+          },
+          "titles": {
+            "en": "Support topics with blanks",
+            "zh-CN": "含空值的工单主题"
+          },
+          "publicId": "frequency--frequency-01-support",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "frequency-02-survey",
+          "chart": "frequency",
+          "sheet": "02-survey",
+          "title": "满意度调查：1—5评分",
+          "csv": "02-survey.csv",
+          "tsv": "02-survey.tsv",
+          "workbook": "业务场景.xlsx",
+          "headers": [
+            "Rating"
+          ],
+          "mapping": {
+            "count": "Rating"
+          },
+          "expected": {
+            "rows": 160,
+            "parsedRows": 160,
+            "columns": 1,
+            "counts": {
+              "1": 20,
+              "2": 20,
+              "3": 20,
+              "4": 40,
+              "5": 60
+            }
+          },
+          "checks": [
+            "原始响应计数，不把评分当已汇总数量",
+            "各类别次数总计160"
+          ],
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 160,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Survey ratings",
+            "zh-CN": "问卷评分"
+          },
+          "publicId": "frequency--frequency-02-survey",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "frequency-03-long-labels",
+          "chart": "frequency",
+          "sheet": "03-long-labels",
+          "title": "事件分类：长文本、大小写与Unicode",
+          "csv": "03-long-labels.csv",
+          "tsv": "03-long-labels.tsv",
+          "workbook": "业务场景.xlsx",
+          "headers": [
+            "Event"
+          ],
+          "mapping": {
+            "count": "Event"
+          },
+          "expected": {
+            "rows": 75,
+            "parsedRows": 75,
+            "columns": 1,
+            "counts": {
+              "Search": 15,
+              "search": 15,
+              "Email, newsletter": 15,
+              "社区活动 — long campaign name": 15,
+              "Direct\nreturn": 15
+            }
+          },
+          "checks": [
+            "Search和search独立；引号换行读回一致",
+            "长类别横向及完整摘要/标签显示"
+          ],
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 75,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Case, Unicode and long labels",
+            "zh-CN": "大小写、Unicode与长标签"
+          },
+          "publicId": "frequency--frequency-03-long-labels",
+          "outcome": "inspect-result"
+        }
+      ]
+    },
+    "dot": {
+      "family": "basic",
+      "scenarios": [
+        {
+          "id": "dot-01-classroom",
+          "chart": "dot",
+          "sheet": "01-classroom",
+          "title": "班级成绩：三组重复值",
+          "csv": "01-classroom.csv",
+          "tsv": "01-classroom.tsv",
+          "workbook": "业务场景.xlsx",
+          "headers": [
+            "Class",
+            "Score"
+          ],
+          "mapping": {
+            "value": "Score",
+            "group": "Class"
+          },
+          "expected": {
+            "rows": 90,
+            "parsedRows": 90,
+            "columns": 2,
+            "validPoints": 90,
+            "minimum": 60,
+            "maximum": 95,
+            "stacks": {
+              "60": 9,
+              "65": 9,
+              "70": 18,
+              "75": 9,
+              "80": 27,
+              "90": 9,
+              "95": 9
+            }
+          },
+          "checks": [
+            "总点数90，关闭分组合并同值堆叠",
+            "每个堆叠最高层等于该值次数"
+          ],
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 90,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Classroom scores",
+            "zh-CN": "班级成绩"
+          },
+          "publicId": "dot--dot-01-classroom",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "dot-02-precision",
+          "chart": "dot",
+          "sheet": "02-precision",
+          "title": "设备误差：小数、负数和零",
+          "csv": "02-precision.csv",
+          "tsv": "02-precision.tsv",
+          "workbook": "业务场景.xlsx",
+          "headers": [
+            "Batch",
+            "Error"
+          ],
+          "mapping": {
+            "value": "Error",
+            "group": "Batch"
+          },
+          "expected": {
+            "rows": 48,
+            "parsedRows": 48,
+            "columns": 2,
+            "validPoints": 48,
+            "minimum": -0.5,
+            "maximum": 0.5,
+            "stacks": {
+              "-0.5": 8,
+              "-0.25": 8,
+              "0": 8,
+              "0.25": 8,
+              "0.5": 16
+            }
+          },
+          "checks": [
+            "不把不同小数误差合并",
+            "数值精度、点大小和分组图例"
+          ],
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 48,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Decimal signed errors",
+            "zh-CN": "带符号小数误差"
+          },
+          "publicId": "dot--dot-02-precision",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "dot-03-delivery",
+          "chart": "dot",
+          "sheet": "03-delivery",
+          "title": "送达天数：缺口和离群值",
+          "csv": "03-delivery.csv",
+          "tsv": "03-delivery.tsv",
+          "workbook": "业务场景.xlsx",
+          "headers": [
+            "Team",
+            "Days"
+          ],
+          "mapping": {
+            "value": "Days",
+            "group": "Team"
+          },
+          "expected": {
+            "rows": 72,
+            "parsedRows": 72,
+            "columns": 2,
+            "validPoints": 72,
+            "minimum": 1,
+            "maximum": 20,
+            "stacks": {
+              "1": 8,
+              "2": 16,
+              "3": 24,
+              "5": 8,
+              "8": 8,
+              "20": 8
+            }
+          },
+          "checks": [
+            "同值重复可见；20天离群点保留",
+            "换列、清空与恢复示例"
+          ],
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 72,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Delivery times and outliers",
+            "zh-CN": "送达天数与离群值"
+          },
+          "publicId": "dot--dot-03-delivery",
+          "outcome": "inspect-result"
+        }
+      ]
+    },
+    "boxplot": {
+      "family": "extended",
+      "scenarios": [
+        {
+          "id": "01-class-scores",
+          "sheet": "Class scores",
+          "mode": "raw",
+          "headers": [
+            "Group",
+            "Value"
+          ],
+          "expected": [
+            {
+              "label": "Class A",
+              "values": [
+                8,
+                12.0,
+                16.0,
+                20.0,
+                25
+              ],
+              "outliers": []
+            },
+            {
+              "label": "Class B",
+              "values": [
+                12,
+                17.0,
+                21.0,
+                25.0,
+                30
+              ],
+              "outliers": []
+            },
+            {
+              "label": "Class C",
+              "values": [
+                10,
+                15.0,
+                20.0,
+                24.0,
+                29
+              ],
+              "outliers": []
+            }
+          ],
+          "chart": "boxplot",
+          "csv": "01-class-scores.csv",
+          "tsv": "01-class-scores.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 15,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Scores by class",
+            "zh-CN": "各班成绩"
+          },
+          "publicId": "boxplot--01-class-scores",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "02-delivery-times",
+          "sheet": "Delivery times",
+          "mode": "raw",
+          "headers": [
+            "Group",
+            "Value"
+          ],
+          "expected": [
+            {
+              "label": "Standard",
+              "values": [
+                1,
+                2.75,
+                3.5,
+                5.25,
+                7
+              ],
+              "outliers": [
+                30
+              ]
+            },
+            {
+              "label": "Express",
+              "values": [
+                1,
+                1.75,
+                2.0,
+                3.25,
+                4
+              ],
+              "outliers": [
+                12
+              ]
+            }
+          ],
+          "chart": "boxplot",
+          "csv": "02-delivery-times.csv",
+          "tsv": "02-delivery-times.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 24,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Delivery times",
+            "zh-CN": "送达时长"
+          },
+          "publicId": "boxplot--02-delivery-times",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "03-zero-and-missing",
+          "sheet": "Zero and missing",
+          "mode": "raw",
+          "headers": [
+            "Group",
+            "Value"
+          ],
+          "expected": [
+            {
+              "label": "Control, A",
+              "values": [
+                -2,
+                0.0,
+                2.0,
+                2.0,
+                2
+              ],
+              "outliers": [
+                50
+              ]
+            },
+            {
+              "label": "Treatment",
+              "values": [
+                0,
+                0.0,
+                0.0,
+                0.0,
+                0
+              ],
+              "outliers": []
+            }
+          ],
+          "chart": "boxplot",
+          "csv": "03-zero-and-missing.csv",
+          "tsv": "03-zero-and-missing.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 12,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Zero, missing and outliers",
+            "zh-CN": "零、缺测与离群"
+          },
+          "publicId": "boxplot--03-zero-and-missing",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "04-five-numbers",
+          "sheet": "Five numbers",
+          "mode": "summary",
+          "headers": [
+            "Group",
+            "Min",
+            "Q1",
+            "Median",
+            "Q3",
+            "Max"
+          ],
+          "expected": [
+            {
+              "label": "North",
+              "values": [
+                1,
+                2,
+                3,
+                4,
+                100
+              ],
+              "outliers": []
+            },
+            {
+              "label": "South",
+              "values": [
+                -5,
+                0,
+                3,
+                5,
+                9
+              ],
+              "outliers": []
+            },
+            {
+              "label": "East",
+              "values": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outliers": []
+            }
+          ],
+          "chart": "boxplot",
+          "csv": "04-five-numbers.csv",
+          "tsv": "04-five-numbers.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 3,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Supplied five-number summaries",
+            "zh-CN": "输入五数摘要"
+          },
+          "publicId": "boxplot--04-five-numbers",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "05-invalid-summary",
+          "sheet": "Invalid summary",
+          "mode": "summary",
+          "headers": [
+            "Group",
+            "Min",
+            "Q1",
+            "Median",
+            "Q3",
+            "Max"
+          ],
+          "error": "box_order",
+          "chart": "boxplot",
+          "csv": "05-invalid-summary.csv",
+          "tsv": "05-invalid-summary.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 1,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Invalid summary ordering",
+            "zh-CN": "无效摘要顺序"
+          },
+          "publicId": "boxplot--05-invalid-summary",
+          "outcome": "correction-required"
+        },
+        {
+          "id": "06-small-exclusive",
+          "sheet": "Small exclusive",
+          "mode": "raw",
+          "quartile": "exc",
+          "headers": [
+            "Value"
+          ],
+          "error": "box_quartile",
+          "chart": "boxplot",
+          "csv": "06-small-exclusive.csv",
+          "tsv": "06-small-exclusive.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 2,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Small sample quartiles",
+            "zh-CN": "小样本分位数"
+          },
+          "publicId": "boxplot--06-small-exclusive",
+          "outcome": "correction-required"
+        }
+      ]
+    },
+    "bell": {
+      "family": "comparison",
+      "scenarios": [
+        {
+          "id": "bell-01",
+          "chart": "bell",
+          "scenario": "已知均值和SD",
+          "csv": "bell-01.csv",
+          "tsv": "bell-01.tsv",
+          "expected": {
+            "n": 5,
+            "mean": 10,
+            "sampleSD": 0.7071067811865476,
+            "populationSD": 0.6324555320336759
+          },
+          "xlsx": "业务场景.xlsx",
+          "status": "fixture-written-not-product-tested",
+          "sheet": "bell-01",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 5,
+            "emitData": false,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Known mean and standard deviation",
+            "zh-CN": "已知均值和标准差"
+          },
+          "publicId": "bell--bell-01",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "bell-02",
+          "chart": "bell",
+          "scenario": "无表头首值",
+          "csv": "bell-02.csv",
+          "tsv": "bell-02.tsv",
+          "expected": {
+            "headers": false,
+            "n": 5,
+            "mean": 10,
+            "headerOnFirstNumericWarning": true
+          },
+          "xlsx": "业务场景.xlsx",
+          "status": "fixture-written-not-product-tested",
+          "sheet": "bell-02",
+          "_source": {
+            "hasHeader": false,
+            "rowCount": 5,
+            "emitData": false,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "First observation without a header",
+            "zh-CN": "无表头首值"
+          },
+          "publicId": "bell--bell-02",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "bell-03",
+          "chart": "bell",
+          "scenario": "测量含缺测",
+          "csv": "bell-03.csv",
+          "tsv": "bell-03.tsv",
+          "expected": {
+            "n": 3,
+            "mean": 0,
+            "sampleSD": 2,
+            "invalidTextSkipped": 1,
+            "blankLineNotObservation": true
+          },
+          "xlsx": "业务场景.xlsx",
+          "status": "fixture-written-not-product-tested",
+          "sheet": "bell-03",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 5,
+            "emitData": false,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Missing and invalid measurements",
+            "zh-CN": "缺测与无效观测"
+          },
+          "publicId": "bell--bell-03",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "bell-04",
+          "chart": "bell",
+          "scenario": "零方差",
+          "csv": "bell-04.csv",
+          "tsv": "bell-04.tsv",
+          "expected": {
+            "error": "zero-variance",
+            "export": false
+          },
+          "xlsx": "业务场景.xlsx",
+          "status": "fixture-written-not-product-tested",
+          "sheet": "bell-04",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 3,
+            "emitData": false,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Zero variance",
+            "zh-CN": "零方差"
+          },
+          "publicId": "bell--bell-04",
+          "outcome": "correction-required"
+        },
+        {
+          "id": "bell-05",
+          "chart": "bell",
+          "scenario": "单样本",
+          "csv": "bell-05.csv",
+          "tsv": "bell-05.tsv",
+          "expected": {
+            "error": "not-enough-observations",
+            "export": false
+          },
+          "xlsx": "业务场景.xlsx",
+          "status": "fixture-written-not-product-tested",
+          "sheet": "bell-05",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 1,
+            "emitData": false,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Only one observation",
+            "zh-CN": "单条观测"
+          },
+          "publicId": "bell--bell-05",
+          "outcome": "correction-required"
+        },
+        {
+          "id": "bell-06",
+          "chart": "bell",
+          "scenario": "偏态时长",
+          "csv": "bell-06.csv",
+          "tsv": "bell-06.tsv",
+          "expected": {
+            "n": 6,
+            "mean": 5,
+            "normalityEstablished": false
+          },
+          "xlsx": "业务场景.xlsx",
+          "status": "fixture-written-not-product-tested",
+          "sheet": "bell-06",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 6,
+            "emitData": false,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Skewed durations",
+            "zh-CN": "偏态时长"
+          },
+          "publicId": "bell--bell-06",
+          "outcome": "inspect-result"
+        }
+      ]
+    },
+    "pareto": {
+      "family": "comparison",
+      "scenarios": [
+        {
+          "id": "pareto-01",
+          "chart": "pareto",
+          "scenario": "已知累计",
+          "csv": "pareto-01.csv",
+          "tsv": "pareto-01.tsv",
+          "expected": {
+            "order": [
+              "A",
+              "B",
+              "C"
+            ],
+            "values": [
+              60,
+              30,
+              10
+            ],
+            "cumulative": [
+              60,
+              90,
+              100
+            ]
+          },
+          "xlsx": "业务场景.xlsx",
+          "status": "fixture-written-not-product-tested",
+          "sheet": "pareto-01",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 3,
+            "emitData": false,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Known cumulative shares",
+            "zh-CN": "已知累计占比"
+          },
+          "publicId": "pareto--pareto-01",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "pareto-02",
+          "chart": "pareto",
+          "scenario": "重复原因",
+          "csv": "pareto-02.csv",
+          "tsv": "pareto-02.tsv",
+          "expected": {
+            "sumA": 60,
+            "order": [
+              "A",
+              "B",
+              "C"
+            ],
+            "cumulative": [
+              60,
+              90,
+              100
+            ]
+          },
+          "xlsx": "业务场景.xlsx",
+          "status": "fixture-written-not-product-tested",
+          "sheet": "pareto-02",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 4,
+            "emitData": false,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Repeated causes",
+            "zh-CN": "重复原因"
+          },
+          "publicId": "pareto--pareto-02",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "pareto-03",
+          "chart": "pareto",
+          "scenario": "并列稳定",
+          "csv": "pareto-03.csv",
+          "tsv": "pareto-03.tsv",
+          "expected": {
+            "order": [
+              "B",
+              "A",
+              "C"
+            ],
+            "cumulative": [
+              50,
+              100,
+              100
+            ]
+          },
+          "xlsx": "业务场景.xlsx",
+          "status": "fixture-written-not-product-tested",
+          "sheet": "pareto-03",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 3,
+            "emitData": false,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Stable ties and zero",
+            "zh-CN": "并列顺序与零"
+          },
+          "publicId": "pareto--pareto-03",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "pareto-04",
+          "chart": "pareto",
+          "scenario": "全零",
+          "csv": "pareto-04.csv",
+          "tsv": "pareto-04.tsv",
+          "expected": {
+            "error": "non-positive-total",
+            "export": false
+          },
+          "xlsx": "业务场景.xlsx",
+          "status": "fixture-written-not-product-tested",
+          "sheet": "pareto-04",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 2,
+            "emitData": false,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "All-zero total",
+            "zh-CN": "全零总量"
+          },
+          "publicId": "pareto--pareto-04",
+          "outcome": "correction-required"
+        },
+        {
+          "id": "pareto-05",
+          "chart": "pareto",
+          "scenario": "负值拒绝",
+          "csv": "pareto-05.csv",
+          "tsv": "pareto-05.tsv",
+          "expected": {
+            "error": "negative-value",
+            "export": false
+          },
+          "xlsx": "业务场景.xlsx",
+          "status": "fixture-written-not-product-tested",
+          "sheet": "pareto-05",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 2,
+            "emitData": false,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Reject negative values",
+            "zh-CN": "拒绝负值"
+          },
+          "publicId": "pareto--pareto-05",
+          "outcome": "correction-required"
+        },
+        {
+          "id": "pareto-06",
+          "chart": "pareto",
+          "scenario": "停机原因",
+          "csv": "pareto-06.csv",
+          "tsv": "pareto-06.tsv",
+          "expected": {
+            "total": 100,
+            "cumulative": [
+              45,
+              75,
+              90,
+              100
+            ],
+            "threshold80ReachedAt": "Setup"
+          },
+          "xlsx": "业务场景.xlsx",
+          "status": "fixture-written-not-product-tested",
+          "sheet": "pareto-06",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 4,
+            "emitData": false,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Downtime causes",
+            "zh-CN": "停机原因"
+          },
+          "publicId": "pareto--pareto-06",
+          "outcome": "inspect-result"
+        }
+      ]
+    },
+    "heatmap": {
+      "family": "comparison",
+      "scenarios": [
+        {
+          "id": "heatmap-01",
+          "chart": "heatmap",
+          "scenario": "零与缺测",
+          "csv": "heatmap-01.csv",
+          "tsv": "heatmap-01.tsv",
+          "expected": {
+            "numeric": 3,
+            "missing": 1,
+            "actualRange": [
+              -1,
+              2
+            ],
+            "autoDivergingDomain": [
+              -2,
+              2
+            ]
+          },
+          "xlsx": "业务场景.xlsx",
+          "status": "fixture-written-not-product-tested",
+          "sheet": "heatmap-01",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 2,
+            "emitData": false,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Zero and missing cells",
+            "zh-CN": "零与缺测格"
+          },
+          "publicId": "heatmap--heatmap-01",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "heatmap-02",
+          "chart": "heatmap",
+          "scenario": "长表重复坐标",
+          "csv": "heatmap-02.csv",
+          "tsv": "heatmap-02.tsv",
+          "expected": {
+            "sumNorthJan": 5,
+            "meanNorthJan": 2.5,
+            "validCountNorthJan": 2,
+            "numericCoordinates": 2
+          },
+          "xlsx": "业务场景.xlsx",
+          "status": "fixture-written-not-product-tested",
+          "sheet": "heatmap-02",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 3,
+            "emitData": false,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Repeated coordinates in long data",
+            "zh-CN": "长表重复坐标"
+          },
+          "publicId": "heatmap--heatmap-02",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "heatmap-03",
+          "chart": "heatmap",
+          "scenario": "正值发散",
+          "csv": "heatmap-03.csv",
+          "tsv": "heatmap-03.tsv",
+          "expected": {
+            "actualRange": [
+              10,
+              40
+            ],
+            "autoMidpoint": 25,
+            "autoDivergingDomain": [
+              10,
+              40
+            ]
+          },
+          "xlsx": "业务场景.xlsx",
+          "status": "fixture-written-not-product-tested",
+          "sheet": "heatmap-03",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 2,
+            "emitData": false,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Diverging colors for positive data",
+            "zh-CN": "正值发散色"
+          },
+          "publicId": "heatmap--heatmap-03",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "heatmap-04",
+          "chart": "heatmap",
+          "scenario": "常数矩阵",
+          "csv": "heatmap-04.csv",
+          "tsv": "heatmap-04.tsv",
+          "expected": {
+            "actualRange": [
+              5,
+              5
+            ],
+            "autoDomain": [
+              4,
+              6
+            ],
+            "numeric": 4
+          },
+          "xlsx": "业务场景.xlsx",
+          "status": "fixture-written-not-product-tested",
+          "sheet": "heatmap-04",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 2,
+            "emitData": false,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Constant matrix",
+            "zh-CN": "恒定矩阵"
+          },
+          "publicId": "heatmap--heatmap-04",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "heatmap-05",
+          "chart": "heatmap",
+          "scenario": "重名表头",
+          "csv": "heatmap-05.csv",
+          "tsv": "heatmap-05.tsv",
+          "expected": {
+            "numeric": 2,
+            "headerWarning": true,
+            "originalHeaders": [
+              "Store",
+              "Jan",
+              "Jan"
+            ],
+            "uniqueColumnIDs": true
+          },
+          "xlsx": "业务场景.xlsx",
+          "status": "fixture-written-not-product-tested",
+          "sheet": "heatmap-05",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 1,
+            "emitData": false,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Repeated column headings",
+            "zh-CN": "重复列名"
+          },
+          "publicId": "heatmap--heatmap-05",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "heatmap-06",
+          "chart": "heatmap",
+          "scenario": "重名行",
+          "csv": "heatmap-06.csv",
+          "tsv": "heatmap-06.tsv",
+          "expected": {
+            "matrixError": "duplicate-row-label",
+            "switchToLongNotAutomatic": true
+          },
+          "xlsx": "业务场景.xlsx",
+          "status": "fixture-written-not-product-tested",
+          "sheet": "heatmap-06",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 2,
+            "emitData": false,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Repeated matrix rows",
+            "zh-CN": "重复矩阵行"
+          },
+          "publicId": "heatmap--heatmap-06",
+          "outcome": "inspect-result"
+        }
+      ]
+    },
+    "radar": {
+      "family": "extended",
+      "scenarios": [
+        {
+          "id": "01-product-scores",
+          "sheet": "Product scores",
+          "headers": [
+            "Metric",
+            "Product A",
+            "Product B"
+          ],
+          "expected": {
+            "labels": [
+              "Quality",
+              "Speed",
+              "Support",
+              "Value",
+              "Ease of use"
+            ],
+            "datasets": [
+              [
+                85,
+                74,
+                92,
+                80,
+                88
+              ],
+              [
+                72,
+                90,
+                70,
+                88,
+                82
+              ]
+            ]
+          },
+          "chart": "radar",
+          "csv": "01-product-scores.csv",
+          "tsv": "01-product-scores.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 5,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Product rating profiles",
+            "zh-CN": "产品评分画像"
+          },
+          "publicId": "radar--01-product-scores",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "02-team-profiles",
+          "sheet": "Team profiles",
+          "headers": [
+            "Measure",
+            "Team East",
+            "Team West",
+            "Team Central"
+          ],
+          "expected": {
+            "labels": [
+              "Planning",
+              "Delivery",
+              "Quality",
+              "Support"
+            ],
+            "datasets": [
+              [
+                4.5,
+                4,
+                3.5,
+                4.5
+              ],
+              [
+                3,
+                4.5,
+                4,
+                4
+              ],
+              [
+                4,
+                3,
+                4.5,
+                3.5
+              ]
+            ]
+          },
+          "chart": "radar",
+          "csv": "02-team-profiles.csv",
+          "tsv": "02-team-profiles.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 4,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Team profiles",
+            "zh-CN": "团队画像"
+          },
+          "publicId": "radar--02-team-profiles",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "03-zero-values",
+          "sheet": "Zero values",
+          "headers": [
+            "Metric",
+            "Before",
+            "After"
+          ],
+          "expected": {
+            "labels": [
+              "One",
+              "Two",
+              "Three"
+            ],
+            "datasets": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                3,
+                2,
+                4
+              ]
+            ]
+          },
+          "chart": "radar",
+          "csv": "03-zero-values.csv",
+          "tsv": "03-zero-values.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 3,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Zero ratings",
+            "zh-CN": "零评分"
+          },
+          "publicId": "radar--03-zero-values",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "04-missing-score",
+          "sheet": "Missing score",
+          "headers": [
+            "Metric",
+            "Score"
+          ],
+          "error": "radar_value",
+          "chart": "radar",
+          "csv": "04-missing-score.csv",
+          "tsv": "04-missing-score.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 3,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Missing rating",
+            "zh-CN": "缺失评分"
+          },
+          "publicId": "radar--04-missing-score",
+          "outcome": "correction-required"
+        },
+        {
+          "id": "05-duplicate-measure",
+          "sheet": "Duplicate measure",
+          "headers": [
+            "Metric",
+            "Score"
+          ],
+          "error": "radar_measures",
+          "chart": "radar",
+          "csv": "05-duplicate-measure.csv",
+          "tsv": "05-duplicate-measure.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 3,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Repeated metric names",
+            "zh-CN": "重复指标名"
+          },
+          "publicId": "radar--05-duplicate-measure",
+          "outcome": "correction-required"
+        },
+        {
+          "id": "06-negative-score",
+          "sheet": "Negative score",
+          "headers": [
+            "Metric",
+            "Score"
+          ],
+          "error": "radar_value",
+          "chart": "radar",
+          "csv": "06-negative-score.csv",
+          "tsv": "06-negative-score.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 3,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Negative rating",
+            "zh-CN": "负评分"
+          },
+          "publicId": "radar--06-negative-score",
+          "outcome": "correction-required"
+        }
+      ]
+    },
+    "polar": {
+      "family": "extended",
+      "scenarios": [
+        {
+          "id": "01-marketing",
+          "sheet": "01-marketing",
+          "headers": [
+            "Label",
+            "Value"
+          ],
+          "expectedValues": [
+            50,
+            30,
+            20
+          ],
+          "chart": "polar",
+          "csv": "01-marketing.csv",
+          "tsv": "01-marketing.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 3,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Marketing quantities",
+            "zh-CN": "营销数量"
+          },
+          "publicId": "polar--01-marketing",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "02-survey",
+          "sheet": "02-survey",
+          "headers": [
+            "Label",
+            "Value"
+          ],
+          "expectedValues": [
+            7,
+            2,
+            1
+          ],
+          "chart": "polar",
+          "csv": "02-survey.csv",
+          "tsv": "02-survey.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 3,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Survey quantities",
+            "zh-CN": "问卷数量"
+          },
+          "publicId": "polar--02-survey",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "03-repeat-zero",
+          "sheet": "03-repeat-zero",
+          "headers": [
+            "Label",
+            "Value"
+          ],
+          "expectedValues": [
+            10,
+            0,
+            20
+          ],
+          "chart": "polar",
+          "csv": "03-repeat-zero.csv",
+          "tsv": "03-repeat-zero.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 3,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Repeated labels and zero",
+            "zh-CN": "重名与零"
+          },
+          "publicId": "polar--03-repeat-zero",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "04-decimals",
+          "sheet": "04-decimals",
+          "headers": [
+            "Label",
+            "Value"
+          ],
+          "expectedValues": [
+            0.125,
+            0.375
+          ],
+          "chart": "polar",
+          "csv": "04-decimals.csv",
+          "tsv": "04-decimals.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 2,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Decimal quantities",
+            "zh-CN": "小数数量"
+          },
+          "publicId": "polar--04-decimals",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "05-negative",
+          "sheet": "05-negative",
+          "headers": [
+            "Label",
+            "Value"
+          ],
+          "error": "category_value",
+          "chart": "polar",
+          "csv": "05-negative.csv",
+          "tsv": "05-negative.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 2,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Reject negative values",
+            "zh-CN": "拒绝负值"
+          },
+          "publicId": "polar--05-negative",
+          "outcome": "correction-required"
+        },
+        {
+          "id": "06-empty-total",
+          "sheet": "06-empty-total",
+          "headers": [
+            "Label",
+            "Value"
+          ],
+          "error": "category_total",
+          "chart": "polar",
+          "csv": "06-empty-total.csv",
+          "tsv": "06-empty-total.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 2,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Empty or zero total",
+            "zh-CN": "空或零总量"
+          },
+          "publicId": "polar--06-empty-total",
+          "outcome": "correction-required"
+        }
+      ]
+    },
+    "treemap": {
+      "family": "extended",
+      "scenarios": [
+        {
+          "id": "01-budget",
+          "sheet": "01-budget",
+          "headers": [
+            "Team",
+            "Department",
+            "Budget"
+          ],
+          "parent": "Department",
+          "expectedNodes": [
+            {
+              "name": "Product",
+              "value": 60,
+              "children": [
+                {
+                  "name": "Dev",
+                  "value": 40
+                },
+                {
+                  "name": "Design",
+                  "value": 20
+                }
+              ]
+            },
+            {
+              "name": "Operations",
+              "value": 40,
+              "children": [
+                {
+                  "name": "Support",
+                  "value": 30
+                },
+                {
+                  "name": "Finance",
+                  "value": 10
+                }
+              ]
+            }
+          ],
+          "chart": "treemap",
+          "csv": "01-budget.csv",
+          "tsv": "01-budget.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 4,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Department and team budget",
+            "zh-CN": "部门与团队预算"
+          },
+          "publicId": "treemap--01-budget",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "02-duplicate-path",
+          "sheet": "02-duplicate-path",
+          "headers": [
+            "Team",
+            "Department",
+            "Budget"
+          ],
+          "parent": "Department",
+          "expectedNodes": [
+            {
+              "name": "A",
+              "value": 30,
+              "children": [
+                {
+                  "name": "Dev",
+                  "value": 30
+                }
+              ]
+            },
+            {
+              "name": "B",
+              "value": 7,
+              "children": [
+                {
+                  "name": "Dev",
+                  "value": 7
+                }
+              ]
+            }
+          ],
+          "chart": "treemap",
+          "csv": "02-duplicate-path.csv",
+          "tsv": "02-duplicate-path.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 3,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Duplicate parent-leaf paths",
+            "zh-CN": "重复父叶路径"
+          },
+          "publicId": "treemap--02-duplicate-path",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "03-single-level",
+          "sheet": "03-single-level",
+          "headers": [
+            "Label",
+            "Value"
+          ],
+          "expectedNodes": [
+            {
+              "name": "A",
+              "value": 25
+            },
+            {
+              "name": "B",
+              "value": 75
+            }
+          ],
+          "chart": "treemap",
+          "csv": "03-single-level.csv",
+          "tsv": "03-single-level.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 2,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "A single hierarchy level",
+            "zh-CN": "单层结构"
+          },
+          "publicId": "treemap--03-single-level",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "04-zero-area",
+          "sheet": "04-zero-area",
+          "headers": [
+            "Label",
+            "Value"
+          ],
+          "expectedNodes": [
+            {
+              "name": "B",
+              "value": 10
+            }
+          ],
+          "chart": "treemap",
+          "csv": "04-zero-area.csv",
+          "tsv": "04-zero-area.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 2,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Zero-area values",
+            "zh-CN": "零面积值"
+          },
+          "publicId": "treemap--04-zero-area",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "05-negative",
+          "sheet": "05-negative",
+          "headers": [
+            "Label",
+            "Value"
+          ],
+          "error": "category_value",
+          "chart": "treemap",
+          "csv": "05-negative.csv",
+          "tsv": "05-negative.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 2,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Reject negative area",
+            "zh-CN": "拒绝负面积"
+          },
+          "publicId": "treemap--05-negative",
+          "outcome": "correction-required"
+        },
+        {
+          "id": "06-2000-rows",
+          "sheet": "06-2000-rows",
+          "headers": [
+            "Label",
+            "Value"
+          ],
+          "expectedNodes": [
+            {
+              "name": "Category 0",
+              "value": 100
+            },
+            {
+              "name": "Category 1",
+              "value": 100
+            },
+            {
+              "name": "Category 2",
+              "value": 100
+            },
+            {
+              "name": "Category 3",
+              "value": 100
+            },
+            {
+              "name": "Category 4",
+              "value": 100
+            },
+            {
+              "name": "Category 5",
+              "value": 100
+            },
+            {
+              "name": "Category 6",
+              "value": 100
+            },
+            {
+              "name": "Category 7",
+              "value": 100
+            },
+            {
+              "name": "Category 8",
+              "value": 100
+            },
+            {
+              "name": "Category 9",
+              "value": 100
+            },
+            {
+              "name": "Category 10",
+              "value": 100
+            },
+            {
+              "name": "Category 11",
+              "value": 100
+            },
+            {
+              "name": "Category 12",
+              "value": 100
+            },
+            {
+              "name": "Category 13",
+              "value": 100
+            },
+            {
+              "name": "Category 14",
+              "value": 100
+            },
+            {
+              "name": "Category 15",
+              "value": 100
+            },
+            {
+              "name": "Category 16",
+              "value": 100
+            },
+            {
+              "name": "Category 17",
+              "value": 100
+            },
+            {
+              "name": "Category 18",
+              "value": 100
+            },
+            {
+              "name": "Category 19",
+              "value": 100
+            }
+          ],
+          "chart": "treemap",
+          "csv": "06-2000-rows.csv",
+          "tsv": "06-2000-rows.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 2000,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "2000 rows",
+            "zh-CN": "2000行"
+          },
+          "publicId": "treemap--06-2000-rows",
+          "outcome": "inspect-result"
+        }
+      ]
+    },
+    "funnel": {
+      "family": "extended",
+      "scenarios": [
+        {
+          "id": "01-marketing",
+          "sheet": "01-marketing",
+          "headers": [
+            "Label",
+            "Value"
+          ],
+          "expectedValues": [
+            50,
+            30,
+            20
+          ],
+          "chart": "funnel",
+          "csv": "01-marketing.csv",
+          "tsv": "01-marketing.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 3,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Marketing stages",
+            "zh-CN": "营销阶段"
+          },
+          "publicId": "funnel--01-marketing",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "02-survey",
+          "sheet": "02-survey",
+          "headers": [
+            "Label",
+            "Value"
+          ],
+          "expectedValues": [
+            7,
+            2,
+            1
+          ],
+          "chart": "funnel",
+          "csv": "02-survey.csv",
+          "tsv": "02-survey.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 3,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Survey stages",
+            "zh-CN": "问卷阶段"
+          },
+          "publicId": "funnel--02-survey",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "03-repeat-zero",
+          "sheet": "03-repeat-zero",
+          "headers": [
+            "Label",
+            "Value"
+          ],
+          "expectedValues": [
+            10,
+            0,
+            20
+          ],
+          "chart": "funnel",
+          "csv": "03-repeat-zero.csv",
+          "tsv": "03-repeat-zero.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 3,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Repeated stages and zero",
+            "zh-CN": "重复阶段与零"
+          },
+          "publicId": "funnel--03-repeat-zero",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "04-decimals",
+          "sheet": "04-decimals",
+          "headers": [
+            "Label",
+            "Value"
+          ],
+          "expectedValues": [
+            0.125,
+            0.375
+          ],
+          "chart": "funnel",
+          "csv": "04-decimals.csv",
+          "tsv": "04-decimals.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 2,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Decimal quantities",
+            "zh-CN": "小数数量"
+          },
+          "publicId": "funnel--04-decimals",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "05-negative",
+          "sheet": "05-negative",
+          "headers": [
+            "Label",
+            "Value"
+          ],
+          "error": "category_value",
+          "chart": "funnel",
+          "csv": "05-negative.csv",
+          "tsv": "05-negative.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 2,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Reject negative values",
+            "zh-CN": "拒绝负值"
+          },
+          "publicId": "funnel--05-negative",
+          "outcome": "correction-required"
+        },
+        {
+          "id": "06-empty-total",
+          "sheet": "06-empty-total",
+          "headers": [
+            "Label",
+            "Value"
+          ],
+          "error": "category_total",
+          "chart": "funnel",
+          "csv": "06-empty-total.csv",
+          "tsv": "06-empty-total.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 2,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Empty or zero total",
+            "zh-CN": "空或零总量"
+          },
+          "publicId": "funnel--06-empty-total",
+          "outcome": "correction-required"
+        }
+      ]
+    },
+    "sankey": {
+      "family": "extended",
+      "scenarios": [
+        {
+          "id": "01-customer-flow",
+          "sheet": "01-customer-flow",
+          "headers": [
+            "Source",
+            "Target",
+            "Flow"
+          ],
+          "expectedLinks": 6,
+          "chart": "sankey",
+          "csv": "01-customer-flow.csv",
+          "tsv": "01-customer-flow.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 6,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Customer flows",
+            "zh-CN": "客户流向"
+          },
+          "publicId": "sankey--01-customer-flow",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "02-duplicate-links",
+          "sheet": "02-duplicate-links",
+          "headers": [
+            "Source",
+            "Target",
+            "Flow"
+          ],
+          "expectedLinks": 2,
+          "firstFlow": 15,
+          "chart": "sankey",
+          "csv": "02-duplicate-links.csv",
+          "tsv": "02-duplicate-links.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 3,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Repeated links",
+            "zh-CN": "重复连接"
+          },
+          "publicId": "sankey--02-duplicate-links",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "03-zero-links",
+          "sheet": "03-zero-links",
+          "headers": [
+            "Source",
+            "Target",
+            "Flow"
+          ],
+          "expectedLinks": 1,
+          "chart": "sankey",
+          "csv": "03-zero-links.csv",
+          "tsv": "03-zero-links.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 2,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Zero flow links",
+            "zh-CN": "零流量连接"
+          },
+          "publicId": "sankey--03-zero-links",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "04-cycle",
+          "sheet": "04-cycle",
+          "headers": [
+            "Source",
+            "Target",
+            "Flow"
+          ],
+          "error": "flow_cycle",
+          "chart": "sankey",
+          "csv": "04-cycle.csv",
+          "tsv": "04-cycle.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 2,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Circular connections",
+            "zh-CN": "循环连接"
+          },
+          "publicId": "sankey--04-cycle",
+          "outcome": "correction-required"
+        },
+        {
+          "id": "05-self-link",
+          "sheet": "05-self-link",
+          "headers": [
+            "Source",
+            "Target",
+            "Flow"
+          ],
+          "error": "flow_self",
+          "chart": "sankey",
+          "csv": "05-self-link.csv",
+          "tsv": "05-self-link.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 1,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Self-link",
+            "zh-CN": "自连接"
+          },
+          "publicId": "sankey--05-self-link",
+          "outcome": "correction-required"
+        },
+        {
+          "id": "06-2000-flows",
+          "sheet": "06-2000-flows",
+          "headers": [
+            "Source",
+            "Target",
+            "Flow"
+          ],
+          "expectedLinks": 20,
+          "firstFlow": 100,
+          "chart": "sankey",
+          "csv": "06-2000-flows.csv",
+          "tsv": "06-2000-flows.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 2000,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "2000 flow rows",
+            "zh-CN": "2000条流向"
+          },
+          "publicId": "sankey--06-2000-flows",
+          "outcome": "inspect-result"
+        }
+      ]
+    },
+    "map": {
+      "family": "extended",
+      "scenarios": [
+        {
+          "id": "01-visitors",
+          "sheet": "01-visitors",
+          "headers": [
+            "Country",
+            "Visitors"
+          ],
+          "expectedMap": [
+            [
+              "United States of America",
+              120
+            ],
+            [
+              "Canada",
+              50
+            ],
+            [
+              "France",
+              80
+            ]
+          ],
+          "chart": "map",
+          "csv": "01-visitors.csv",
+          "tsv": "01-visitors.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 3,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Visitors by country",
+            "zh-CN": "各国访问量"
+          },
+          "publicId": "map--01-visitors",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "02-codes-duplicates",
+          "sheet": "02-codes-duplicates",
+          "headers": [
+            "Country",
+            "Value"
+          ],
+          "expectedMap": [
+            [
+              "United States of America",
+              60
+            ],
+            [
+              "Canada",
+              0
+            ]
+          ],
+          "chart": "map",
+          "csv": "02-codes-duplicates.csv",
+          "tsv": "02-codes-duplicates.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 4,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Country codes and duplicates",
+            "zh-CN": "国家代码与重复"
+          },
+          "publicId": "map--02-codes-duplicates",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "03-negative-change",
+          "sheet": "03-negative-change",
+          "headers": [
+            "Country",
+            "Value"
+          ],
+          "expectedMap": [
+            [
+              "Germany",
+              -3.5
+            ],
+            [
+              "France",
+              4.5
+            ],
+            [
+              "Japan",
+              0
+            ]
+          ],
+          "chart": "map",
+          "csv": "03-negative-change.csv",
+          "tsv": "03-negative-change.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 3,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Negative changes",
+            "zh-CN": "负变化"
+          },
+          "publicId": "map--03-negative-change",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "04-unknown",
+          "sheet": "04-unknown",
+          "headers": [
+            "Country",
+            "Value"
+          ],
+          "expectedMap": [
+            [
+              "United Kingdom",
+              25
+            ]
+          ],
+          "chart": "map",
+          "csv": "04-unknown.csv",
+          "tsv": "04-unknown.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 2,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Unknown country names",
+            "zh-CN": "未知国家名"
+          },
+          "publicId": "map--04-unknown",
+          "outcome": "inspect-result"
+        },
+        {
+          "id": "05-no-match",
+          "sheet": "05-no-match",
+          "headers": [
+            "Country",
+            "Value"
+          ],
+          "error": "map_unknown",
+          "chart": "map",
+          "csv": "05-no-match.csv",
+          "tsv": "05-no-match.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 1,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "No matching countries",
+            "zh-CN": "无可匹配国家"
+          },
+          "publicId": "map--05-no-match",
+          "outcome": "correction-required"
+        },
+        {
+          "id": "06-2000-rows",
+          "sheet": "06-2000-rows",
+          "headers": [
+            "Country",
+            "Value"
+          ],
+          "expectedMap": [
+            [
+              "Canada",
+              1000
+            ],
+            [
+              "United States of America",
+              1000
+            ]
+          ],
+          "chart": "map",
+          "csv": "06-2000-rows.csv",
+          "tsv": "06-2000-rows.tsv",
+          "xlsx": "业务场景.xlsx",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 2000,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "2000 rows with repeated countries",
+            "zh-CN": "2000行重复国家"
+          },
+          "publicId": "map--06-2000-rows",
+          "outcome": "inspect-result"
+        }
+      ]
+    },
+    "gantt": {
+      "family": "diagram",
+      "scenarios": [
+        {
+          "chart": "gantt",
+          "id": "01-overlap",
+          "title": "产品发布：重叠任务、同日任务",
+          "headers": [
+            "Task",
+            "Start",
+            "End",
+            "Group"
+          ],
+          "expected": {
+            "ok": true,
+            "durations": [
+              5,
+              8,
+              1
+            ],
+            "overlapDays": 2
+          },
+          "style": {},
+          "csv": "01-overlap.csv",
+          "tsv": "01-overlap.tsv",
+          "xlsx": "业务场景.xlsx",
+          "sheet": "01-overlap",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 3,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Overlapping and same-day tasks",
+            "zh-CN": "重叠与同日任务"
+          },
+          "publicId": "gantt--01-overlap",
+          "outcome": "inspect-result"
+        },
+        {
+          "chart": "gantt",
+          "id": "02-leap",
+          "title": "跨月与闰日",
+          "headers": [
+            "Task",
+            "Start",
+            "End",
+            "Group"
+          ],
+          "expected": {
+            "ok": true,
+            "durations": [
+              4,
+              1
+            ]
+          },
+          "style": {},
+          "csv": "02-leap.csv",
+          "tsv": "02-leap.tsv",
+          "xlsx": "业务场景.xlsx",
+          "sheet": "02-leap",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 2,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Month boundaries and leap day",
+            "zh-CN": "跨月与闰日"
+          },
+          "publicId": "gantt--02-leap",
+          "outcome": "inspect-result"
+        },
+        {
+          "chart": "gantt",
+          "id": "03-repeat-sort",
+          "title": "重复任务名与按开始时间排序",
+          "headers": [
+            "Task",
+            "Start",
+            "End",
+            "Group"
+          ],
+          "expected": {
+            "ok": true,
+            "durations": [
+              2,
+              4,
+              3
+            ],
+            "firstGroup": "Team B"
+          },
+          "style": {
+            "ganttSort": "start"
+          },
+          "csv": "03-repeat-sort.csv",
+          "tsv": "03-repeat-sort.tsv",
+          "xlsx": "业务场景.xlsx",
+          "sheet": "03-repeat-sort",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 3,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Repeated task names and sorting",
+            "zh-CN": "重复任务名与排序"
+          },
+          "publicId": "gantt--03-repeat-sort",
+          "outcome": "inspect-result"
+        },
+        {
+          "chart": "gantt",
+          "id": "04-date-order",
+          "title": "斜线日期：明确MDY",
+          "headers": [
+            "Task",
+            "Start",
+            "End",
+            "Group"
+          ],
+          "expected": {
+            "ok": true,
+            "durations": [
+              3
+            ]
+          },
+          "style": {
+            "ganttDateOrder": "mdy"
+          },
+          "csv": "04-date-order.csv",
+          "tsv": "04-date-order.tsv",
+          "xlsx": "业务场景.xlsx",
+          "sheet": "04-date-order",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 1,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Explicit month/day date order",
+            "zh-CN": "明确月日顺序"
+          },
+          "publicId": "gantt--04-date-order",
+          "outcome": "inspect-result"
+        },
+        {
+          "chart": "gantt",
+          "id": "05-reversed",
+          "title": "结束早于开始",
+          "headers": [
+            "Task",
+            "Start",
+            "End",
+            "Group"
+          ],
+          "expected": {
+            "ok": false
+          },
+          "style": {},
+          "csv": "05-reversed.csv",
+          "tsv": "05-reversed.tsv",
+          "xlsx": "业务场景.xlsx",
+          "sheet": "05-reversed",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 1,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "End before start",
+            "zh-CN": "结束早于开始"
+          },
+          "publicId": "gantt--05-reversed",
+          "outcome": "correction-required"
+        },
+        {
+          "chart": "gantt",
+          "id": "06-missing",
+          "title": "缺失日期不能下载",
+          "headers": [
+            "Task",
+            "Start",
+            "End",
+            "Group"
+          ],
+          "expected": {
+            "ok": false
+          },
+          "style": {},
+          "csv": "06-missing.csv",
+          "tsv": "06-missing.tsv",
+          "xlsx": "业务场景.xlsx",
+          "sheet": "06-missing",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 1,
+            "emitData": true,
+            "emptyStringCells": [
+              [
+                0,
+                2
+              ]
+            ]
+          },
+          "titles": {
+            "en": "Missing date",
+            "zh-CN": "缺失日期"
+          },
+          "publicId": "gantt--06-missing",
+          "outcome": "correction-required"
+        },
+        {
+          "chart": "gantt",
+          "id": "boundary-80",
+          "title": "80条任务边界",
+          "headers": [
+            "Task",
+            "Start",
+            "End",
+            "Group"
+          ],
+          "expected": {
+            "ok": true
+          },
+          "style": {},
+          "csv": "boundary-80.csv",
+          "tsv": "boundary-80.tsv",
+          "xlsx": "业务场景.xlsx",
+          "sheet": "boundary-80",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 80,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "80-task limit",
+            "zh-CN": "80任务边界"
+          },
+          "publicId": "gantt--boundary-80",
+          "outcome": "inspect-result"
+        },
+        {
+          "chart": "gantt",
+          "id": "boundary-81",
+          "title": "81条任务边界",
+          "headers": [
+            "Task",
+            "Start",
+            "End",
+            "Group"
+          ],
+          "expected": {
+            "ok": false
+          },
+          "style": {},
+          "csv": "boundary-81.csv",
+          "tsv": "boundary-81.tsv",
+          "xlsx": "业务场景.xlsx",
+          "sheet": "boundary-81",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 81,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "81 tasks exceed the limit",
+            "zh-CN": "81任务超限"
+          },
+          "publicId": "gantt--boundary-81",
+          "outcome": "correction-required"
+        }
+      ]
+    },
+    "org": {
+      "family": "diagram",
+      "scenarios": [
+        {
+          "chart": "org",
+          "id": "01-three-levels",
+          "title": "公司三层组织",
+          "headers": [
+            "Name",
+            "Reports to",
+            "Title",
+            "Employee ID"
+          ],
+          "expected": {
+            "ok": true,
+            "depth": 3,
+            "nodes": 4
+          },
+          "style": {},
+          "csv": "01-three-levels.csv",
+          "tsv": "01-three-levels.tsv",
+          "xlsx": "业务场景.xlsx",
+          "sheet": "01-three-levels",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 4,
+            "emitData": true,
+            "emptyStringCells": [
+              [
+                0,
+                1
+              ]
+            ]
+          },
+          "titles": {
+            "en": "Three-level team",
+            "zh-CN": "三层团队"
+          },
+          "publicId": "org--01-three-levels",
+          "outcome": "inspect-result"
+        },
+        {
+          "chart": "org",
+          "id": "02-duplicate-names",
+          "title": "同名员工按ID区分",
+          "headers": [
+            "Name",
+            "Reports to",
+            "Title",
+            "Employee ID"
+          ],
+          "expected": {
+            "ok": true,
+            "depth": 3,
+            "nodes": 3
+          },
+          "style": {},
+          "csv": "02-duplicate-names.csv",
+          "tsv": "02-duplicate-names.tsv",
+          "xlsx": "业务场景.xlsx",
+          "sheet": "02-duplicate-names",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 3,
+            "emitData": true,
+            "emptyStringCells": [
+              [
+                0,
+                1
+              ]
+            ]
+          },
+          "titles": {
+            "en": "Duplicate names with unique IDs",
+            "zh-CN": "重名与唯一ID"
+          },
+          "publicId": "org--02-duplicate-names",
+          "outcome": "inspect-result"
+        },
+        {
+          "chart": "org",
+          "id": "03-forward-reference",
+          "title": "员工在上级之前出现",
+          "headers": [
+            "Name",
+            "Reports to",
+            "Title",
+            "Employee ID"
+          ],
+          "expected": {
+            "ok": true,
+            "depth": 3,
+            "nodes": 3
+          },
+          "style": {},
+          "csv": "03-forward-reference.csv",
+          "tsv": "03-forward-reference.tsv",
+          "xlsx": "业务场景.xlsx",
+          "sheet": "03-forward-reference",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 3,
+            "emitData": true,
+            "emptyStringCells": [
+              [
+                2,
+                1
+              ]
+            ]
+          },
+          "titles": {
+            "en": "Manager appears later",
+            "zh-CN": "上级出现在后行"
+          },
+          "publicId": "org--03-forward-reference",
+          "outcome": "inspect-result"
+        },
+        {
+          "chart": "org",
+          "id": "04-long-labels",
+          "title": "长姓名、长岗位与完整导出",
+          "headers": [
+            "Name",
+            "Reports to",
+            "Title",
+            "Employee ID"
+          ],
+          "expected": {
+            "ok": true,
+            "depth": 3,
+            "nodes": 3
+          },
+          "style": {},
+          "csv": "04-long-labels.csv",
+          "tsv": "04-long-labels.tsv",
+          "xlsx": "业务场景.xlsx",
+          "sheet": "04-long-labels",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 3,
+            "emitData": true,
+            "emptyStringCells": [
+              [
+                0,
+                1
+              ]
+            ]
+          },
+          "titles": {
+            "en": "Long names and job titles",
+            "zh-CN": "长姓名与岗位"
+          },
+          "publicId": "org--04-long-labels",
+          "outcome": "inspect-result"
+        },
+        {
+          "chart": "org",
+          "id": "05-missing-manager",
+          "title": "找不到上级",
+          "headers": [
+            "Name",
+            "Reports to",
+            "Title",
+            "Employee ID"
+          ],
+          "expected": {
+            "ok": false
+          },
+          "style": {},
+          "csv": "05-missing-manager.csv",
+          "tsv": "05-missing-manager.tsv",
+          "xlsx": "业务场景.xlsx",
+          "sheet": "05-missing-manager",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 2,
+            "emitData": true,
+            "emptyStringCells": [
+              [
+                0,
+                1
+              ]
+            ]
+          },
+          "titles": {
+            "en": "Missing manager",
+            "zh-CN": "找不到上级"
+          },
+          "publicId": "org--05-missing-manager",
+          "outcome": "correction-required"
+        },
+        {
+          "chart": "org",
+          "id": "06-cycle",
+          "title": "循环汇报",
+          "headers": [
+            "Name",
+            "Reports to",
+            "Title",
+            "Employee ID"
+          ],
+          "expected": {
+            "ok": false
+          },
+          "style": {},
+          "csv": "06-cycle.csv",
+          "tsv": "06-cycle.tsv",
+          "xlsx": "业务场景.xlsx",
+          "sheet": "06-cycle",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 2,
+            "emitData": true,
+            "emptyStringCells": []
+          },
+          "titles": {
+            "en": "Circular reporting",
+            "zh-CN": "循环汇报"
+          },
+          "publicId": "org--06-cycle",
+          "outcome": "correction-required"
+        },
+        {
+          "chart": "org",
+          "id": "leaves-15",
+          "title": "15叶节点边界",
+          "headers": [
+            "Name",
+            "Reports to",
+            "Title",
+            "Employee ID"
+          ],
+          "expected": {
+            "ok": true
+          },
+          "style": {},
+          "csv": "leaves-15.csv",
+          "tsv": "leaves-15.tsv",
+          "xlsx": "业务场景.xlsx",
+          "sheet": "leaves-15",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 16,
+            "emitData": true,
+            "emptyStringCells": [
+              [
+                0,
+                1
+              ]
+            ]
+          },
+          "titles": {
+            "en": "15-leaf limit",
+            "zh-CN": "15叶节点边界"
+          },
+          "publicId": "org--leaves-15",
+          "outcome": "inspect-result"
+        },
+        {
+          "chart": "org",
+          "id": "leaves-16",
+          "title": "16叶节点边界",
+          "headers": [
+            "Name",
+            "Reports to",
+            "Title",
+            "Employee ID"
+          ],
+          "expected": {
+            "ok": false
+          },
+          "style": {},
+          "csv": "leaves-16.csv",
+          "tsv": "leaves-16.tsv",
+          "xlsx": "业务场景.xlsx",
+          "sheet": "leaves-16",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 17,
+            "emitData": true,
+            "emptyStringCells": [
+              [
+                0,
+                1
+              ]
+            ]
+          },
+          "titles": {
+            "en": "16 leaves exceed the limit",
+            "zh-CN": "16叶节点超限"
+          },
+          "publicId": "org--leaves-16",
+          "outcome": "correction-required"
+        },
+        {
+          "chart": "org",
+          "id": "depth-16",
+          "title": "16层边界",
+          "headers": [
+            "Name",
+            "Reports to",
+            "Title",
+            "Employee ID"
+          ],
+          "expected": {
+            "ok": true
+          },
+          "style": {},
+          "csv": "depth-16.csv",
+          "tsv": "depth-16.tsv",
+          "xlsx": "业务场景.xlsx",
+          "sheet": "depth-16",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 16,
+            "emitData": true,
+            "emptyStringCells": [
+              [
+                0,
+                1
+              ]
+            ]
+          },
+          "titles": {
+            "en": "16-level limit",
+            "zh-CN": "16层边界"
+          },
+          "publicId": "org--depth-16",
+          "outcome": "inspect-result"
+        },
+        {
+          "chart": "org",
+          "id": "depth-17",
+          "title": "17层边界",
+          "headers": [
+            "Name",
+            "Reports to",
+            "Title",
+            "Employee ID"
+          ],
+          "expected": {
+            "ok": false
+          },
+          "style": {},
+          "csv": "depth-17.csv",
+          "tsv": "depth-17.tsv",
+          "xlsx": "业务场景.xlsx",
+          "sheet": "depth-17",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 17,
+            "emitData": true,
+            "emptyStringCells": [
+              [
+                0,
+                1
+              ]
+            ]
+          },
+          "titles": {
+            "en": "17 levels exceed the limit",
+            "zh-CN": "17层超限"
+          },
+          "publicId": "org--depth-17",
+          "outcome": "correction-required"
+        },
+        {
+          "chart": "org",
+          "id": "people-80",
+          "title": "80人边界",
+          "headers": [
+            "Name",
+            "Reports to",
+            "Title",
+            "Employee ID"
+          ],
+          "expected": {
+            "ok": true
+          },
+          "style": {},
+          "csv": "people-80.csv",
+          "tsv": "people-80.tsv",
+          "xlsx": "业务场景.xlsx",
+          "sheet": "people-80",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 80,
+            "emitData": true,
+            "emptyStringCells": [
+              [
+                0,
+                1
+              ]
+            ]
+          },
+          "titles": {
+            "en": "80-person limit",
+            "zh-CN": "80人边界"
+          },
+          "publicId": "org--people-80",
+          "outcome": "inspect-result"
+        },
+        {
+          "chart": "org",
+          "id": "people-81",
+          "title": "81人边界",
+          "headers": [
+            "Name",
+            "Reports to",
+            "Title",
+            "Employee ID"
+          ],
+          "expected": {
+            "ok": false
+          },
+          "style": {},
+          "csv": "people-81.csv",
+          "tsv": "people-81.tsv",
+          "xlsx": "业务场景.xlsx",
+          "sheet": "people-81",
+          "_source": {
+            "hasHeader": true,
+            "rowCount": 81,
+            "emitData": true,
+            "emptyStringCells": [
+              [
+                0,
+                1
+              ]
+            ]
+          },
+          "titles": {
+            "en": "81 people exceed the limit",
+            "zh-CN": "81人超限"
+          },
+          "publicId": "org--people-81",
+          "outcome": "correction-required"
+        }
+      ]
+    }
+  }
+}

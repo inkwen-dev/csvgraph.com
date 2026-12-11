@@ -1,0 +1,4 @@
+Group,Min,Q1,Median,Q3,Max
+North,1,2,3,4,100
+South,-5,0,3,5,9
+East,0,0,0,0,0

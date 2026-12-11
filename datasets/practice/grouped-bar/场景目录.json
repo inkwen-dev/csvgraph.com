@@ -1,0 +1,172 @@
+{
+  "chart": "grouped-bar",
+  "family": "comparison",
+  "scenarios": [
+    {
+      "id": "grouped-bar-01",
+      "chart": "grouped-bar",
+      "scenario": "逐柱已知值",
+      "csv": "grouped-bar-01.csv",
+      "tsv": "grouped-bar-01.tsv",
+      "expected": {
+        "bars": [
+          [
+            36,
+            44
+          ],
+          [
+            41,
+            39
+          ]
+        ],
+        "seriesOrder": [
+          "Last year",
+          "This year"
+        ]
+      },
+      "xlsx": "业务场景.xlsx",
+      "status": "fixture-written-not-product-tested",
+      "sheet": "grouped-bar-01",
+      "titles": {
+        "en": "Known bar values",
+        "zh-CN": "逐柱已知值"
+      },
+      "publicId": "grouped-bar--grouped-bar-01",
+      "outcome": "inspect-result"
+    },
+    {
+      "id": "grouped-bar-02",
+      "chart": "grouped-bar",
+      "scenario": "缺位不能横移",
+      "csv": "grouped-bar-02.csv",
+      "tsv": "grouped-bar-02.tsv",
+      "expected": {
+        "A": [
+          null,
+          30
+        ],
+        "B": [
+          20,
+          25
+        ],
+        "keepSeriesSlots": true
+      },
+      "xlsx": "业务场景.xlsx",
+      "status": "fixture-written-not-product-tested",
+      "sheet": "grouped-bar-02",
+      "titles": {
+        "en": "Missing series slots",
+        "zh-CN": "缺测系列留位"
+      },
+      "publicId": "grouped-bar--grouped-bar-02",
+      "outcome": "inspect-result"
+    },
+    {
+      "id": "grouped-bar-03",
+      "chart": "grouped-bar",
+      "scenario": "整行缺测",
+      "csv": "grouped-bar-03.csv",
+      "tsv": "grouped-bar-03.tsv",
+      "expected": {
+        "rowA": "missing",
+        "chartValid": true,
+        "categoryRows": 2
+      },
+      "xlsx": "业务场景.xlsx",
+      "status": "fixture-written-not-product-tested",
+      "sheet": "grouped-bar-03",
+      "titles": {
+        "en": "An entirely missing category",
+        "zh-CN": "整行缺测类别"
+      },
+      "publicId": "grouped-bar--grouped-bar-03",
+      "outcome": "inspect-result"
+    },
+    {
+      "id": "grouped-bar-04",
+      "chart": "grouped-bar",
+      "scenario": "正负零",
+      "csv": "grouped-bar-04.csv",
+      "tsv": "grouped-bar-04.tsv",
+      "expected": {
+        "bars": [
+          [
+            -10,
+            20
+          ],
+          [
+            0,
+            -5
+          ]
+        ],
+        "rangeIncludes": [
+          -10,
+          20
+        ]
+      },
+      "xlsx": "业务场景.xlsx",
+      "status": "fixture-written-not-product-tested",
+      "sheet": "grouped-bar-04",
+      "titles": {
+        "en": "Positive, negative and zero values",
+        "zh-CN": "正负与零"
+      },
+      "publicId": "grouped-bar--grouped-bar-04",
+      "outcome": "inspect-result"
+    },
+    {
+      "id": "grouped-bar-05",
+      "chart": "grouped-bar",
+      "scenario": "重复分类汇总",
+      "csv": "grouped-bar-05.csv",
+      "tsv": "grouped-bar-05.tsv",
+      "expected": {
+        "sumA": [
+          25,
+          25
+        ],
+        "sumB": [
+          30,
+          40
+        ],
+        "keepRows": 3
+      },
+      "xlsx": "业务场景.xlsx",
+      "status": "fixture-written-not-product-tested",
+      "sheet": "grouped-bar-05",
+      "titles": {
+        "en": "Repeated categories and explicit sums",
+        "zh-CN": "重复类别与明确求和"
+      },
+      "publicId": "grouped-bar--grouped-bar-05",
+      "outcome": "inspect-result"
+    },
+    {
+      "id": "grouped-bar-06",
+      "chart": "grouped-bar",
+      "scenario": "仅一个有效数值列也可自动出图",
+      "csv": "grouped-bar-06.csv",
+      "tsv": "grouped-bar-06.tsv",
+      "expected": {
+        "bars": [
+          [
+            10
+          ],
+          [
+            20
+          ]
+        ],
+        "export": true
+      },
+      "xlsx": "业务场景.xlsx",
+      "status": "fixture-written-not-product-tested",
+      "sheet": "grouped-bar-06",
+      "titles": {
+        "en": "One selected value column",
+        "zh-CN": "仅一个数值列"
+      },
+      "publicId": "grouped-bar--grouped-bar-06",
+      "outcome": "inspect-result"
+    }
+  ]
+}

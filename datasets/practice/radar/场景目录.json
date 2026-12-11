@@ -1,0 +1,305 @@
+{
+  "chart": "radar",
+  "family": "extended",
+  "scenarios": [
+    {
+      "id": "01-product-scores",
+      "sheet": "Product scores",
+      "headers": [
+        "Metric",
+        "Product A",
+        "Product B"
+      ],
+      "expected": {
+        "labels": [
+          "Quality",
+          "Speed",
+          "Support",
+          "Value",
+          "Ease of use"
+        ],
+        "datasets": [
+          [
+            85,
+            74,
+            92,
+            80,
+            88
+          ],
+          [
+            72,
+            90,
+            70,
+            88,
+            82
+          ]
+        ]
+      },
+      "chart": "radar",
+      "csv": "01-product-scores.csv",
+      "tsv": "01-product-scores.tsv",
+      "xlsx": "业务场景.xlsx",
+      "titles": {
+        "en": "Product rating profiles",
+        "zh-CN": "产品评分画像"
+      },
+      "publicId": "radar--01-product-scores",
+      "outcome": "inspect-result",
+      "data": [
+        [
+          "Quality",
+          85,
+          72
+        ],
+        [
+          "Speed",
+          74,
+          90
+        ],
+        [
+          "Support",
+          92,
+          70
+        ],
+        [
+          "Value",
+          80,
+          88
+        ],
+        [
+          "Ease of use",
+          88,
+          82
+        ]
+      ]
+    },
+    {
+      "id": "02-team-profiles",
+      "sheet": "Team profiles",
+      "headers": [
+        "Measure",
+        "Team East",
+        "Team West",
+        "Team Central"
+      ],
+      "expected": {
+        "labels": [
+          "Planning",
+          "Delivery",
+          "Quality",
+          "Support"
+        ],
+        "datasets": [
+          [
+            4.5,
+            4,
+            3.5,
+            4.5
+          ],
+          [
+            3,
+            4.5,
+            4,
+            4
+          ],
+          [
+            4,
+            3,
+            4.5,
+            3.5
+          ]
+        ]
+      },
+      "chart": "radar",
+      "csv": "02-team-profiles.csv",
+      "tsv": "02-team-profiles.tsv",
+      "xlsx": "业务场景.xlsx",
+      "titles": {
+        "en": "Team profiles",
+        "zh-CN": "团队画像"
+      },
+      "publicId": "radar--02-team-profiles",
+      "outcome": "inspect-result",
+      "data": [
+        [
+          "Planning",
+          4.5,
+          3,
+          4
+        ],
+        [
+          "Delivery",
+          4,
+          4.5,
+          3
+        ],
+        [
+          "Quality",
+          3.5,
+          4,
+          4.5
+        ],
+        [
+          "Support",
+          4.5,
+          4,
+          3.5
+        ]
+      ]
+    },
+    {
+      "id": "03-zero-values",
+      "sheet": "Zero values",
+      "headers": [
+        "Metric",
+        "Before",
+        "After"
+      ],
+      "expected": {
+        "labels": [
+          "One",
+          "Two",
+          "Three"
+        ],
+        "datasets": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            2,
+            4
+          ]
+        ]
+      },
+      "chart": "radar",
+      "csv": "03-zero-values.csv",
+      "tsv": "03-zero-values.tsv",
+      "xlsx": "业务场景.xlsx",
+      "titles": {
+        "en": "Zero ratings",
+        "zh-CN": "零评分"
+      },
+      "publicId": "radar--03-zero-values",
+      "outcome": "inspect-result",
+      "data": [
+        [
+          "One",
+          0,
+          3
+        ],
+        [
+          "Two",
+          0,
+          2
+        ],
+        [
+          "Three",
+          0,
+          4
+        ]
+      ]
+    },
+    {
+      "id": "04-missing-score",
+      "sheet": "Missing score",
+      "headers": [
+        "Metric",
+        "Score"
+      ],
+      "error": "radar_value",
+      "chart": "radar",
+      "csv": "04-missing-score.csv",
+      "tsv": "04-missing-score.tsv",
+      "xlsx": "业务场景.xlsx",
+      "titles": {
+        "en": "Missing rating",
+        "zh-CN": "缺失评分"
+      },
+      "publicId": "radar--04-missing-score",
+      "outcome": "correction-required",
+      "data": [
+        [
+          "One",
+          1
+        ],
+        [
+          "Two",
+          null
+        ],
+        [
+          "Three",
+          3
+        ]
+      ]
+    },
+    {
+      "id": "05-duplicate-measure",
+      "sheet": "Duplicate measure",
+      "headers": [
+        "Metric",
+        "Score"
+      ],
+      "error": "radar_measures",
+      "chart": "radar",
+      "csv": "05-duplicate-measure.csv",
+      "tsv": "05-duplicate-measure.tsv",
+      "xlsx": "业务场景.xlsx",
+      "titles": {
+        "en": "Repeated metric names",
+        "zh-CN": "重复指标名"
+      },
+      "publicId": "radar--05-duplicate-measure",
+      "outcome": "correction-required",
+      "data": [
+        [
+          "One",
+          1
+        ],
+        [
+          "One",
+          2
+        ],
+        [
+          "Three",
+          3
+        ]
+      ]
+    },
+    {
+      "id": "06-negative-score",
+      "sheet": "Negative score",
+      "headers": [
+        "Metric",
+        "Score"
+      ],
+      "error": "radar_value",
+      "chart": "radar",
+      "csv": "06-negative-score.csv",
+      "tsv": "06-negative-score.tsv",
+      "xlsx": "业务场景.xlsx",
+      "titles": {
+        "en": "Negative rating",
+        "zh-CN": "负评分"
+      },
+      "publicId": "radar--06-negative-score",
+      "outcome": "correction-required",
+      "data": [
+        [
+          "One",
+          1
+        ],
+        [
+          "Two",
+          -2
+        ],
+        [
+          "Three",
+          3
+        ]
+      ]
+    }
+  ]
+}

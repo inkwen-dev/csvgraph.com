@@ -1,0 +1,1022 @@
+{
+  "chart": "scatter",
+  "family": "basic",
+  "scenarios": [
+    {
+      "id": "scatter-01-lab",
+      "chart": "scatter",
+      "sheet": "01-lab",
+      "title": "实验测量：负坐标、缺测和样本名",
+      "csv": "01-lab.csv",
+      "tsv": "01-lab.tsv",
+      "workbook": "业务场景.xlsx",
+      "headers": [
+        "Temperature",
+        "Response",
+        "Sample"
+      ],
+      "mapping": {
+        "x": "Temperature",
+        "y": "Response",
+        "label": "Sample"
+      },
+      "expected": {
+        "rows": 60,
+        "parsedRows": 60,
+        "columns": 3,
+        "validPoints": 56
+      },
+      "checks": [
+        "缺Y整对跳过，样本名不串行",
+        "0和负坐标保留；轴范围及点样式"
+      ],
+      "titles": {
+        "en": "Lab measurements with missing responses",
+        "zh-CN": "含缺测响应的实验测量"
+      },
+      "publicId": "scatter--scatter-01-lab",
+      "outcome": "inspect-result",
+      "data": [
+        [
+          -15,
+          null,
+          "Lab-001"
+        ],
+        [
+          -14,
+          -29.08,
+          "Lab-002"
+        ],
+        [
+          -13,
+          -24.14,
+          "Lab-003"
+        ],
+        [
+          -12,
+          -25.42,
+          "Lab-004"
+        ],
+        [
+          -11,
+          -18.71,
+          "Lab-005"
+        ],
+        [
+          -10,
+          -18.85,
+          "Lab-006"
+        ],
+        [
+          -9,
+          -12.87,
+          "Lab-007"
+        ],
+        [
+          -8,
+          -16.92,
+          "Lab-008"
+        ],
+        [
+          -7,
+          -12.41,
+          "Lab-009"
+        ],
+        [
+          -6,
+          -8.22,
+          "Lab-010"
+        ],
+        [
+          -5,
+          -7.75,
+          "Lab-011"
+        ],
+        [
+          -4,
+          -10.59,
+          "Lab-012"
+        ],
+        [
+          -3,
+          -4.4,
+          "Lab-013"
+        ],
+        [
+          -2,
+          -2.1,
+          "Lab-014"
+        ],
+        [
+          -1,
+          -4.67,
+          "Lab-015"
+        ],
+        [
+          0,
+          -3.79,
+          "Lab-016"
+        ],
+        [
+          1,
+          1.29,
+          "Lab-017"
+        ],
+        [
+          2,
+          null,
+          "Lab-018"
+        ],
+        [
+          3,
+          8.61,
+          "Lab-019"
+        ],
+        [
+          4,
+          5.87,
+          "Lab-020"
+        ],
+        [
+          5,
+          6.83,
+          "Lab-021"
+        ],
+        [
+          6,
+          7.57,
+          "Lab-022"
+        ],
+        [
+          7,
+          16.45,
+          "Lab-023"
+        ],
+        [
+          8,
+          17.04,
+          "Lab-024"
+        ],
+        [
+          9,
+          18.11,
+          "Lab-025"
+        ],
+        [
+          10,
+          18.21,
+          "Lab-026"
+        ],
+        [
+          11,
+          22.81,
+          "Lab-027"
+        ],
+        [
+          12,
+          19.13,
+          "Lab-028"
+        ],
+        [
+          13,
+          24.66,
+          "Lab-029"
+        ],
+        [
+          14,
+          26.58,
+          "Lab-030"
+        ],
+        [
+          15,
+          30.7,
+          "Lab-031"
+        ],
+        [
+          16,
+          28.65,
+          "Lab-032"
+        ],
+        [
+          17,
+          27.33,
+          "Lab-033"
+        ],
+        [
+          18,
+          32.92,
+          "Lab-034"
+        ],
+        [
+          19,
+          null,
+          "Lab-035"
+        ],
+        [
+          20,
+          36.01,
+          "Lab-036"
+        ],
+        [
+          21,
+          36.4,
+          "Lab-037"
+        ],
+        [
+          22,
+          41.69,
+          "Lab-038"
+        ],
+        [
+          23,
+          42.21,
+          "Lab-039"
+        ],
+        [
+          24,
+          44.1,
+          "Lab-040"
+        ],
+        [
+          25,
+          47.12,
+          "Lab-041"
+        ],
+        [
+          26,
+          46.44,
+          "Lab-042"
+        ],
+        [
+          27,
+          45.16,
+          "Lab-043"
+        ],
+        [
+          28,
+          49.22,
+          "Lab-044"
+        ],
+        [
+          29,
+          51.47,
+          "Lab-045"
+        ],
+        [
+          30,
+          51.58,
+          "Lab-046"
+        ],
+        [
+          31,
+          52.71,
+          "Lab-047"
+        ],
+        [
+          32,
+          59.65,
+          "Lab-048"
+        ],
+        [
+          33,
+          62.61,
+          "Lab-049"
+        ],
+        [
+          34,
+          64.09,
+          "Lab-050"
+        ],
+        [
+          35,
+          63.72,
+          "Lab-051"
+        ],
+        [
+          36,
+          null,
+          "Lab-052"
+        ],
+        [
+          37,
+          64.25,
+          "Lab-053"
+        ],
+        [
+          38,
+          67.9,
+          "Lab-054"
+        ],
+        [
+          39,
+          71.02,
+          "Lab-055"
+        ],
+        [
+          40,
+          74.63,
+          "Lab-056"
+        ],
+        [
+          41,
+          71.59,
+          "Lab-057"
+        ],
+        [
+          42,
+          78.42,
+          "Lab-058"
+        ],
+        [
+          43,
+          78.91,
+          "Lab-059"
+        ],
+        [
+          44,
+          82.36,
+          "Lab-060"
+        ]
+      ]
+    },
+    {
+      "id": "scatter-02-regression",
+      "chart": "scatter",
+      "sheet": "02-regression",
+      "title": "校准曲线：可手算的线性拟合",
+      "csv": "02-regression.csv",
+      "tsv": "02-regression.tsv",
+      "workbook": "业务场景.xlsx",
+      "headers": [
+        "X",
+        "Y",
+        "Sample"
+      ],
+      "mapping": {
+        "x": "X",
+        "y": "Y",
+        "label": "Sample"
+      },
+      "expected": {
+        "rows": 21,
+        "parsedRows": 21,
+        "columns": 3,
+        "validPoints": 21
+      },
+      "checks": [
+        "真实X拟合应为y=2x+3",
+        "调换输入行不改变拟合关系"
+      ],
+      "titles": {
+        "en": "Known calibration line",
+        "zh-CN": "已知关系的校准线"
+      },
+      "publicId": "scatter--scatter-02-regression",
+      "outcome": "inspect-result",
+      "data": [
+        [
+          -10,
+          -17,
+          "Calibration -10"
+        ],
+        [
+          -9,
+          -15,
+          "Calibration -9"
+        ],
+        [
+          -8,
+          -13,
+          "Calibration -8"
+        ],
+        [
+          -7,
+          -11,
+          "Calibration -7"
+        ],
+        [
+          -6,
+          -9,
+          "Calibration -6"
+        ],
+        [
+          -5,
+          -7,
+          "Calibration -5"
+        ],
+        [
+          -4,
+          -5,
+          "Calibration -4"
+        ],
+        [
+          -3,
+          -3,
+          "Calibration -3"
+        ],
+        [
+          -2,
+          -1,
+          "Calibration -2"
+        ],
+        [
+          -1,
+          1,
+          "Calibration -1"
+        ],
+        [
+          0,
+          3,
+          "Calibration 0"
+        ],
+        [
+          1,
+          5,
+          "Calibration 1"
+        ],
+        [
+          2,
+          7,
+          "Calibration 2"
+        ],
+        [
+          3,
+          9,
+          "Calibration 3"
+        ],
+        [
+          4,
+          11,
+          "Calibration 4"
+        ],
+        [
+          5,
+          13,
+          "Calibration 5"
+        ],
+        [
+          6,
+          15,
+          "Calibration 6"
+        ],
+        [
+          7,
+          17,
+          "Calibration 7"
+        ],
+        [
+          8,
+          19,
+          "Calibration 8"
+        ],
+        [
+          9,
+          21,
+          "Calibration 9"
+        ],
+        [
+          10,
+          23,
+          "Calibration 10"
+        ]
+      ]
+    },
+    {
+      "id": "scatter-03-campaign",
+      "chart": "scatter",
+      "sheet": "03-campaign",
+      "title": "投放活动：费用与注册",
+      "csv": "03-campaign.csv",
+      "tsv": "03-campaign.tsv",
+      "workbook": "业务场景.xlsx",
+      "headers": [
+        "Spend",
+        "Signups",
+        "Campaign"
+      ],
+      "mapping": {
+        "x": "Spend",
+        "y": "Signups",
+        "label": "Campaign"
+      },
+      "expected": {
+        "rows": 100,
+        "parsedRows": 100,
+        "columns": 3,
+        "validPoints": 100
+      },
+      "checks": [
+        "点名和提示别名、数值格式",
+        "密集点、趋势和PNG/SVG"
+      ],
+      "titles": {
+        "en": "Campaign spend and signups",
+        "zh-CN": "推广费用与注册数"
+      },
+      "publicId": "scatter--scatter-03-campaign",
+      "outcome": "inspect-result",
+      "data": [
+        [
+          90,
+          13,
+          "Campaign 001"
+        ],
+        [
+          180,
+          6,
+          "Campaign 002"
+        ],
+        [
+          270,
+          0,
+          "Campaign 003"
+        ],
+        [
+          360,
+          20,
+          "Campaign 004"
+        ],
+        [
+          450,
+          19,
+          "Campaign 005"
+        ],
+        [
+          540,
+          11,
+          "Campaign 006"
+        ],
+        [
+          630,
+          34,
+          "Campaign 007"
+        ],
+        [
+          720,
+          23,
+          "Campaign 008"
+        ],
+        [
+          810,
+          32,
+          "Campaign 009"
+        ],
+        [
+          900,
+          40,
+          "Campaign 010"
+        ],
+        [
+          990,
+          39,
+          "Campaign 011"
+        ],
+        [
+          1080,
+          33,
+          "Campaign 012"
+        ],
+        [
+          1170,
+          37,
+          "Campaign 013"
+        ],
+        [
+          1260,
+          35,
+          "Campaign 014"
+        ],
+        [
+          1350,
+          52,
+          "Campaign 015"
+        ],
+        [
+          1440,
+          51,
+          "Campaign 016"
+        ],
+        [
+          1530,
+          45,
+          "Campaign 017"
+        ],
+        [
+          1620,
+          65,
+          "Campaign 018"
+        ],
+        [
+          1710,
+          64,
+          "Campaign 019"
+        ],
+        [
+          1800,
+          64,
+          "Campaign 020"
+        ],
+        [
+          1890,
+          59,
+          "Campaign 021"
+        ],
+        [
+          1980,
+          62,
+          "Campaign 022"
+        ],
+        [
+          2070,
+          71,
+          "Campaign 023"
+        ],
+        [
+          2160,
+          82,
+          "Campaign 024"
+        ],
+        [
+          2250,
+          86,
+          "Campaign 025"
+        ],
+        [
+          2340,
+          77,
+          "Campaign 026"
+        ],
+        [
+          2430,
+          92,
+          "Campaign 027"
+        ],
+        [
+          2520,
+          90,
+          "Campaign 028"
+        ],
+        [
+          2610,
+          81,
+          "Campaign 029"
+        ],
+        [
+          2700,
+          98,
+          "Campaign 030"
+        ],
+        [
+          2790,
+          111,
+          "Campaign 031"
+        ],
+        [
+          2880,
+          96,
+          "Campaign 032"
+        ],
+        [
+          2970,
+          105,
+          "Campaign 033"
+        ],
+        [
+          3060,
+          119,
+          "Campaign 034"
+        ],
+        [
+          3150,
+          104,
+          "Campaign 035"
+        ],
+        [
+          3240,
+          123,
+          "Campaign 036"
+        ],
+        [
+          3330,
+          115,
+          "Campaign 037"
+        ],
+        [
+          3420,
+          117,
+          "Campaign 038"
+        ],
+        [
+          3510,
+          131,
+          "Campaign 039"
+        ],
+        [
+          3600,
+          133,
+          "Campaign 040"
+        ],
+        [
+          3690,
+          140,
+          "Campaign 041"
+        ],
+        [
+          3780,
+          138,
+          "Campaign 042"
+        ],
+        [
+          3870,
+          149,
+          "Campaign 043"
+        ],
+        [
+          3960,
+          149,
+          "Campaign 044"
+        ],
+        [
+          4050,
+          138,
+          "Campaign 045"
+        ],
+        [
+          4140,
+          145,
+          "Campaign 046"
+        ],
+        [
+          4230,
+          138,
+          "Campaign 047"
+        ],
+        [
+          4320,
+          147,
+          "Campaign 048"
+        ],
+        [
+          4410,
+          165,
+          "Campaign 049"
+        ],
+        [
+          4500,
+          150,
+          "Campaign 050"
+        ],
+        [
+          4590,
+          164,
+          "Campaign 051"
+        ],
+        [
+          4680,
+          177,
+          "Campaign 052"
+        ],
+        [
+          4770,
+          169,
+          "Campaign 053"
+        ],
+        [
+          4860,
+          183,
+          "Campaign 054"
+        ],
+        [
+          4950,
+          184,
+          "Campaign 055"
+        ],
+        [
+          5040,
+          178,
+          "Campaign 056"
+        ],
+        [
+          5130,
+          173,
+          "Campaign 057"
+        ],
+        [
+          5220,
+          194,
+          "Campaign 058"
+        ],
+        [
+          5310,
+          196,
+          "Campaign 059"
+        ],
+        [
+          5400,
+          181,
+          "Campaign 060"
+        ],
+        [
+          5490,
+          191,
+          "Campaign 061"
+        ],
+        [
+          5580,
+          197,
+          "Campaign 062"
+        ],
+        [
+          5670,
+          196,
+          "Campaign 063"
+        ],
+        [
+          5760,
+          201,
+          "Campaign 064"
+        ],
+        [
+          5850,
+          213,
+          "Campaign 065"
+        ],
+        [
+          5940,
+          207,
+          "Campaign 066"
+        ],
+        [
+          6030,
+          219,
+          "Campaign 067"
+        ],
+        [
+          6120,
+          229,
+          "Campaign 068"
+        ],
+        [
+          6210,
+          210,
+          "Campaign 069"
+        ],
+        [
+          6300,
+          229,
+          "Campaign 070"
+        ],
+        [
+          6390,
+          219,
+          "Campaign 071"
+        ],
+        [
+          6480,
+          231,
+          "Campaign 072"
+        ],
+        [
+          6570,
+          222,
+          "Campaign 073"
+        ],
+        [
+          6660,
+          244,
+          "Campaign 074"
+        ],
+        [
+          6750,
+          241,
+          "Campaign 075"
+        ],
+        [
+          6840,
+          252,
+          "Campaign 076"
+        ],
+        [
+          6930,
+          254,
+          "Campaign 077"
+        ],
+        [
+          7020,
+          243,
+          "Campaign 078"
+        ],
+        [
+          7110,
+          252,
+          "Campaign 079"
+        ],
+        [
+          7200,
+          258,
+          "Campaign 080"
+        ],
+        [
+          7290,
+          257,
+          "Campaign 081"
+        ],
+        [
+          7380,
+          273,
+          "Campaign 082"
+        ],
+        [
+          7470,
+          269,
+          "Campaign 083"
+        ],
+        [
+          7560,
+          276,
+          "Campaign 084"
+        ],
+        [
+          7650,
+          270,
+          "Campaign 085"
+        ],
+        [
+          7740,
+          269,
+          "Campaign 086"
+        ],
+        [
+          7830,
+          281,
+          "Campaign 087"
+        ],
+        [
+          7920,
+          282,
+          "Campaign 088"
+        ],
+        [
+          8010,
+          284,
+          "Campaign 089"
+        ],
+        [
+          8100,
+          286,
+          "Campaign 090"
+        ],
+        [
+          8190,
+          290,
+          "Campaign 091"
+        ],
+        [
+          8280,
+          289,
+          "Campaign 092"
+        ],
+        [
+          8370,
+          298,
+          "Campaign 093"
+        ],
+        [
+          8460,
+          305,
+          "Campaign 094"
+        ],
+        [
+          8550,
+          307,
+          "Campaign 095"
+        ],
+        [
+          8640,
+          296,
+          "Campaign 096"
+        ],
+        [
+          8730,
+          311,
+          "Campaign 097"
+        ],
+        [
+          8820,
+          305,
+          "Campaign 098"
+        ],
+        [
+          8910,
+          323,
+          "Campaign 099"
+        ],
+        [
+          9000,
+          316,
+          "Campaign 100"
+        ]
+      ]
+    }
+  ]
+}

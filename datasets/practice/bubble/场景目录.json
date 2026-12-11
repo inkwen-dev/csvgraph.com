@@ -1,0 +1,353 @@
+{
+  "chart": "bubble",
+  "family": "extended",
+  "scenarios": [
+    {
+      "id": "01-campaigns",
+      "sheet": "Campaigns",
+      "headers": [
+        "Spend",
+        "Signups",
+        "Customers",
+        "Campaign"
+      ],
+      "x": "Spend",
+      "ys": [
+        "Signups"
+      ],
+      "radius": "Customers",
+      "label": "Campaign",
+      "expected": [
+        [
+          [
+            1200,
+            42,
+            10
+          ],
+          [
+            2500,
+            76,
+            25
+          ],
+          [
+            4200,
+            110,
+            45
+          ],
+          [
+            6500,
+            150,
+            70
+          ]
+        ]
+      ],
+      "chart": "bubble",
+      "csv": "01-campaigns.csv",
+      "tsv": "01-campaigns.tsv",
+      "xlsx": "业务场景.xlsx",
+      "titles": {
+        "en": "Campaign outcomes",
+        "zh-CN": "活动结果"
+      },
+      "publicId": "bubble--01-campaigns",
+      "outcome": "inspect-result",
+      "data": [
+        [
+          1200,
+          42,
+          10,
+          "Search"
+        ],
+        [
+          2500,
+          76,
+          25,
+          "Email"
+        ],
+        [
+          4200,
+          110,
+          45,
+          "Social"
+        ],
+        [
+          6500,
+          150,
+          70,
+          "Partners"
+        ]
+      ]
+    },
+    {
+      "id": "02-multiple-outcomes",
+      "sheet": "Multiple outcomes",
+      "headers": [
+        "X",
+        "Y1",
+        "Y2",
+        "Radius"
+      ],
+      "x": "X",
+      "ys": [
+        "Y1",
+        "Y2"
+      ],
+      "radius": "Radius",
+      "expected": [
+        [
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            3,
+            4,
+            3
+          ]
+        ],
+        [
+          [
+            1,
+            5,
+            2
+          ],
+          [
+            2,
+            7,
+            4
+          ],
+          [
+            3,
+            9,
+            3
+          ]
+        ]
+      ],
+      "chart": "bubble",
+      "csv": "02-multiple-outcomes.csv",
+      "tsv": "02-multiple-outcomes.tsv",
+      "xlsx": "业务场景.xlsx",
+      "titles": {
+        "en": "Multiple outcome columns",
+        "zh-CN": "多个结果列"
+      },
+      "publicId": "bubble--02-multiple-outcomes",
+      "outcome": "inspect-result",
+      "data": [
+        [
+          1,
+          2,
+          5,
+          2
+        ],
+        [
+          2,
+          3,
+          7,
+          4
+        ],
+        [
+          3,
+          4,
+          9,
+          3
+        ]
+      ]
+    },
+    {
+      "id": "03-large-and-overlap",
+      "sheet": "Large and overlap",
+      "headers": [
+        "X",
+        "Y",
+        "Radius"
+      ],
+      "x": "X",
+      "ys": [
+        "Y"
+      ],
+      "radius": "Radius",
+      "expected": [
+        [
+          [
+            0,
+            0,
+            100
+          ],
+          [
+            10,
+            10,
+            200
+          ],
+          [
+            10,
+            10,
+            50
+          ]
+        ]
+      ],
+      "chart": "bubble",
+      "csv": "03-large-and-overlap.csv",
+      "tsv": "03-large-and-overlap.tsv",
+      "xlsx": "业务场景.xlsx",
+      "titles": {
+        "en": "Large and overlapping bubbles",
+        "zh-CN": "大小悬殊与重叠"
+      },
+      "publicId": "bubble--03-large-and-overlap",
+      "outcome": "inspect-result",
+      "data": [
+        [
+          0,
+          0,
+          100
+        ],
+        [
+          10,
+          10,
+          200
+        ],
+        [
+          10,
+          10,
+          50
+        ]
+      ]
+    },
+    {
+      "id": "04-zero-and-invalid",
+      "sheet": "Zero and invalid",
+      "headers": [
+        "X",
+        "Y",
+        "Radius"
+      ],
+      "x": "X",
+      "ys": [
+        "Y"
+      ],
+      "radius": "Radius",
+      "expected": [
+        [
+          [
+            -1,
+            -2,
+            3
+          ]
+        ]
+      ],
+      "chart": "bubble",
+      "csv": "04-zero-and-invalid.csv",
+      "tsv": "04-zero-and-invalid.tsv",
+      "xlsx": "业务场景.xlsx",
+      "titles": {
+        "en": "Zero sizes and invalid observations",
+        "zh-CN": "零大小与无效观测"
+      },
+      "publicId": "bubble--04-zero-and-invalid",
+      "outcome": "inspect-result",
+      "data": [
+        [
+          -1,
+          -2,
+          3
+        ],
+        [
+          2,
+          3,
+          0
+        ],
+        [
+          3,
+          4,
+          -1
+        ],
+        [
+          4,
+          5,
+          "bad"
+        ]
+      ]
+    },
+    {
+      "id": "05-no-visible-radius",
+      "sheet": "No visible radius",
+      "headers": [
+        "X",
+        "Y",
+        "Radius"
+      ],
+      "x": "X",
+      "ys": [
+        "Y"
+      ],
+      "radius": "Radius",
+      "error": "bubble_empty",
+      "chart": "bubble",
+      "csv": "05-no-visible-radius.csv",
+      "tsv": "05-no-visible-radius.tsv",
+      "xlsx": "业务场景.xlsx",
+      "titles": {
+        "en": "No visible bubble sizes",
+        "zh-CN": "没有可见气泡大小"
+      },
+      "publicId": "bubble--05-no-visible-radius",
+      "outcome": "correction-required",
+      "data": [
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          3,
+          -1
+        ]
+      ]
+    },
+    {
+      "id": "06-missing-coordinate",
+      "sheet": "Missing coordinate",
+      "headers": [
+        "X",
+        "Y",
+        "Radius"
+      ],
+      "x": "X",
+      "ys": [
+        "Y"
+      ],
+      "radius": "Radius",
+      "error": "bubble_empty",
+      "chart": "bubble",
+      "csv": "06-missing-coordinate.csv",
+      "tsv": "06-missing-coordinate.tsv",
+      "xlsx": "业务场景.xlsx",
+      "titles": {
+        "en": "Missing coordinates",
+        "zh-CN": "缺失坐标"
+      },
+      "publicId": "bubble--06-missing-coordinate",
+      "outcome": "correction-required",
+      "data": [
+        [
+          null,
+          2,
+          2
+        ],
+        [
+          3,
+          null,
+          4
+        ]
+      ]
+    }
+  ]
+}

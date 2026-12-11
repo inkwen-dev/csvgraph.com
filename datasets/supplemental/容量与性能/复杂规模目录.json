@@ -1,0 +1,47 @@
+{
+  "cases": [
+    {
+      "id": "sales-2000x12",
+      "file": "sales-2000x12.csv",
+      "rows": 2000,
+      "columns": 12,
+      "expected": {
+        "ok": true
+      },
+      "purpose": "限内2000行、多系列、重复类别；可用于柱/分组/堆积，按图型选聚合策略。"
+    },
+    {
+      "id": "matrix-1000x50",
+      "file": "matrix-1000x50.csv",
+      "rows": 1000,
+      "columns": 50,
+      "expected": {
+        "ok": true,
+        "numericCells": 49000
+      },
+      "purpose": "50000单元格临界；热力图49000个有效数值格，密度确认规则保留。"
+    },
+    {
+      "id": "labels-1500x3",
+      "file": "labels-1500x3.csv",
+      "rows": 1500,
+      "columns": 3,
+      "expected": {
+        "ok": true
+      },
+      "purpose": "限内长名称、零与双系列，不把标签省略误认为丢失数据。"
+    },
+    {
+      "id": "wide-1200x50",
+      "file": "wide-1200x50.csv",
+      "rows": 1200,
+      "columns": 50,
+      "expected": {
+        "ok": false,
+        "code": "too_many_cells"
+      },
+      "purpose": "行数列数均限内但60000单元格越限；验证各容量限制独立。"
+    }
+  ],
+  "note": "Existing 10000–200000-row rejection files are retained, not a capacity promise."
+}

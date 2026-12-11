@@ -1,0 +1,134 @@
+{
+  "chart": "bell",
+  "family": "comparison",
+  "scenarios": [
+    {
+      "id": "bell-01",
+      "chart": "bell",
+      "scenario": "已知均值和SD",
+      "csv": "bell-01.csv",
+      "tsv": "bell-01.tsv",
+      "expected": {
+        "n": 5,
+        "mean": 10,
+        "sampleSD": 0.7071067811865476,
+        "populationSD": 0.6324555320336759
+      },
+      "xlsx": "业务场景.xlsx",
+      "status": "fixture-written-not-product-tested",
+      "sheet": "bell-01",
+      "titles": {
+        "en": "Known mean and standard deviation",
+        "zh-CN": "已知均值和标准差"
+      },
+      "publicId": "bell--bell-01",
+      "outcome": "inspect-result"
+    },
+    {
+      "id": "bell-02",
+      "chart": "bell",
+      "scenario": "无表头首值",
+      "csv": "bell-02.csv",
+      "tsv": "bell-02.tsv",
+      "expected": {
+        "headers": false,
+        "n": 5,
+        "mean": 10,
+        "headerOnFirstNumericWarning": true
+      },
+      "xlsx": "业务场景.xlsx",
+      "status": "fixture-written-not-product-tested",
+      "sheet": "bell-02",
+      "titles": {
+        "en": "First observation without a header",
+        "zh-CN": "无表头首值"
+      },
+      "publicId": "bell--bell-02",
+      "outcome": "inspect-result"
+    },
+    {
+      "id": "bell-03",
+      "chart": "bell",
+      "scenario": "测量含缺测",
+      "csv": "bell-03.csv",
+      "tsv": "bell-03.tsv",
+      "expected": {
+        "n": 3,
+        "mean": 0,
+        "sampleSD": 2,
+        "invalidTextSkipped": 1,
+        "blankLineNotObservation": true
+      },
+      "xlsx": "业务场景.xlsx",
+      "status": "fixture-written-not-product-tested",
+      "sheet": "bell-03",
+      "titles": {
+        "en": "Missing and invalid measurements",
+        "zh-CN": "缺测与无效观测"
+      },
+      "publicId": "bell--bell-03",
+      "outcome": "inspect-result"
+    },
+    {
+      "id": "bell-04",
+      "chart": "bell",
+      "scenario": "零方差",
+      "csv": "bell-04.csv",
+      "tsv": "bell-04.tsv",
+      "expected": {
+        "error": "zero-variance",
+        "export": false
+      },
+      "xlsx": "业务场景.xlsx",
+      "status": "fixture-written-not-product-tested",
+      "sheet": "bell-04",
+      "titles": {
+        "en": "Zero variance",
+        "zh-CN": "零方差"
+      },
+      "publicId": "bell--bell-04",
+      "outcome": "correction-required"
+    },
+    {
+      "id": "bell-05",
+      "chart": "bell",
+      "scenario": "单样本",
+      "csv": "bell-05.csv",
+      "tsv": "bell-05.tsv",
+      "expected": {
+        "error": "not-enough-observations",
+        "export": false
+      },
+      "xlsx": "业务场景.xlsx",
+      "status": "fixture-written-not-product-tested",
+      "sheet": "bell-05",
+      "titles": {
+        "en": "Only one observation",
+        "zh-CN": "单条观测"
+      },
+      "publicId": "bell--bell-05",
+      "outcome": "correction-required"
+    },
+    {
+      "id": "bell-06",
+      "chart": "bell",
+      "scenario": "偏态时长",
+      "csv": "bell-06.csv",
+      "tsv": "bell-06.tsv",
+      "expected": {
+        "n": 6,
+        "mean": 5,
+        "normalityEstablished": false
+      },
+      "xlsx": "业务场景.xlsx",
+      "status": "fixture-written-not-product-tested",
+      "sheet": "bell-06",
+      "titles": {
+        "en": "Skewed durations",
+        "zh-CN": "偏态时长"
+      },
+      "publicId": "bell--bell-06",
+      "outcome": "inspect-result"
+    }
+  ]
+}

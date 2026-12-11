@@ -1,0 +1,54 @@
+<svg width="800" height="500" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" baseProfile="full" viewBox="0 0 800 500">
+<rect width="800" height="500" x="0" y="0" fill="#ffffff"></rect>
+<path d="M300 48L300 141" transform="matrix(0.833,0,0,0.833,0,145.8333)" fill="none" pointer-events="visible" stroke="#c7d5ce" class="zr23-cls-110"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font: 12px Instrument Sans, sans-serif" x="300" y="30" transform="matrix(0.833,0,0,0.833,0,145.8333)" fill="#182421">2026-01-05</text>
+<path d="M400.8 48L400.8 141" transform="matrix(0.833,0,0,0.833,0,145.8333)" fill="none" pointer-events="visible" stroke="#c7d5ce" class="zr23-cls-110"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font: 12px Instrument Sans, sans-serif" x="400.8333333333333" y="30" transform="matrix(0.833,0,0,0.833,0,145.8333)" fill="#182421">2026-01-07</text>
+<path d="M501.7 48L501.7 141" transform="matrix(0.833,0,0,0.833,0,145.8333)" fill="none" pointer-events="visible" stroke="#c7d5ce" class="zr23-cls-110"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font: 12px Instrument Sans, sans-serif" x="501.66666666666663" y="30" transform="matrix(0.833,0,0,0.833,0,145.8333)" fill="#182421">2026-01-09</text>
+<path d="M602.5 48L602.5 141" transform="matrix(0.833,0,0,0.833,0,145.8333)" fill="none" pointer-events="visible" stroke="#c7d5ce" class="zr23-cls-110"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font: 12px Instrument Sans, sans-serif" x="602.5" y="30" transform="matrix(0.833,0,0,0.833,0,145.8333)" fill="#182421">2026-01-11</text>
+<path d="M703.3 48L703.3 141" transform="matrix(0.833,0,0,0.833,0,145.8333)" fill="none" pointer-events="visible" stroke="#c7d5ce" class="zr23-cls-110"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font: 12px Instrument Sans, sans-serif" x="703.3333333333333" y="30" transform="matrix(0.833,0,0,0.833,0,145.8333)" fill="#182421">2026-01-13</text>
+<path d="M804.2 48L804.2 141" transform="matrix(0.833,0,0,0.833,0,145.8333)" fill="none" pointer-events="visible" stroke="#c7d5ce" class="zr23-cls-110"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font: 12px Instrument Sans, sans-serif" x="804.1666666666667" y="30" transform="matrix(0.833,0,0,0.833,0,145.8333)" fill="#182421">2026-01-15</text>
+<path d="M24 53L282 53A4 4 0 0 1 286 57L286 71A4 4 0 0 1 282 75L24 75A4 4 0 0 1 20 71L20 57A4 4 0 0 1 24 53Z" transform="matrix(0.833,0,0,0.833,0,145.8333)" fill="none" pointer-events="visible" class="zr23-cls-111"></path>
+<text dominant-baseline="central" text-anchor="start" style="font: 14px Instrument Sans, sans-serif" x="24" y="64" transform="matrix(0.833,0,0,0.833,0,145.8333)" fill="#182421">Design</text>
+<path d="M304 53L548.1 53A4 4 0 0 1 552.1 57L552.1 71A4 4 0 0 1 548.1 75L304 75A4 4 0 0 1 300 71L300 57A4 4 0 0 1 304 53Z" transform="matrix(0.833,0,0,0.833,0,145.8333)" fill="#4E79A7" class="zr23-cls-112"></path>
+<path d="M24 84L282 84A4 4 0 0 1 286 88L286 102A4 4 0 0 1 282 106L24 106A4 4 0 0 1 20 102L20 88A4 4 0 0 1 24 84Z" transform="matrix(0.833,0,0,0.833,0,145.8333)" fill="none" pointer-events="visible" class="zr23-cls-111"></path>
+<text dominant-baseline="central" text-anchor="start" style="font: 14px Instrument Sans, sans-serif" x="24" y="95" transform="matrix(0.833,0,0,0.833,0,145.8333)" fill="#182421">Build</text>
+<path d="M455.3 84L850.6 84A4 4 0 0 1 854.6 88L854.6 102A4 4 0 0 1 850.6 106L455.3 106A4 4 0 0 1 451.3 102L451.3 88A4 4 0 0 1 455.3 84Z" transform="matrix(0.833,0,0,0.833,0,145.8333)" fill="#F28E2C" class="zr23-cls-113"></path>
+<path d="M24 115L282 115A4 4 0 0 1 286 119L286 133A4 4 0 0 1 282 137L24 137A4 4 0 0 1 20 133L20 119A4 4 0 0 1 24 115Z" transform="matrix(0.833,0,0,0.833,0,145.8333)" fill="none" pointer-events="visible" class="zr23-cls-111"></path>
+<text dominant-baseline="central" text-anchor="start" style="font: 14px Instrument Sans, sans-serif" x="24" y="126" transform="matrix(0.833,0,0,0.833,0,145.8333)" fill="#182421">Launch</text>
+<path d="M858.6 115L901 115A4 4 0 0 1 905 119L905 133A4 4 0 0 1 901 137L858.6 137A4 4 0 0 1 854.6 133L854.6 119A4 4 0 0 1 858.6 115Z" transform="matrix(0.833,0,0,0.833,0,145.8333)" fill="#E15759" class="zr23-cls-114"></path>
+<path d="M28 166L31 166A4 4 0 0 1 35 170L35 173A4 4 0 0 1 31 177L28 177A4 4 0 0 1 24 173L24 170A4 4 0 0 1 28 166Z" transform="matrix(0.833,0,0,0.833,0,145.8333)" fill="#4E79A7" class="zr23-cls-112"></path>
+<text dominant-baseline="central" text-anchor="start" style="font: 12px Instrument Sans, sans-serif" x="41" y="171" transform="matrix(0.833,0,0,0.833,0,145.8333)" fill="#182421">Product</text>
+<path d="M210 166L213 166A4 4 0 0 1 217 170L217 173A4 4 0 0 1 213 177L210 177A4 4 0 0 1 206 173L206 170A4 4 0 0 1 210 166Z" transform="matrix(0.833,0,0,0.833,0,145.8333)" fill="#F28E2C" class="zr23-cls-113"></path>
+<text dominant-baseline="central" text-anchor="start" style="font: 12px Instrument Sans, sans-serif" x="223" y="171" transform="matrix(0.833,0,0,0.833,0,145.8333)" fill="#182421">Engineering</text>
+<path d="M392 166L395 166A4 4 0 0 1 399 170L399 173A4 4 0 0 1 395 177L392 177A4 4 0 0 1 388 173L388 170A4 4 0 0 1 392 166Z" transform="matrix(0.833,0,0,0.833,0,145.8333)" fill="#E15759" class="zr23-cls-114"></path>
+<text dominant-baseline="central" text-anchor="start" style="font: 12px Instrument Sans, sans-serif" x="405" y="171" transform="matrix(0.833,0,0,0.833,0,145.8333)" fill="#182421">Marketing</text>
+<style ><![CDATA[
+.zr23-cls-110:hover {
+pointer-events:none;
+}
+.zr23-cls-111:hover {
+cursor:pointer;
+fill:rgba(0,0,0,0);
+}
+.zr23-cls-112:hover {
+cursor:pointer;
+fill:rgba(85,133,183,1);
+}
+.zr23-cls-113:hover {
+cursor:pointer;
+fill:rgba(255,156,48,1);
+}
+.zr23-cls-114:hover {
+cursor:pointer;
+fill:rgba(247,95,97,1);
+}
+
+]]>
+
+</style>
+</svg>

@@ -1,0 +1,98 @@
+<svg width="800" height="500" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" baseProfile="full" viewBox="0 0 800 500">
+<rect width="800" height="500" x="0" y="0" fill="#ffffff"></rect>
+<path d="M0 0l752 0l0 18l-752 0Z" transform="translate(24 474)" fill="none" pointer-events="visible" class="zr17-cls-76"></path>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Arial,sans-serif;" xml:space="preserve" y="9" transform="translate(24 474)" fill="#182421">N 5 · Mean 10.00 · Sample SD 0.71</text>
+<path d="M65 422.5L768 422.5" fill="none" pointer-events="visible" stroke="#e6eee9" class="zr17-cls-76"></path>
+<path d="M65 347.5L768 347.5" fill="none" pointer-events="visible" stroke="#e6eee9" class="zr17-cls-76"></path>
+<path d="M65 273.5L768 273.5" fill="none" pointer-events="visible" stroke="#e6eee9" class="zr17-cls-76"></path>
+<path d="M65 198.5L768 198.5" fill="none" pointer-events="visible" stroke="#e6eee9" class="zr17-cls-76"></path>
+<path d="M65 123.5L768 123.5" fill="none" pointer-events="visible" stroke="#e6eee9" class="zr17-cls-76"></path>
+<path d="M65 49.5L768 49.5" fill="none" pointer-events="visible" stroke="#e6eee9" class="zr17-cls-76"></path>
+<path d="M65.5 49L65.5 422" fill="none" pointer-events="visible" stroke="#e6eee9" class="zr17-cls-76"></path>
+<path d="M168.5 49L168.5 422" fill="none" pointer-events="visible" stroke="#e6eee9" class="zr17-cls-76"></path>
+<path d="M292.5 49L292.5 422" fill="none" pointer-events="visible" stroke="#e6eee9" class="zr17-cls-76"></path>
+<path d="M416.5 49L416.5 422" fill="none" pointer-events="visible" stroke="#e6eee9" class="zr17-cls-76"></path>
+<path d="M541.5 49L541.5 422" fill="none" pointer-events="visible" stroke="#e6eee9" class="zr17-cls-76"></path>
+<path d="M665.5 49L665.5 422" fill="none" pointer-events="visible" stroke="#e6eee9" class="zr17-cls-76"></path>
+<path d="M768.5 49L768.5 422" fill="none" pointer-events="visible" stroke="#e6eee9" class="zr17-cls-76"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Arial,sans-serif;" y="-6" transform="matrix(0,-1,1,0,20,235.5)" fill="#182421">Density</text>
+<path d="M65.5 422L65.5 49" fill="none" pointer-events="visible" stroke="#54555a" stroke-linecap="round" class="zr17-cls-76"></path>
+<path d="M65 422.5L768 422.5" fill="none" pointer-events="visible" stroke="#54555a" stroke-linecap="round" class="zr17-cls-76"></path>
+<path d="M65 422.5L60 422.5" fill="none" pointer-events="visible" stroke="#54555a" class="zr17-cls-76"></path>
+<path d="M65 347.5L60 347.5" fill="none" pointer-events="visible" stroke="#54555a" class="zr17-cls-76"></path>
+<path d="M65 273.5L60 273.5" fill="none" pointer-events="visible" stroke="#54555a" class="zr17-cls-76"></path>
+<path d="M65 198.5L60 198.5" fill="none" pointer-events="visible" stroke="#54555a" class="zr17-cls-76"></path>
+<path d="M65 123.5L60 123.5" fill="none" pointer-events="visible" stroke="#54555a" class="zr17-cls-76"></path>
+<path d="M65 49.5L60 49.5" fill="none" pointer-events="visible" stroke="#54555a" class="zr17-cls-76"></path>
+<path d="M168.5 422L168.5 427" fill="none" pointer-events="visible" stroke="#54555a" class="zr17-cls-76"></path>
+<path d="M292.5 422L292.5 427" fill="none" pointer-events="visible" stroke="#54555a" class="zr17-cls-76"></path>
+<path d="M416.5 422L416.5 427" fill="none" pointer-events="visible" stroke="#54555a" class="zr17-cls-76"></path>
+<path d="M541.5 422L541.5 427" fill="none" pointer-events="visible" stroke="#54555a" class="zr17-cls-76"></path>
+<path d="M665.5 422L665.5 427" fill="none" pointer-events="visible" stroke="#54555a" class="zr17-cls-76"></path>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Arial,sans-serif;" transform="translate(57 422)" fill="#182421">0</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Arial,sans-serif;" transform="translate(57 347.4)" fill="#182421">0.3</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Arial,sans-serif;" transform="translate(57 272.8)" fill="#182421">0.6</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Arial,sans-serif;" transform="translate(57 198.2)" fill="#182421">0.9</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Arial,sans-serif;" transform="translate(57 123.6)" fill="#182421">1.2</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Arial,sans-serif;" transform="translate(57 49)" fill="#182421">1.5</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Arial,sans-serif;" y="6" transform="translate(167.952 430)" fill="#182421">8</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Arial,sans-serif;" y="6" transform="translate(292.226 430)" fill="#182421">9</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Arial,sans-serif;" y="6" transform="translate(416.5 430)" fill="#182421">10</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Arial,sans-serif;" y="6" transform="translate(540.774 430)" fill="#182421">11</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Arial,sans-serif;" y="6" transform="translate(665.048 430)" fill="#182421">12</text>
+<g clip-path="url(#zr17-c0)">
+<path d="M292.2 297.7l48.7 0l0 124.3l-48.7 0Z" fill="#F28E2C" fill-opacity="0.35" ecmeta_series_index="0" ecmeta_data_index="0" ecmeta_ssr_type="chart" class="zr17-cls-78"></path>
+<path d="M341.9 422l48.7 0l0 0l-48.7 0Z" fill="#F28E2C" fill-opacity="0.35" ecmeta_series_index="0" ecmeta_data_index="1" ecmeta_ssr_type="chart" class="zr17-cls-78"></path>
+<path d="M391.6 49l48.7 0l0 373l-48.7 0Z" fill="#F28E2C" fill-opacity="0.35" ecmeta_series_index="0" ecmeta_data_index="2" ecmeta_ssr_type="chart" class="zr17-cls-78"></path>
+<path d="M441.4 422l48.7 0l0 0l-48.7 0Z" fill="#F28E2C" fill-opacity="0.35" ecmeta_series_index="0" ecmeta_data_index="3" ecmeta_ssr_type="chart" class="zr17-cls-78"></path>
+<path d="M491.1 297.7l48.7 0l0 124.3l-48.7 0Z" fill="#F28E2C" fill-opacity="0.35" ecmeta_series_index="0" ecmeta_data_index="4" ecmeta_ssr_type="chart" class="zr17-cls-78"></path>
+</g>
+<g clip-path="url(#zr17-c1)">
+<path d="M65 422L67.3 421.9L69.7 421.9L72 421.9L74.4 421.9L76.7 421.9L79.1 421.9L81.4 421.9L83.7 421.9L86.1 421.9L88.4 421.9L90.8 421.9L93.1 421.8L95.5 421.8L97.8 421.8L100.2 421.8L102.5 421.8L104.8 421.7L107.2 421.7L109.5 421.7L111.9 421.7L114.2 421.6L116.6 421.6L118.9 421.5L121.2 421.5L123.6 421.5L125.9 421.4L128.3 421.4L130.6 421.3L133 421.2L135.3 421.2L137.6 421.1L140 421L142.3 420.9L144.7 420.8L147 420.7L149.4 420.6L151.7 420.5L154 420.4L156.4 420.2L158.7 420.1L161.1 419.9L163.4 419.8L165.8 419.6L168.1 419.4L170.4 419.2L172.8 419L175.1 418.8L177.5 418.5L179.8 418.3L182.2 418L184.5 417.7L186.9 417.4L189.2 417.1L191.5 416.7L193.9 416.3L196.2 415.9L198.6 415.5L200.9 415.1L203.3 414.6L205.6 414.1L207.9 413.6L210.3 413.1L212.6 412.5L215 411.9L217.3 411.3L219.7 410.6L222 409.9L224.3 409.2L226.7 408.4L229 407.6L231.4 406.7L233.7 405.9L236.1 405L238.4 404L240.8 403L243.1 402L245.4 400.9L247.8 399.8L250.1 398.6L252.5 397.4L254.8 396.2L257.2 394.9L259.5 393.6L261.8 392.2L264.2 390.8L266.5 389.3L268.9 387.8L271.2 386.2L273.6 384.6L275.9 383L278.2 381.3L280.6 379.6L282.9 377.8L285.3 376L287.6 374.1L290 372.3L292.3 370.3L294.6 368.4L297 366.4L299.3 364.3L301.7 362.3L304 360.2L306.4 358L308.7 355.9L311 353.7L313.4 351.5L315.7 349.3L318.1 347.1L320.4 344.8L322.8 342.6L325.1 340.3L327.5 338L329.8 335.8L332.1 333.5L334.5 331.2L336.8 329L339.2 326.7L341.5 324.5L343.9 322.3L346.2 320.1L348.5 318L350.9 315.8L353.2 313.7L355.6 311.7L357.9 309.7L360.3 307.7L362.6 305.8L364.9 303.9L367.3 302.1L369.6 300.3L372 298.6L374.3 297L376.7 295.4L379 293.9L381.4 292.5L383.7 291.1L386 289.9L388.4 288.7L390.7 287.6L393.1 286.6L395.4 285.7L397.8 284.9L400.1 284.1L402.4 283.5L404.8 282.9L407.1 282.5L409.5 282.2L411.8 281.9L414.2 281.8L416.5 281.7L418.8 281.8L421.2 281.9L423.5 282.2L425.9 282.5L428.2 282.9L430.6 283.5L432.9 284.1L435.2 284.9L437.6 285.7L439.9 286.6L442.3 287.6L444.6 288.7L447 289.9L449.3 291.1L451.6 292.5L454 293.9L456.3 295.4L458.7 297L461 298.6L463.4 300.3L465.7 302.1L468.1 303.9L470.4 305.8L472.7 307.7L475.1 309.7L477.4 311.7L479.8 313.7L482.1 315.8L484.5 318L486.8 320.1L489.1 322.3L491.5 324.5L493.8 326.7L496.2 329L498.5 331.2L500.9 333.5L503.2 335.8L505.5 338L507.9 340.3L510.2 342.6L512.6 344.8L514.9 347.1L517.3 349.3L519.6 351.5L522 353.7L524.3 355.9L526.6 358L529 360.2L531.3 362.3L533.7 364.3L536 366.4L538.4 368.4L540.7 370.3L543 372.3L545.4 374.1L547.7 376L550.1 377.8L552.4 379.6L554.8 381.3L557.1 383L559.4 384.6L561.8 386.2L564.1 387.8L566.5 389.3L568.8 390.8L571.2 392.2L573.5 393.6L575.8 394.9L578.2 396.2L580.5 397.4L582.9 398.6L585.2 399.8L587.6 400.9L589.9 402L592.3 403L594.6 404L596.9 405L599.3 405.9L601.6 406.7L604 407.6L606.3 408.4L608.7 409.2L611 409.9L613.3 410.6L615.7 411.3L618 411.9L620.4 412.5L622.7 413.1L625.1 413.6L627.4 414.1L629.7 414.6L632.1 415.1L634.4 415.5L636.8 415.9L639.1 416.3L641.5 416.7L643.8 417.1L646.1 417.4L648.5 417.7L650.8 418L653.2 418.3L655.5 418.5L657.9 418.8L660.2 419L662.5 419.2L664.9 419.4L667.2 419.6L669.6 419.8L671.9 419.9L674.3 420.1L676.6 420.2L679 420.4L681.3 420.5L683.6 420.6L686 420.7L688.3 420.8L690.7 420.9L693 421L695.4 421.1L697.7 421.2L700 421.2L702.4 421.3L704.7 421.4L707.1 421.4L709.4 421.5L711.8 421.5L714.1 421.5L716.4 421.6L718.8 421.6L721.1 421.7L723.5 421.7L725.8 421.7L728.2 421.7L730.5 421.8L732.8 421.8L735.2 421.8L737.5 421.8L739.9 421.8L742.2 421.9L744.6 421.9L746.9 421.9L749.3 421.9L751.6 421.9L753.9 421.9L756.3 421.9L758.6 421.9L761 421.9L763.3 421.9L765.7 421.9L768 422" fill="none" pointer-events="visible" stroke="#4E79A7" stroke-width="2" stroke-linejoin="bevel" class="zr17-cls-79"></path>
+</g>
+<path d="M-5 -5l264.2 0l0 24l-264.2 0Z" transform="translate(272.92 13)" fill="rgb(0,0,0)" fill-opacity="0" stroke="#b7b9be" stroke-width="0" class="zr17-cls-76"></path>
+<path d="M3.5 0L21.5 0A3.5 3.5 0 0 1 25 3.5L25 10.5A3.5 3.5 0 0 1 21.5 14L3.5 14A3.5 3.5 0 0 1 0 10.5L0 3.5A3.5 3.5 0 0 1 3.5 0Z" transform="translate(272.92 13)" fill="#F28E2C" ecmeta_series_index="0" ecmeta_data_index="0" ecmeta_ssr_type="legend" ecmeta_silent="true" class="zr17-cls-76"></path>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Arial,sans-serif;" xml:space="preserve" x="30" y="7" transform="translate(272.92 13)" fill="#182421">Observed distribution</text>
+<path d="M0 0l143.8 0l0 14l-143.8 0Z" transform="translate(272.92 13)" fill="none" pointer-events="visible" ecmeta_series_index="0" ecmeta_data_index="0" ecmeta_ssr_type="legend" class="zr17-cls-80"></path>
+<path d="M0 7L25 7" transform="translate(425.68 13)" fill="#000" stroke="#4E79A7" stroke-width="2" stroke-linecap="butt" stroke-miterlimit="10" class="zr17-cls-76"></path>
+<path d="M18.1 7A5.6 5.6 0 1 1 18.1 6.4A5.6 5.6 0 0 1 18.1 7" transform="translate(425.68 13)" fill="#fff" stroke="#4E79A7" stroke-width="2" stroke-linecap="butt" stroke-miterlimit="10" class="zr17-cls-76"></path>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Arial,sans-serif;" xml:space="preserve" x="30" y="7" transform="translate(425.68 13)" fill="#182421">Normal curve</text>
+<path d="M-1 0.4l102.4 0l0 13.2l-102.4 0Z" transform="translate(425.68 13)" fill="none" pointer-events="visible" ecmeta_series_index="1" ecmeta_data_index="1" ecmeta_ssr_type="legend" class="zr17-cls-80"></path>
+<path d="M416.5 422L416.5 49" fill="none" pointer-events="visible" stroke="#52625B" stroke-dasharray="4,2" ecmeta_series_index="1" ecmeta_data_index="0" ecmeta_ssr_type="chart" class="zr17-cls-81"></path>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Arial,sans-serif;" xml:space="preserve" y="-6" transform="translate(411.5 44)" fill="#333" stroke="rgb(255,255,255)" stroke-width="2" paint-order="stroke" stroke-miterlimit="2">Mean 10.00</text>
+<defs >
+<clipPath id="zr17-c0">
+<path d="M64 49l704 0l0 373l-704 0Z" fill="#000" class="zr17-cls-77"></path>
+</clipPath>
+<clipPath id="zr17-c1">
+<path d="M63 48l706 0l0 375l-706 0Z" fill="#000" class="zr17-cls-77"></path>
+</clipPath>
+</defs>
+<style ><![CDATA[
+.zr17-cls-76:hover {
+pointer-events:none;
+}
+.zr17-cls-77:hover {
+cursor:pointer;
+fill:rgba(0,0,0,1);
+}
+.zr17-cls-78:hover {
+cursor:pointer;
+fill:rgba(255,156,48,1);
+}
+.zr17-cls-79:hover {
+cursor:pointer;
+}
+.zr17-cls-80:hover {
+cursor:pointer;
+fill:rgba(0,0,0,0);
+}
+.zr17-cls-81:hover {
+cursor:pointer;
+stroke-width:3;
+}
+
+]]>
+
+</style>
+</svg>

@@ -1,0 +1,114 @@
+{
+  "bar": {
+    "en": "Bar",
+    "zh-CN": "柱状图"
+  },
+  "line": {
+    "en": "Line",
+    "zh-CN": "折线图"
+  },
+  "pie": {
+    "en": "Pie",
+    "zh-CN": "饼图"
+  },
+  "scatter": {
+    "en": "Scatter",
+    "zh-CN": "散点图"
+  },
+  "histogram": {
+    "en": "Histogram",
+    "zh-CN": "直方图"
+  },
+  "missing": {
+    "en": "Missing value",
+    "zh-CN": "缺失值"
+  },
+  "zero": {
+    "en": "Zero",
+    "zh-CN": "零值"
+  },
+  "mapping": {
+    "en": "Column mapping",
+    "zh-CN": "列映射"
+  },
+  "grouped-bar": {
+    "en": "Grouped bar",
+    "zh-CN": "分组柱状图"
+  },
+  "stacked-bar": {
+    "en": "Stacked bar",
+    "zh-CN": "堆积柱状图"
+  },
+  "doughnut": {
+    "en": "Donut chart",
+    "zh-CN": "圆环图"
+  },
+  "area": {
+    "en": "Area chart",
+    "zh-CN": "面积图"
+  },
+  "stacked-area": {
+    "en": "Stacked area",
+    "zh-CN": "堆积面积图"
+  },
+  "bubble": {
+    "en": "Bubble",
+    "zh-CN": "气泡图"
+  },
+  "frequency": {
+    "en": "Frequency",
+    "zh-CN": "频数图"
+  },
+  "dot": {
+    "en": "Dot",
+    "zh-CN": "点图"
+  },
+  "boxplot": {
+    "en": "Box plot",
+    "zh-CN": "箱线图"
+  },
+  "bell": {
+    "en": "Bell curve",
+    "zh-CN": "钟形曲线"
+  },
+  "pareto": {
+    "en": "Pareto",
+    "zh-CN": "帕累托图"
+  },
+  "heatmap": {
+    "en": "Heatmap",
+    "zh-CN": "热力图"
+  },
+  "radar": {
+    "en": "Radar",
+    "zh-CN": "雷达图"
+  },
+  "polar": {
+    "en": "Polar area chart",
+    "zh-CN": "极坐标面积图"
+  },
+  "treemap": {
+    "en": "Treemap",
+    "zh-CN": "矩形树图"
+  },
+  "funnel": {
+    "en": "Funnel chart",
+    "zh-CN": "漏斗图"
+  },
+  "sankey": {
+    "en": "Sankey diagram",
+    "zh-CN": "桑基图"
+  },
+  "map": {
+    "en": "World map",
+    "zh-CN": "世界地图"
+  },
+  "gantt": {
+    "en": "Gantt chart",
+    "zh-CN": "甘特图"
+  },
+  "org": {
+    "en": "Org chart",
+    "zh-CN": "组织图"
+  }
+}

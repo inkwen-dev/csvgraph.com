@@ -1,0 +1,1411 @@
+{
+  "content": [
+    {
+      "en": "docs/en/charts/area.md",
+      "zh-CN": "docs/zh-CN/charts/area.md",
+      "enSha256": "865116deb7fae2d3e486313503008c191b8ea9c22ea24dc280b0f19ea60d22e5",
+      "zhSha256": "6e3b4cd4576ea21054b8682b1066074e37450e9143fd6168ccaf622c09d9665b",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/charts/bar.md",
+      "zh-CN": "docs/zh-CN/charts/bar.md",
+      "enSha256": "e6c097a73a5a10607b5de1d26d7a030f64183ad2aa50ef768805103832713ae3",
+      "zhSha256": "61f6760d9af86aa93e15e4b528a6ca97639d879d81b3a4580cc35bff65ea65dc",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/charts/bell.md",
+      "zh-CN": "docs/zh-CN/charts/bell.md",
+      "enSha256": "c0e3da8b33f3730837ea486b2a12f076ffea57380e4b644659574894baf5b8f8",
+      "zhSha256": "f5e75b88cdd3cffb57eb82634527352de22a8c81d0c30a4c27d59f19d897468c",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/charts/boxplot.md",
+      "zh-CN": "docs/zh-CN/charts/boxplot.md",
+      "enSha256": "f03ce286a5d6e7569a248a267b1d2dbb1c3279c45cc59bdfe62de67a1030c122",
+      "zhSha256": "1569dc4be9890f91c2c80cebfeceedecb76d097c228cd3057b0dfd9b5d965756",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/charts/bubble.md",
+      "zh-CN": "docs/zh-CN/charts/bubble.md",
+      "enSha256": "22d36e5f118800a844634b1eaff3f898c9386875945e41b79a7bf333d6a0d3b3",
+      "zhSha256": "6df7d278c86571bf38b5beaa31579880ef200e8294b56e2964dfa05159f2277f",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/charts/dot.md",
+      "zh-CN": "docs/zh-CN/charts/dot.md",
+      "enSha256": "78661b834cd9319611d3b7e3b1a26b05d25b11b794f99be55e5bfb9607aef392",
+      "zhSha256": "e60a4e9f77d940b0f9589f44e71009ad7947555e94947f139eff556e426bcbc1",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/charts/doughnut.md",
+      "zh-CN": "docs/zh-CN/charts/doughnut.md",
+      "enSha256": "0812f641aeae75241324f8941525607c9ee6711e7d06760b75a3f92df90a1ae0",
+      "zhSha256": "25e7fdb3ea5459a8c5e8d1b8a64c65615cbe065b4d378f69bbfac2a6ebe8bbee",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/charts/frequency.md",
+      "zh-CN": "docs/zh-CN/charts/frequency.md",
+      "enSha256": "6e20606c1e21e1751b6d8b950dfaa3bb01da085b1c1f8d57206b37e7d98b3670",
+      "zhSha256": "9ac0c095083eb61031392bc815b7d4aef93fa1eac46dd1455b097f8847d7578c",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/charts/funnel.md",
+      "zh-CN": "docs/zh-CN/charts/funnel.md",
+      "enSha256": "c90e09921d98a59290aa817f3cf6e3933fa3c51513a4219b7abb5c3b2fe2435e",
+      "zhSha256": "5adf62f2256fe692343c42142096b228ff4894c5df1dd3d300995cd6ae2f98ab",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/charts/gantt.md",
+      "zh-CN": "docs/zh-CN/charts/gantt.md",
+      "enSha256": "4aa0d2e50a1351909c045d5262385df2687d9ace2a00c7e3faf2e54a0792f24e",
+      "zhSha256": "c4450c112d17333f34dd8dae198f6388347c9ca20229744e6be7564a661b9c22",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/charts/grouped-bar.md",
+      "zh-CN": "docs/zh-CN/charts/grouped-bar.md",
+      "enSha256": "bfb0f328cef02a2c39e6b7a3cda43730ee6acac9bda7c6fb07712439c49466e4",
+      "zhSha256": "d5a1322ad0f4ec4825ba661b084611297d96d19dc4602d6a5afe7475717a8170",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/charts/heatmap.md",
+      "zh-CN": "docs/zh-CN/charts/heatmap.md",
+      "enSha256": "f67dc2ffc153766a24108b236b1585808674a9595866a80ef5f8a538e9873f87",
+      "zhSha256": "dbadd31d8fc14ca985d0e5ab81c1aa6c5dae308cac9cdfc93ef9578dff2a9578",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/charts/histogram.md",
+      "zh-CN": "docs/zh-CN/charts/histogram.md",
+      "enSha256": "bb75329a6f6343c818850c75ee3314ce5592be7b3c8eda547207631a62926f45",
+      "zhSha256": "819db6bc568ee4d367749c7221f61531c3fc9e72f600f8de27acde4799c7e629",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/charts/line.md",
+      "zh-CN": "docs/zh-CN/charts/line.md",
+      "enSha256": "fffc9e53d5fb3c7a09758f95d3a8c20b6eb0f5dc6363d67fd7b93576ebab896e",
+      "zhSha256": "0160bd7406faba06ee70b4017dbd5e2233bb6211990656ef28a812a282131c99",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/charts/map.md",
+      "zh-CN": "docs/zh-CN/charts/map.md",
+      "enSha256": "974201b1a26842fe71f84326350b7a23509f261f2fa35d5b36e16cf2cf1c5522",
+      "zhSha256": "30405063907f75ee79183ac51e83ae825aa7a70492599850a176547d7442f083",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/charts/org.md",
+      "zh-CN": "docs/zh-CN/charts/org.md",
+      "enSha256": "4c6ce905657cdfecfe033f3b3e977beefcee349048386c84048c341526cd5789",
+      "zhSha256": "47995b5e1fd7b2f6c10cc625145f1aae0a2f1d6527d68ed9a8e4a22c1ca96f68",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/charts/pareto.md",
+      "zh-CN": "docs/zh-CN/charts/pareto.md",
+      "enSha256": "1b0e8bfd019c770a0cf840b7a47ded5239d634bae668fc39633fefa7d8ab1376",
+      "zhSha256": "09f62c0bc4c8581611f659131786132a08dd091a541ecfb45d57e2304b281f5d",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/charts/pie.md",
+      "zh-CN": "docs/zh-CN/charts/pie.md",
+      "enSha256": "d05a078cf0eebd780fc823f09a6de1dad50cbfdb5c9ff29ba1a078d9de0f41ac",
+      "zhSha256": "d4428e28478f6b884e38ffc16f74e7b44718d2f34de77d8bb5ab6a10330e71d6",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/charts/polar.md",
+      "zh-CN": "docs/zh-CN/charts/polar.md",
+      "enSha256": "ae515b3d096eeeba65de33f5fe16bf2884fa22463ef64afabcb02e51d69923ea",
+      "zhSha256": "0a959a9248056c617fe56138d2a6ebeb3a5d20958fd8bbe9a598d5f6871c59c2",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/charts/radar.md",
+      "zh-CN": "docs/zh-CN/charts/radar.md",
+      "enSha256": "7fb603e80dda6d30b091dbce86f4ac7d2fc4827d089b48ae8866f951b9da5ac6",
+      "zhSha256": "649fab4e1a6d63f2d4632d1b3b20a914a41ceb063c33bcd470bf0a607429b352",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/charts/sankey.md",
+      "zh-CN": "docs/zh-CN/charts/sankey.md",
+      "enSha256": "ba018e4b7d4c85bda02c95ccf5f2cd4961aa74fe49206911c388aa67673db948",
+      "zhSha256": "ddda5ca54afe4181f6d8e9c9ebc4467e8e71fe99838e5d3aac05e1320e02ed21",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/charts/scatter.md",
+      "zh-CN": "docs/zh-CN/charts/scatter.md",
+      "enSha256": "fe8670284c82ad0b1d2e4d324afa694cd585b986fafe6e90c533e4133783d1d7",
+      "zhSha256": "c07b0336da125c32d76f0065b86b48c4c87c2d2adf63bb4f85d23b89cc24e3db",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/charts/stacked-area.md",
+      "zh-CN": "docs/zh-CN/charts/stacked-area.md",
+      "enSha256": "c346083e1d5dacb8614e4a9b442a89aec793f16b313cf5322dfbfec1209de28b",
+      "zhSha256": "91eba1ec1c81d4c4aa794a64255e236fd282eb3c65cf95622e0bf98f6682e537",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/charts/stacked-bar.md",
+      "zh-CN": "docs/zh-CN/charts/stacked-bar.md",
+      "enSha256": "fe4ac4eb57dcddcaeac7c392b9d5a78b5a682744adbc7d820ad91c4ed676d1ae",
+      "zhSha256": "63c069668949e7d6eea812f80091a9a8cf4ad23b4e637fb515a04545023254fc",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/charts/treemap.md",
+      "zh-CN": "docs/zh-CN/charts/treemap.md",
+      "enSha256": "64cdd8cd8421e5836faa0615c6ab569d22b6b8ae77014787d432baf0eb6b1197",
+      "zhSha256": "32b5a1ecef85ae2d3f848a5cf2a57edb235e839f69fd6ed78e20472ef7cf6346",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/choosing-a-chart.md",
+      "zh-CN": "docs/zh-CN/choosing-a-chart.md",
+      "enSha256": "ac376b0bc6fa59fb4f83dab988150f560d6435193230b6b6d81dabd6f97a8aa7",
+      "zhSha256": "30d1e303fd9515e10055c7e55d9bdd2e8ad9c893ff0a62a6d3c67781fc0b5c5a",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/controls/area.md",
+      "zh-CN": "docs/zh-CN/controls/area.md",
+      "enSha256": "1c42d81faebafac7cdff350b8a91b28eea46beafb5fff39cdeb40fffa4f46fe2",
+      "zhSha256": "ee26cee5cff65a9fa2015677a41a4c3ddca92d7683a49ce9dc621b85920be148",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/controls/bar.md",
+      "zh-CN": "docs/zh-CN/controls/bar.md",
+      "enSha256": "c962802a856cff93e2a121e924f2182807147d5cec90edbe4564b13287e8be4a",
+      "zhSha256": "cf9a5517fb49fb8e105f4c60823afc576cbfe823fa61e73244fb9ba12ea2344b",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/controls/bell.md",
+      "zh-CN": "docs/zh-CN/controls/bell.md",
+      "enSha256": "b4e21b0d0929566a74ed0d8c437c111961b59e2282e95c3bd1b41351ece5658a",
+      "zhSha256": "d3dc16e609ec37f4fe3107600d45ed496fc50cd33ba7ffbd8f6a20940e45b84d",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/controls/boxplot.md",
+      "zh-CN": "docs/zh-CN/controls/boxplot.md",
+      "enSha256": "120ce5696cf5431bc0f30a9e1b385de44add5d030ad66f9c7ad06afa38824944",
+      "zhSha256": "bb6738fad6735166b9a884e7b84c34dbe60be7f2b0b2fde576b68229bbe93770",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/controls/bubble.md",
+      "zh-CN": "docs/zh-CN/controls/bubble.md",
+      "enSha256": "8cee1b50b578289ee52988946ea16de370600ed89c668d150f18e851fc5dd56e",
+      "zhSha256": "a5c273969b9cc3ffa6bdf3ad824efea855ebcee053f8c28dda87d4a9b6ab5e06",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/controls/dot.md",
+      "zh-CN": "docs/zh-CN/controls/dot.md",
+      "enSha256": "ced1f6c214cc0301cf4976df0f26cf85db749bdfe495d27862ce22710c29831a",
+      "zhSha256": "d2bc6607122d16f191e26a9086fc2f0f171b68d2365b24de7f86014dbc6a9795",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/controls/doughnut.md",
+      "zh-CN": "docs/zh-CN/controls/doughnut.md",
+      "enSha256": "b985f9857c46dbcd19f3e4247c664cdc7d0575ca3186f781de03d08a9dd5821a",
+      "zhSha256": "f3841b9b1d536aaa90c07339f7a9fc1ac0e36aaadcdba77367c6ca8b95b35272",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/controls/frequency.md",
+      "zh-CN": "docs/zh-CN/controls/frequency.md",
+      "enSha256": "6bd4ddb3a819b7f3272998b099f8446ffaa5ee951cfecdec03ba534465186fda",
+      "zhSha256": "31b0dd63d87024bf46cf36292112ef2e55cbcf919733f4a2b9ae2b9e9d1efb26",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/controls/funnel.md",
+      "zh-CN": "docs/zh-CN/controls/funnel.md",
+      "enSha256": "f81aaca91b59de5b5f5bd671d9f73ad51f4fcfc3e57c2484775805b1dc14f8cd",
+      "zhSha256": "e39d2883dd4e48824895516abf90712ef9bd9f3a10611b55cb0b8103765d4956",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/controls/gantt.md",
+      "zh-CN": "docs/zh-CN/controls/gantt.md",
+      "enSha256": "fabbef684fcaace09cb583a253dafa6a7f0c3d8f1c054d577e6744a65a40a0d2",
+      "zhSha256": "54467c2dad1d2d060b0aca46b8780184aaad2ee4d6ee4d17384d8e93ab7af6f8",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/controls/grouped-bar.md",
+      "zh-CN": "docs/zh-CN/controls/grouped-bar.md",
+      "enSha256": "59285a323eaaa15b46090f2c744f8aa460e7a4e94abf7da8e25dfc4a0f0e6d10",
+      "zhSha256": "284ce64942dfb6e9660409372249537a151dfde6f9064e9ec7c534fc26f34c37",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/controls/heatmap.md",
+      "zh-CN": "docs/zh-CN/controls/heatmap.md",
+      "enSha256": "fb72c6f96e6911c09472b37f74a93bce0b36196eb020d392b0f6bf829a0a0cc9",
+      "zhSha256": "ff8c272e0b06070663921631f7cf3a2c25f71a46f6c531268e1057d717214f78",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/controls/histogram.md",
+      "zh-CN": "docs/zh-CN/controls/histogram.md",
+      "enSha256": "4ca3978176ac613f03b1fcedf5808d0378b4f2677a0393fc577eae88ca06e2e1",
+      "zhSha256": "69fd35cd3469be5c3dedea04d6ab62d9bfab2a0360acb1550b5e13765a1c15d8",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/controls/line.md",
+      "zh-CN": "docs/zh-CN/controls/line.md",
+      "enSha256": "836017e2853fbb46885e7971edf36dfc1b833fe683ad5c93d6330dd32e0e4af7",
+      "zhSha256": "df809d2de0e2fc1b788b84b0de9572f012c4bb039927997a17e88af6f7cd54f3",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/controls/map.md",
+      "zh-CN": "docs/zh-CN/controls/map.md",
+      "enSha256": "3699f0bbccc46dd91e897e9ce54575623562e217a40d732d06d9b324c0fc7521",
+      "zhSha256": "9b8d327c865872d8609cdbc6f5c8cea4f737211995050fd148f7924031f92573",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/controls/org.md",
+      "zh-CN": "docs/zh-CN/controls/org.md",
+      "enSha256": "30be80e7f96cc0b299a3252fb37385ff5b6864648d35ea2f3cba01dcb7e42f37",
+      "zhSha256": "09577e4ee5402a6b1099334444e4dc15f949b94cc1f91511f5a16227510b1adf",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/controls/pareto.md",
+      "zh-CN": "docs/zh-CN/controls/pareto.md",
+      "enSha256": "52c2e506f6931e94b419ad2a509ad447a29689bfddcab9d1db3cb4df6049e67e",
+      "zhSha256": "b9f65256327f4a2db670105a424d015637b59cabb1bc163b5609a2d04bab7999",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/controls/pie.md",
+      "zh-CN": "docs/zh-CN/controls/pie.md",
+      "enSha256": "801fff967fc831184f0a257da480e38a66a5d4b00986de050ad01f1a82e4b3b8",
+      "zhSha256": "61309135f65240d2a253b71c23d6b6b03fccb0796f7e8a8f04f6e9078e33a10f",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/controls/polar.md",
+      "zh-CN": "docs/zh-CN/controls/polar.md",
+      "enSha256": "1aeb3ceb164dfac60d6d2615feaa99b87d99fe460e6d90fced32d184e61cf04b",
+      "zhSha256": "d6d9ac6170162e2078c04ac9fb05ec904f1c6a31b4ce940d335c6a3259d94694",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/controls/radar.md",
+      "zh-CN": "docs/zh-CN/controls/radar.md",
+      "enSha256": "45405b35c0fe71a7a66aea50f01cb186ce6d5fe738580e6fbf3d86e38d1334af",
+      "zhSha256": "f7993c45ba4e6bacab95ebc9f273ecdde0cd0cce28158a280cec6635e6a04d7f",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/controls/sankey.md",
+      "zh-CN": "docs/zh-CN/controls/sankey.md",
+      "enSha256": "35d11b1551d7760e1f71f1b8e8ed2478f7e30914ad005cc89169951b6c719e5f",
+      "zhSha256": "35aa984e14ae7f350b1a240dba199b54aff61f92df06c5a832ec2403af59bf99",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/controls/scatter.md",
+      "zh-CN": "docs/zh-CN/controls/scatter.md",
+      "enSha256": "9ee2541f6da3248a3c79df410d19c101c7a551273f8928c19548431d95b74e98",
+      "zhSha256": "cff2911a9c2dc2ccd990127a4a14174b242d047054b98a8b97227705c193dd43",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/controls/stacked-area.md",
+      "zh-CN": "docs/zh-CN/controls/stacked-area.md",
+      "enSha256": "01932e1117555ff9c8b34b77b01a4a19b9afbf4173bdbedb72efc0c5a48c4886",
+      "zhSha256": "76347ae67870dbf75f5375410ae60e4dbf090f666e086b91248b0bf894ec8cbb",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/controls/stacked-bar.md",
+      "zh-CN": "docs/zh-CN/controls/stacked-bar.md",
+      "enSha256": "f34f4c278d30cc9487b1ce6fa1a9d4b0c33438790a75bfe0137b877d802d686f",
+      "zhSha256": "8be4adcd731ede985f2d8e1247c16736bd34fc42a848b215822b95a9832d0a26",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/controls/treemap.md",
+      "zh-CN": "docs/zh-CN/controls/treemap.md",
+      "enSha256": "3ec47055e535d867868545ca0efc261af9ce37ee5417d1517443e2382fad678f",
+      "zhSha256": "bf4dccc9948a4559a5ab2b31d187bb3960f3b8084e4b93f03eeba14e6733eb0d",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/data-formats.md",
+      "zh-CN": "docs/zh-CN/data-formats.md",
+      "enSha256": "a85dbac934c3094353ec557cdf8f7cb5c018d2550e65739d90c7e32128700c45",
+      "zhSha256": "dfeb1f5d58213f1f1d86368f3390cbf4ae2774759cc962aecbb157585318332b",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/data-preparation.md",
+      "zh-CN": "docs/zh-CN/data-preparation.md",
+      "enSha256": "86259bcc7838bcd9a2426b0637ec28318c2d5b1e22c0055755a355544c88b07a",
+      "zhSha256": "43dc49bb5c7d5d62ddcbc829dc9309a86ba5f7add22b1d65e3d00fb62b49fe9f",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/area--01-sales.md",
+      "zh-CN": "docs/zh-CN/datasets/area--01-sales.md",
+      "enSha256": "275e3f59cf59c9d88cac28c76a6e1f52e52f058ef1f04b49c7963d1deeaa629d",
+      "zhSha256": "7acc3c15499c0fb3661609743d9b97ba49f2033a65eef2674040bf9a9e2dea8e",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/area--02-gaps-negative.md",
+      "zh-CN": "docs/zh-CN/datasets/area--02-gaps-negative.md",
+      "enSha256": "b27801f59d3c885722365349ac238ebd911a2d4064c22cf09d6b46bf276b9b5d",
+      "zhSha256": "0219b6d77d5049f0c522f4d32f19497e10b287fdd27211a192a5f61bd4d84252",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/area--03-dates.md",
+      "zh-CN": "docs/zh-CN/datasets/area--03-dates.md",
+      "enSha256": "4d9f8910d6f6b65685703c1f1bcbd02f2e2d5f001c5551a86bd081a07e718de2",
+      "zhSha256": "f972ef181eb49810a9c9db65ea764e3d915df35b5df903d48e455f008c7ff145",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/area--04-identifiers.md",
+      "zh-CN": "docs/zh-CN/datasets/area--04-identifiers.md",
+      "enSha256": "0fea87f6f8490df0f84f8f6db98a67f1a532fcac13f31890b332dbdf7963053d",
+      "zhSha256": "672cdf86934732af37750861ae0d1074c2eb95bbef18a3142c626facc2ca3f9e",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/area--05-nonnumeric.md",
+      "zh-CN": "docs/zh-CN/datasets/area--05-nonnumeric.md",
+      "enSha256": "533aefda71c5a74494c684c9260ed12da426284c340618fd98e0a62556fcf338",
+      "zhSha256": "415260d729a70acd2dd602eae2a6120649ce970ac961406f43ef56dbdb27f53b",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/area--06-2000-rows.md",
+      "zh-CN": "docs/zh-CN/datasets/area--06-2000-rows.md",
+      "enSha256": "9d465fcf67ef5d8424cc844cd61ab75e22cfc176d475ba21dc6237518c721a7d",
+      "zhSha256": "c4bd0fb02cbab67360dbfbc404b9649e3c7b6df5bb4edeaaaa8eb3c4a9d89592",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/bar-01-regional.md",
+      "zh-CN": "docs/zh-CN/datasets/bar-01-regional.md",
+      "enSha256": "7b7dcbe0b5e4887c119cb4a831b16fd0643ad126ac86d2b106ff9f9b2cbcb4fc",
+      "zhSha256": "98b3a7c86b294c9bdf27212e67a252c3a01f84109a9d4cf09ae1d6c0bc3f6a78",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/bar-02-multilevel.md",
+      "zh-CN": "docs/zh-CN/datasets/bar-02-multilevel.md",
+      "enSha256": "37146e33c77fbc8980d870589dd52ff24aefd93cb282832cd5c8e4901a268db4",
+      "zhSha256": "0b515ed624a607bf83c7595708ac25ee245e38f9931d1888bf93bf25942b5da0",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/bar-03-budget.md",
+      "zh-CN": "docs/zh-CN/datasets/bar-03-budget.md",
+      "enSha256": "37dc24e952750d21cccbd5c246ed4238750caabd723c95da817fad2d2b8c93ac",
+      "zhSha256": "1cdace1fa0149eb9dd62b9b8c450c7ceb4961b7f857b01f83c126dc12260bc41",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/bell--bell-01.md",
+      "zh-CN": "docs/zh-CN/datasets/bell--bell-01.md",
+      "enSha256": "aa21d0afccbcb6e8cacb496899004ec1f8d930cdd338e85d201eeb01cb999e64",
+      "zhSha256": "0050c8ed36406acf976c24fb19f4549d95850dea474edbbcc33db74dd255bd75",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/bell--bell-02.md",
+      "zh-CN": "docs/zh-CN/datasets/bell--bell-02.md",
+      "enSha256": "10dcceca45a851532a405ab8cb4e7b65ac6d284b09f93bff87def6a83aca9ea1",
+      "zhSha256": "4f66e9042796470b32ca522f6d3527ecd5ebf2fe2df9ba3b7296eac4ca5a7a0c",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/bell--bell-03.md",
+      "zh-CN": "docs/zh-CN/datasets/bell--bell-03.md",
+      "enSha256": "4906119fadcf63ac31650a0d065b9db8e5413d4d5b3ed7a60fc9812f704408a7",
+      "zhSha256": "cae8e7ed0bc4ed952c2a1b0d89c8045d29bcd5be94541ffa047d3b8433e7b5d3",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/bell--bell-04.md",
+      "zh-CN": "docs/zh-CN/datasets/bell--bell-04.md",
+      "enSha256": "206e14d3b8a3c83a6d0f1ef442e83bccf36dacef8652d1463fcf2270f7dd6c49",
+      "zhSha256": "072415650f295f1c2195e7b489dbea68baf3ec67fd566ab65b5553d0945bc527",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/bell--bell-05.md",
+      "zh-CN": "docs/zh-CN/datasets/bell--bell-05.md",
+      "enSha256": "bed3a13c1e3fd32faac1503983caabd73cecfae728ad46e6998fba3259d92d66",
+      "zhSha256": "5517fb390b4a0582b07c0c15cb7dddeb816a4d46513d0b91c9236881ce1fceb0",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/bell--bell-06.md",
+      "zh-CN": "docs/zh-CN/datasets/bell--bell-06.md",
+      "enSha256": "b9d95f6b1affb1587d64e41904727f877d2f0410e534254ec38cc769bb4b27fa",
+      "zhSha256": "037b0d63687ed3da3350d81b7851e7bd8b3b52cb4724899bea11ae8a998bc6b7",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/boxplot--01-class-scores.md",
+      "zh-CN": "docs/zh-CN/datasets/boxplot--01-class-scores.md",
+      "enSha256": "9742303763b176310ba63cc70ffb525f1da7a085121804dc3c16d71b687f0a72",
+      "zhSha256": "fd00ada21576916e479d829c239bdddf6c6dfaf9d70281406d4bfadbac24c011",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/boxplot--02-delivery-times.md",
+      "zh-CN": "docs/zh-CN/datasets/boxplot--02-delivery-times.md",
+      "enSha256": "b541b2ce968fc432243f453c3c5564f7133bfed6fc09fd57f8f21ac65ef6e8f5",
+      "zhSha256": "b95b48d167f35cccda8bc30d12aebc6acafa5b178d6a3990707cf531eb30e189",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/boxplot--03-zero-and-missing.md",
+      "zh-CN": "docs/zh-CN/datasets/boxplot--03-zero-and-missing.md",
+      "enSha256": "f5d11254ca3935d62eedf532a8c48dadbd4c1412574ed35b54557cc56607b172",
+      "zhSha256": "6570aaf2059ba990a7ce1647730c32586506fa60416216499b9b313482d2e54d",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/boxplot--04-five-numbers.md",
+      "zh-CN": "docs/zh-CN/datasets/boxplot--04-five-numbers.md",
+      "enSha256": "b052175a5b7620bc24a7bde2196dd5d2b799b83f716870c444773d9211be1bec",
+      "zhSha256": "a55ad0320cd6d3ae95d8a3bc7d3bfe89a433c907e6ee89a9a05b74901211a1fc",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/boxplot--05-invalid-summary.md",
+      "zh-CN": "docs/zh-CN/datasets/boxplot--05-invalid-summary.md",
+      "enSha256": "ff563854e0f77a37bbd295bd27eb91b826b7bdca9439770dee0340fe41720c87",
+      "zhSha256": "e6b7e1225c79c1e87a82700f7ff27eb85e5759b701b7ab96648411d1920da451",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/boxplot--06-small-exclusive.md",
+      "zh-CN": "docs/zh-CN/datasets/boxplot--06-small-exclusive.md",
+      "enSha256": "c69f44072e645f6e3e23cb1edd05c12be470339f26cb0d81e05a617fd0fd0ac5",
+      "zhSha256": "a9ebbf91274e932b1b150e3616b2b49cbb0cb5694b83459494bfa25bd7c5dba2",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/bubble--01-campaigns.md",
+      "zh-CN": "docs/zh-CN/datasets/bubble--01-campaigns.md",
+      "enSha256": "0609dad0c8a78377b6c5c46a5273b6f659e1f2fd74426fe0c05b165a69919bb7",
+      "zhSha256": "fcb52b15967bb575a55ec574e3a105f13e1fc459ec5eca023c73278d50540858",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/bubble--02-multiple-outcomes.md",
+      "zh-CN": "docs/zh-CN/datasets/bubble--02-multiple-outcomes.md",
+      "enSha256": "121cd2692686c7b38284f25aed7af509867cbefd0227a784aba9a93659d62710",
+      "zhSha256": "b025dc338304796b55db9afb80dc8e6bd2aa90d6e41575e9701e0ceb7b7b4e3c",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/bubble--03-large-and-overlap.md",
+      "zh-CN": "docs/zh-CN/datasets/bubble--03-large-and-overlap.md",
+      "enSha256": "f7bb712101286c1f4d8b636a1d6a7e47b76f78a0224c82500018b582bae1c93f",
+      "zhSha256": "6c858754972cf1b5b74575ddcbddf897b11f648f33a0df8874369e48f91a88e3",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/bubble--04-zero-and-invalid.md",
+      "zh-CN": "docs/zh-CN/datasets/bubble--04-zero-and-invalid.md",
+      "enSha256": "e559c4ff1596f27a1e68690dc94c3674b6abe32e02b6a5fad076f203da847068",
+      "zhSha256": "c04c9b2ad1e686436d797f2d5b8cb594b0d3d1ca1f404869fc0466364843f1f4",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/bubble--05-no-visible-radius.md",
+      "zh-CN": "docs/zh-CN/datasets/bubble--05-no-visible-radius.md",
+      "enSha256": "d6fde0821afe4302faad5d91f46e4dc66075225992cc7e129b3e4362bed651d2",
+      "zhSha256": "99715c51ae70f2a31d1d0e5a364e43e653c013f7df502c05f426892fce87ee7c",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/bubble--06-missing-coordinate.md",
+      "zh-CN": "docs/zh-CN/datasets/bubble--06-missing-coordinate.md",
+      "enSha256": "37a32e1a260e7bfb9ad2c59f1ca8624e7994c2ec3602652c19d9cf1fff49c866",
+      "zhSha256": "8ffed84894c9ae7de36c9a8cdd882d302d8464d3bd5046792b9cc886d8e15434",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/dot--dot-01-classroom.md",
+      "zh-CN": "docs/zh-CN/datasets/dot--dot-01-classroom.md",
+      "enSha256": "27308747920bee653322ff70ca1daf59f5f7a3f66e7153b92b3a9c2465ca9339",
+      "zhSha256": "d6f9105ef82f7408c26e3d52f96ca1df1cfb4e7362ff04d3938fb092211aeb50",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/dot--dot-02-precision.md",
+      "zh-CN": "docs/zh-CN/datasets/dot--dot-02-precision.md",
+      "enSha256": "372d93ec15da39eec4a6281d1390a0d87a37153f5f7521f7e4d70b4c1b9c59f0",
+      "zhSha256": "8a3af5d8a87024d797537a31340ec7a86521a5844c4f79b58d4f172e716ef8a9",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/dot--dot-03-delivery.md",
+      "zh-CN": "docs/zh-CN/datasets/dot--dot-03-delivery.md",
+      "enSha256": "9b5316c2b69ab50fcbdb16208097583938690160bd9831c92ad933c1286f00f8",
+      "zhSha256": "6db648b8b83bd26897945f35b1b2dae299d140dc1182cf19e4bbe4cd969ec847",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/doughnut--01-marketing.md",
+      "zh-CN": "docs/zh-CN/datasets/doughnut--01-marketing.md",
+      "enSha256": "bea148cec69d9e52cdf055bfdfa36604f25dbea33553ba1583039c0ffca75a6a",
+      "zhSha256": "08eef8852e10a5427b73f118abc23d0131cc055e0dd40d7e6eecdc21782b6d3a",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/doughnut--02-survey.md",
+      "zh-CN": "docs/zh-CN/datasets/doughnut--02-survey.md",
+      "enSha256": "7a793caceec9399a73809064c8d4516db2e3a4796778dea7ff02a957a064b3d6",
+      "zhSha256": "f43c52317a42df1a2372a0b7138424e9494257e91dcf5040c30f0db4a4664aaf",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/doughnut--03-repeat-zero.md",
+      "zh-CN": "docs/zh-CN/datasets/doughnut--03-repeat-zero.md",
+      "enSha256": "93f94e7e504018c184243969467193becf41faefb98980ecb94909fba7e0f796",
+      "zhSha256": "eb3b79a52e20178031334a419125acdee2d806efd43804b331750ae7dde92375",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/doughnut--04-decimals.md",
+      "zh-CN": "docs/zh-CN/datasets/doughnut--04-decimals.md",
+      "enSha256": "13ff4b1a40b846b2c4049ba47459bcbe6db0fe7492ed89a41be1fcd14abb4da1",
+      "zhSha256": "4475b49826cb0b5b8b50e6e40588fb318cf516b591fed52525ed127480f045e1",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/doughnut--05-negative.md",
+      "zh-CN": "docs/zh-CN/datasets/doughnut--05-negative.md",
+      "enSha256": "16b527c9d7b14d433b72ddbd2a6b2f2c78b7b226daef96e2b665e085589a0560",
+      "zhSha256": "9fd58bb556216a9d2a6a6788addfd2f35814b7881543f4f0054858c1d0dc980f",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/doughnut--06-empty-total.md",
+      "zh-CN": "docs/zh-CN/datasets/doughnut--06-empty-total.md",
+      "enSha256": "207234c44f30e9532b4a68fc206093366a5ae69d0c0be5c7c03a4fb5d44e0b1d",
+      "zhSha256": "9a458fb0514bbb63ef8ded5563e102d8c931cc712752c928a6e5c3af9e93d168",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/frequency--frequency-01-support.md",
+      "zh-CN": "docs/zh-CN/datasets/frequency--frequency-01-support.md",
+      "enSha256": "476f995cf2ccd7e4d342dfe233566f726bd6ed87072f941244de0459a33bffd3",
+      "zhSha256": "7d03690ee1deca5c1438aa01683b70fec0f5ced97d01add4299e2e300923f500",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/frequency--frequency-02-survey.md",
+      "zh-CN": "docs/zh-CN/datasets/frequency--frequency-02-survey.md",
+      "enSha256": "3239105a97dccd0a99873f2f518e175fa210b08f7324028adcdbe5821fa45d48",
+      "zhSha256": "cfb2f500d5164c9f46ec81988158395d03a38963c741a8eab363a8305f40aaf6",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/frequency--frequency-03-long-labels.md",
+      "zh-CN": "docs/zh-CN/datasets/frequency--frequency-03-long-labels.md",
+      "enSha256": "127e119855d0e99118c0db7c0c7580381e9804af4282a51f9bfeaeac6a9362e4",
+      "zhSha256": "ce8d5d09d6468f9dc9ac92875e5727a649bdee178e2fb5d718a1f0f670c83ede",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/funnel--01-marketing.md",
+      "zh-CN": "docs/zh-CN/datasets/funnel--01-marketing.md",
+      "enSha256": "ba84f22a94deb9b84e71dc373a9103745efdd2e8ad08217b0463f50ad56e5664",
+      "zhSha256": "0cffbb9cad964c882b55a35f7410c64ae7c69573ec6ed8dde57095d82db82e9f",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/funnel--02-survey.md",
+      "zh-CN": "docs/zh-CN/datasets/funnel--02-survey.md",
+      "enSha256": "38e3914ceb945a0759a07190be0ba69628e4324362095c0c3a3971706477d293",
+      "zhSha256": "99c281464497242779fac3a6b0b2d551c72b98a1fe088998e6755f628caaa536",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/funnel--03-repeat-zero.md",
+      "zh-CN": "docs/zh-CN/datasets/funnel--03-repeat-zero.md",
+      "enSha256": "4e370ebf009ce2afdc78a2c584dfa204af71a81f2bc8c8c8f02e5cba7e4b6c17",
+      "zhSha256": "fa5b8d13a17ef4cecbad5235ee5853bd145624e86ad856e23f3140dd9c55761e",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/funnel--04-decimals.md",
+      "zh-CN": "docs/zh-CN/datasets/funnel--04-decimals.md",
+      "enSha256": "b95a8b79f5fbbe61f85ad402332004a4c2a575075a122399e2ad5b0a31d6e7ad",
+      "zhSha256": "04dccfb600f8811a6ad2b8f7d042dbfc851e787c2ec4b364060549e15695e8a0",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/funnel--05-negative.md",
+      "zh-CN": "docs/zh-CN/datasets/funnel--05-negative.md",
+      "enSha256": "eb85926d547aa6711d6be253a73c3394f234b84da35725e55f6a9d1efc5238aa",
+      "zhSha256": "14b5aaf39b83e094dc0f2f13e6600c47f5ef22287f59b6508b8c5a80d8d120bb",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/funnel--06-empty-total.md",
+      "zh-CN": "docs/zh-CN/datasets/funnel--06-empty-total.md",
+      "enSha256": "ad1bdbf2c83add1818ca984a54b09d86e88c2780f7013d5427c6ab137accb446",
+      "zhSha256": "d9c384c456c75230e025148cb7352a4693181e41581e541a0b189517e2fcca01",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/gantt--01-overlap.md",
+      "zh-CN": "docs/zh-CN/datasets/gantt--01-overlap.md",
+      "enSha256": "ee44d112f62ffacffae0212c3450447151bca3d77cd37129ce2235906dc549e1",
+      "zhSha256": "be4fdc2d7c93576d00e84de8d073a0db053b2849bcc80b5f91c4bb9c1d960893",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/gantt--02-leap.md",
+      "zh-CN": "docs/zh-CN/datasets/gantt--02-leap.md",
+      "enSha256": "5f32e962049919589d617c7bcfd395f381d0851a72057767111ab2d68bdce4b8",
+      "zhSha256": "10b936bbd61a502abf93898869a4677df8382f4cae8f3f5fa98643565880b689",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/gantt--03-repeat-sort.md",
+      "zh-CN": "docs/zh-CN/datasets/gantt--03-repeat-sort.md",
+      "enSha256": "f2296c5240246c04a2e3f2e615e865bdbb144b3dcda2a92296eb1100d514ea6d",
+      "zhSha256": "b74c64f852fc03854ed1e2a7bee4791e46ce9f5b8b71bd780a52f221e945076e",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/gantt--04-date-order.md",
+      "zh-CN": "docs/zh-CN/datasets/gantt--04-date-order.md",
+      "enSha256": "09fb9f80c3db43bb4a808a983f5adda61a2686165c3097465e35ada8d54c3f3c",
+      "zhSha256": "9be99c8f72668a02212c48cd9ff10c7e7a07b34b2145e1ea65562a8b609f352a",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/gantt--05-reversed.md",
+      "zh-CN": "docs/zh-CN/datasets/gantt--05-reversed.md",
+      "enSha256": "ee063c08fef5a895263fd47a0c5bd4dc8158f0653145ad75c283dcf270b7d756",
+      "zhSha256": "491d57d91f26e3ebb99a5d4bb43a32778c32fcaf3b07c2bb6065c6095e228a9c",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/gantt--06-missing.md",
+      "zh-CN": "docs/zh-CN/datasets/gantt--06-missing.md",
+      "enSha256": "025000bd7241c576e73ab5ded365b3d70255a186bbcc9a2e9cb8fa960bc33755",
+      "zhSha256": "d6f6e1110dcaa7132d35868873482b6b040e916888a9c0188055a19b4b383ac0",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/gantt--boundary-80.md",
+      "zh-CN": "docs/zh-CN/datasets/gantt--boundary-80.md",
+      "enSha256": "cfd6ec198c8bfaf2c6cf1240e364d0849858f4fb9e58d32d7f3ffa51e594fd5a",
+      "zhSha256": "28f29ecd00071f3df499a6d2f9b482fc5559002026311a52d9b337f1886af756",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/gantt--boundary-81.md",
+      "zh-CN": "docs/zh-CN/datasets/gantt--boundary-81.md",
+      "enSha256": "b3ec187ea88d20e0af994240be24957cace27e3a46b3139115b43394e334a69f",
+      "zhSha256": "507e0d8b5ef3c920a315dc728919f26c938eb40a6e403c3238b20a677e32e172",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/grouped-bar--grouped-bar-01.md",
+      "zh-CN": "docs/zh-CN/datasets/grouped-bar--grouped-bar-01.md",
+      "enSha256": "57c9cd3f1a62876a8de8cd7a8e29304676a8410272eb8853a8937af44b0edc83",
+      "zhSha256": "070bfc8a3045ba9a64c33fbb82a9a62fcd12449a745c23c6ccebdc340263933b",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/grouped-bar--grouped-bar-02.md",
+      "zh-CN": "docs/zh-CN/datasets/grouped-bar--grouped-bar-02.md",
+      "enSha256": "c5daaa823cd38482a5df5eec82a4b302f14749a3acc208a9c19239d4dacf1b74",
+      "zhSha256": "e2c03ab42b37fb78dc51197365f0fdb5ac6e9bd77dcf14968cb2c9baa5f46481",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/grouped-bar--grouped-bar-03.md",
+      "zh-CN": "docs/zh-CN/datasets/grouped-bar--grouped-bar-03.md",
+      "enSha256": "dba36ad0990ea95745becef13d3f6181dcd1b16a82b6e9f7ad99c628f6bab780",
+      "zhSha256": "dc1c44c92cd8a8b3fddbb73e368f02f8282df0746c468872ad7ac59d722059b8",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/grouped-bar--grouped-bar-04.md",
+      "zh-CN": "docs/zh-CN/datasets/grouped-bar--grouped-bar-04.md",
+      "enSha256": "97daaf8314ba312d001e059aab36bcfc0582057c1f3bbe2c0bbbdac469f001bf",
+      "zhSha256": "5efb2cc1b82658ac52aa6ed8374faeea8f4fc2454d7528a0bb4a089962d28dd4",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/grouped-bar--grouped-bar-05.md",
+      "zh-CN": "docs/zh-CN/datasets/grouped-bar--grouped-bar-05.md",
+      "enSha256": "03e928cad2dab6d6fa4b6f415a9f3546a2a89f2506350f5b19c9690287c2cb05",
+      "zhSha256": "0cab7ba6f8064cfc418322ad29c8323a39624171a7cd189420f9d9fa4383e504",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/grouped-bar--grouped-bar-06.md",
+      "zh-CN": "docs/zh-CN/datasets/grouped-bar--grouped-bar-06.md",
+      "enSha256": "33d8ccecaac8b464e5161a6cb49802c01e66143333509959e65d9a42b2f90645",
+      "zhSha256": "ddda0527466e618fa85df6dc6fcbb20bf86db28798b7cfb547ff657a95661374",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/heatmap--heatmap-01.md",
+      "zh-CN": "docs/zh-CN/datasets/heatmap--heatmap-01.md",
+      "enSha256": "4d13e8d2014570fa7f0c85d32de9e50bd4b4aae81947c357f6e5f4bb58b71e3f",
+      "zhSha256": "50ccd26b3f7d29e13942d26809c2fe58150089d3bca72c35f31da98992b1d9bd",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/heatmap--heatmap-02.md",
+      "zh-CN": "docs/zh-CN/datasets/heatmap--heatmap-02.md",
+      "enSha256": "751ba2d3740e4098b0392a57dd34105808f025b6bf34a87bdbd333daa729a3f4",
+      "zhSha256": "61ee9933df1ecab7201c100f39c45ec41440bd76b8549437e836bab521114f7a",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/heatmap--heatmap-03.md",
+      "zh-CN": "docs/zh-CN/datasets/heatmap--heatmap-03.md",
+      "enSha256": "f64aa52f540657ae78577eff72b13929ef9e61349a7022706248b4568e811a73",
+      "zhSha256": "5c35c15cc9d02c59feb58fcc749c5154c05594f48ad4855205489ffd1541105a",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/heatmap--heatmap-04.md",
+      "zh-CN": "docs/zh-CN/datasets/heatmap--heatmap-04.md",
+      "enSha256": "c0e6a75913199f25fe7e88ec00aa01df087a245c31964b3f463f8c4a4caf853f",
+      "zhSha256": "fb5e47899382b06ef5a862b6bf04ff8b3f5c035516d09b0b6ad2fcdb0fe33f9f",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/heatmap--heatmap-05.md",
+      "zh-CN": "docs/zh-CN/datasets/heatmap--heatmap-05.md",
+      "enSha256": "2afaf9b9aa1fcce0a8b6c469796b13f181186ed0428098cdd0627fe8e156e69d",
+      "zhSha256": "2dd500f7998ff23f0b901f3052fa7ef7c87f20bba42cb8305b778dd7fc960bcf",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/heatmap--heatmap-06.md",
+      "zh-CN": "docs/zh-CN/datasets/heatmap--heatmap-06.md",
+      "enSha256": "9a913457e09054f6947d9e83cb8e9103a95142851ed4229c943980058ec53c2c",
+      "zhSha256": "ec77368c7eb303911cba7d63b46e6a3b22d9dcf32906be76075e6b00f86991b3",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/histogram-01-duration.md",
+      "zh-CN": "docs/zh-CN/datasets/histogram-01-duration.md",
+      "enSha256": "2173cdd83a227bf4a62e1bf44a308da8d85fa4c429cc2a58c5118d6fdb815b41",
+      "zhSha256": "1ff85ee11bffe78e621ff389bac692f6f1a0c90a11acb1d85259040ba2243b50",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/histogram-02-boundaries.md",
+      "zh-CN": "docs/zh-CN/datasets/histogram-02-boundaries.md",
+      "enSha256": "ee16518af78ee1e5f32070a1919e3a0dd4d5845f14bcb56c7393728ae8f038ae",
+      "zhSha256": "75876d54a9d0b96b5be1c41c1190d847b7a66e579291959dbf83e952a1a7c976",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/histogram-03-constant.md",
+      "zh-CN": "docs/zh-CN/datasets/histogram-03-constant.md",
+      "enSha256": "4768c3f627a573b432aa91fcfc6464e6e0a8f202b368135fd3f0020b0d912fa4",
+      "zhSha256": "1c80f7ae7370f3be7192f6fc220b152fdf3029bd018d842f1935b3b55b5848be",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/line-01-monthly.md",
+      "zh-CN": "docs/zh-CN/datasets/line-01-monthly.md",
+      "enSha256": "c4f6234a14ea3845ec75ea1efa893ab38b1cf04deab797e4819428f5ce0963c2",
+      "zhSha256": "9621b9cd920da025ed5ea4d9fc9747a2ac756da46ef5736b0dc5c1a7b07e8ef7",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/line-02-missing.md",
+      "zh-CN": "docs/zh-CN/datasets/line-02-missing.md",
+      "enSha256": "111234417d394c32ef6ec1fae6c46901bfcf88209ac4aeb04be9b7fc9b5f94ba",
+      "zhSha256": "385f3da31fd730fd29c2bbf74e07236e17d442b8d45084c935a08d9cb3f41259",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/line-03-experiment.md",
+      "zh-CN": "docs/zh-CN/datasets/line-03-experiment.md",
+      "enSha256": "a1b21fe14bd5c517f1b4f2e806617c5230a11e606587f45973f1ee3bcd86695a",
+      "zhSha256": "667598972cf6c0ef561f86c5d67182afe89975901f666d4b3c65fb2dd827b86a",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/map--01-visitors.md",
+      "zh-CN": "docs/zh-CN/datasets/map--01-visitors.md",
+      "enSha256": "86833f6b402835e16a51bdb2498b9af670f507dcd94b9cc4461b148080760162",
+      "zhSha256": "db356b9005dea76bb0d480d4f15ff897bb551cf453672a62408ddbae3ceb3d97",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/map--02-codes-duplicates.md",
+      "zh-CN": "docs/zh-CN/datasets/map--02-codes-duplicates.md",
+      "enSha256": "69d03d299257d7b5e19e87aa1ec4d6feca73e699d1f1cf2a18c9954a5b2bf47f",
+      "zhSha256": "0842d857158024f1e88d31dc9b6a99d5a15d21dd73a0ef101602c7a5d473eac2",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/map--03-negative-change.md",
+      "zh-CN": "docs/zh-CN/datasets/map--03-negative-change.md",
+      "enSha256": "681ea06aa85c06c66fc05ff13223d2938b05763f3647991fb9943b941b4b4793",
+      "zhSha256": "d1e49d665f6c44cd829534351c04f00f31331913d74ce0bb6c40f3f4a05d9196",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/map--04-unknown.md",
+      "zh-CN": "docs/zh-CN/datasets/map--04-unknown.md",
+      "enSha256": "2caa77176068f8e96739417d2bb707b2a6436564d7b120bb50e803a651af1ddf",
+      "zhSha256": "eaa87cb705e70bb63b2325b8f8ce84b1022a5d1e74c2da5a42165cf28cb24025",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/map--05-no-match.md",
+      "zh-CN": "docs/zh-CN/datasets/map--05-no-match.md",
+      "enSha256": "3ca5c1d8aadc70ce6b6667ee61fa518c6d82bbdc54445c276cf96954dc90224a",
+      "zhSha256": "c91e7a348545c7d348493b53f4e9770c28668ffeffbab4f23437041229ab7a41",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/map--06-2000-rows.md",
+      "zh-CN": "docs/zh-CN/datasets/map--06-2000-rows.md",
+      "enSha256": "1f5e3a59bb5ea73a8d28a053c94327b13d8b635c29e277dcb65eb47dcda09445",
+      "zhSha256": "21cad029568d27afb38e86dc05e72f58c93b2c1a1012d33768477c1137966c6f",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/org--01-three-levels.md",
+      "zh-CN": "docs/zh-CN/datasets/org--01-three-levels.md",
+      "enSha256": "1c8f0464f8634189eba6dd1a86bd77774d2457d46641257a59548aa71a13b8ad",
+      "zhSha256": "a6ee8e92946585ff59bae4ffab48b0e440e4153868a3ae237856b10178323097",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/org--02-duplicate-names.md",
+      "zh-CN": "docs/zh-CN/datasets/org--02-duplicate-names.md",
+      "enSha256": "ba7bc638d2d1fe4d6405ecac3e6580c3848b8575b41cac5f10812f9c57d7a852",
+      "zhSha256": "330602db7dcc97e2ce4beb3364b95a5eab8c6325e03b851e658f0ac8aa3e4241",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/org--03-forward-reference.md",
+      "zh-CN": "docs/zh-CN/datasets/org--03-forward-reference.md",
+      "enSha256": "971aca5327f530c98d0b87857a6b09f86cbf4b0d4f27d894008430f390b13c28",
+      "zhSha256": "cafac064c092f298faed170c8868f5b862caac1c9b710c55ff19a18d25ee5934",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/org--04-long-labels.md",
+      "zh-CN": "docs/zh-CN/datasets/org--04-long-labels.md",
+      "enSha256": "bcf28b37cdc0e16d64c9720dbd18092cf8eeb741ee2ae52e8331afc6521ca9f2",
+      "zhSha256": "ecf39e8f7a18d78ede5a9a46982ae7734414eff90961e97915a04e8ffd4d0c9b",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/org--05-missing-manager.md",
+      "zh-CN": "docs/zh-CN/datasets/org--05-missing-manager.md",
+      "enSha256": "3bf95796777d15ad239aa6e7cb043f3fb598ae03ab26240e68e94109a4f25bf2",
+      "zhSha256": "c8a7f70a8e8ed025c226441f1541611caeb571ad5ed29ebb166a186452d28031",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/org--06-cycle.md",
+      "zh-CN": "docs/zh-CN/datasets/org--06-cycle.md",
+      "enSha256": "306a832a739a098fdefd5e060105b96ee617471da7fc866db87478841b91e60a",
+      "zhSha256": "905a914c5af648aaf9d1235507cbcb176b99012030e279c5df1e64ed9a9b4617",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/org--depth-16.md",
+      "zh-CN": "docs/zh-CN/datasets/org--depth-16.md",
+      "enSha256": "e4b8bbbe330c2a642b71d37e4673c3420d3d7519227f664586d9b8e9c8355fdc",
+      "zhSha256": "41cfea1114ca5b8cb319668388fbb39dc69fc890cd8654ef396d4233ab7d8047",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/org--depth-17.md",
+      "zh-CN": "docs/zh-CN/datasets/org--depth-17.md",
+      "enSha256": "3933312edbb1b2712341e76bc3bf5e70226e7559a6c1c7d24976051238a48eff",
+      "zhSha256": "898cfc2ce8e4336f9d79c2737a39ea23102738ae557fcba0d53d728fd28a9183",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/org--leaves-15.md",
+      "zh-CN": "docs/zh-CN/datasets/org--leaves-15.md",
+      "enSha256": "b41ad5cac8f46ce1ca4e8640390bda8b22ff19f183b384f1b2a6af6161fe990d",
+      "zhSha256": "e7b9f790fee5aebff598f5ca19be607b4ffc76b31511d1d421e17c0bc6433659",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/org--leaves-16.md",
+      "zh-CN": "docs/zh-CN/datasets/org--leaves-16.md",
+      "enSha256": "9ead3b6c70e9be1280a8a9bb4c692874ad2cec56ea2bffcef3adc6339e38b204",
+      "zhSha256": "c79c19ca1b141e72c3c4170f8504efe7a0f330fd32fb4d88304fe21e38f3e6f2",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/org--people-80.md",
+      "zh-CN": "docs/zh-CN/datasets/org--people-80.md",
+      "enSha256": "7aa470e36c089c750757ef8a5b15dafe75d9bca9556f06994c2f61932fc90414",
+      "zhSha256": "2c25ed277f29dc4a51099d941c7646668e3c85e8b7530d31532582c3ffbe8f10",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/org--people-81.md",
+      "zh-CN": "docs/zh-CN/datasets/org--people-81.md",
+      "enSha256": "59b5b758e08dec05377354ccb91700b5498d17d51c6d6877a18819481d942b99",
+      "zhSha256": "4789e6927d173e644648b0b91d12f298d2eb9cf2c36a82ace61cbe7bd093c280",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/pareto--pareto-01.md",
+      "zh-CN": "docs/zh-CN/datasets/pareto--pareto-01.md",
+      "enSha256": "d3555e1794f9798137322a016e7ee0df433211c52c0a034d0f5fc56a5ca273f0",
+      "zhSha256": "46f0ee0d084fe21aa191e880bec5e05fe7bf55474b458839e9ece43985463155",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/pareto--pareto-02.md",
+      "zh-CN": "docs/zh-CN/datasets/pareto--pareto-02.md",
+      "enSha256": "68297e68edc5884baedc77ef76600453313708e5741f536685df7dc2ad19a2ab",
+      "zhSha256": "5dc9544961daf0784d1a3532003f246056baa930e493d728bbae432a1649bfb7",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/pareto--pareto-03.md",
+      "zh-CN": "docs/zh-CN/datasets/pareto--pareto-03.md",
+      "enSha256": "f3801384ffd964e1ff0fd03df4b31710b84babe2dc282d54bd8f1b2ade51fc97",
+      "zhSha256": "3a678707ecfc9440219c7f9d4af3c3fa4af5e0b85bdf685001da237789158be2",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/pareto--pareto-04.md",
+      "zh-CN": "docs/zh-CN/datasets/pareto--pareto-04.md",
+      "enSha256": "5c9cd488b97eb4d247bc8b46ddc9d6b67fca3f9cb6846b667b5234524ef392e7",
+      "zhSha256": "7d162502a92f8ef4f97b172ab6605877d72571007c76add75563f73e3ff09226",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/pareto--pareto-05.md",
+      "zh-CN": "docs/zh-CN/datasets/pareto--pareto-05.md",
+      "enSha256": "7c7b22ef38400cbc0384f894d1f508e5fbd20a6b68abcad5a74f2ea02701d98b",
+      "zhSha256": "8f87076d3792a65b725ca6763c506b0a57b75503b00d62162e4b09483f794b1f",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/pareto--pareto-06.md",
+      "zh-CN": "docs/zh-CN/datasets/pareto--pareto-06.md",
+      "enSha256": "c75ae4a45e7ee0f22f3091f43a37db1957781357ce1fd3d0d9e4570b05ade14d",
+      "zhSha256": "fb4fa5b6f7a1cb83a2edfd659f8998c7bc022a78cb989cb64391489a4e0e9ab6",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/pie-01-channels.md",
+      "zh-CN": "docs/zh-CN/datasets/pie-01-channels.md",
+      "enSha256": "022db9a295c29cd69752a16a2986cb4fab06ce82b5480da65363733039760cf3",
+      "zhSha256": "3356b3b0d90156bc7fdd5d0570573256bf7adaa3b65052bc5308cef5e5ca2faf",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/pie-02-budget.md",
+      "zh-CN": "docs/zh-CN/datasets/pie-02-budget.md",
+      "enSha256": "6d1b2da072675097e8a46a16207cab4e50078e3b9b5ef9f8a2b7ab7022261c0a",
+      "zhSha256": "d558948893373389e97ace798ae31dd170c82c3de3c5f8fd51f058bb2055371b",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/pie-03-small-slices.md",
+      "zh-CN": "docs/zh-CN/datasets/pie-03-small-slices.md",
+      "enSha256": "05a2bed809ea20b102e154c5202acc64b4743c8c4fa61aa634913cad46a223e6",
+      "zhSha256": "4cd21348930da50f83f5b315ca9286922da7faf9d09aca064c29bf95e39e7957",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/polar--01-marketing.md",
+      "zh-CN": "docs/zh-CN/datasets/polar--01-marketing.md",
+      "enSha256": "35f8ee2d83d3eafc88968adff6f42789c38d1b64ea3ce432d535ff1fd5a144d4",
+      "zhSha256": "c8bbdc58af5c241d1c56cef13ca617ebe493aea80557910ce1fbf47841d86272",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/polar--02-survey.md",
+      "zh-CN": "docs/zh-CN/datasets/polar--02-survey.md",
+      "enSha256": "f830be67a9cfb211a7a59652aede897698bb7cfdd9cf4f87c06c269364297437",
+      "zhSha256": "140691a3c7e71356dc4673a5c4cb1bd6d0e5eed2efe71c9418ada317179a191a",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/polar--03-repeat-zero.md",
+      "zh-CN": "docs/zh-CN/datasets/polar--03-repeat-zero.md",
+      "enSha256": "b6abe319a5eac4714f6030062eed5714e20decbc3bdf19267d6fa866bc40ee90",
+      "zhSha256": "991ea1f697821bb8c3b64018adf9014674c754a5d91148aa57ecbd503fa4b639",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/polar--04-decimals.md",
+      "zh-CN": "docs/zh-CN/datasets/polar--04-decimals.md",
+      "enSha256": "a3fa5ad98e95653e99659ee2ce437ac1f6c49f3f723a6925e3992d2282d20810",
+      "zhSha256": "fe9b3115404c82bd81195762844f2cbe6813849707174531010ba48d7d48d245",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/polar--05-negative.md",
+      "zh-CN": "docs/zh-CN/datasets/polar--05-negative.md",
+      "enSha256": "a15a36d293991ea2c614bbc1bc56ca03525510a24e3a07a9bcdfb9d4c5616d86",
+      "zhSha256": "069eeeed5f0ed4ae839ffe3caba8d9ba7d93dae0ef2e61e06f204e98e63cf691",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/polar--06-empty-total.md",
+      "zh-CN": "docs/zh-CN/datasets/polar--06-empty-total.md",
+      "enSha256": "cfcefd87930ac54544754591ef4c69a67fe8da6dc76de511a083d1d486456cb4",
+      "zhSha256": "8b7bd779f19de38e5e4834967af3206faeb0fb9880395e14c5c0cdba02d4cdf3",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/radar--01-product-scores.md",
+      "zh-CN": "docs/zh-CN/datasets/radar--01-product-scores.md",
+      "enSha256": "3ed2e9e20d5df34e5e8aa66d411ab6b7fcf926b90d2767e11bd167c1dd49ed2c",
+      "zhSha256": "fbaf40b01e9ec3746775ee9cec3c47e7f2f1c4b9e0a0b8f7461c14c705bac552",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/radar--02-team-profiles.md",
+      "zh-CN": "docs/zh-CN/datasets/radar--02-team-profiles.md",
+      "enSha256": "e3d632909d655d87a336bbf70596eeabf2e376395f4bedeecc728119748131b7",
+      "zhSha256": "53592bf04288e4bbc18a70957efd976b5d8048bda1d9fdd3969bb5014929676c",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/radar--03-zero-values.md",
+      "zh-CN": "docs/zh-CN/datasets/radar--03-zero-values.md",
+      "enSha256": "42d2d1036064210e4769874f1ed2140967390a5cf567e25387f8a2040ef84e6e",
+      "zhSha256": "dffdc33512be52f0a787e3bf81a8581210681c9e5a79e5faf2ea5077e9e3c6b8",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/radar--04-missing-score.md",
+      "zh-CN": "docs/zh-CN/datasets/radar--04-missing-score.md",
+      "enSha256": "9cb08272863cadcdaacc0bafc4616a078c3382176e67eb839c8ff7b70e8ab29b",
+      "zhSha256": "fe62f63d77cf5cfff42f61f427622756529f2684a051fd9c29732e4538acc367",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/radar--05-duplicate-measure.md",
+      "zh-CN": "docs/zh-CN/datasets/radar--05-duplicate-measure.md",
+      "enSha256": "5ee9d764cc2d626df52f6709730ad65a3663c675e6e940314db4515a16ea0ffd",
+      "zhSha256": "f415f542ec1796b511628f8eabd9e8a3c97de3b775c83d84965e705374c057d5",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/radar--06-negative-score.md",
+      "zh-CN": "docs/zh-CN/datasets/radar--06-negative-score.md",
+      "enSha256": "d619e1e98adab987cc200e43cb06b8654cdfad4948022ec117958dae2948f9a0",
+      "zhSha256": "2b150ad0e3586d69e049dff74be57eaccc8e14cb4aca2229ddd159ff4d72afe2",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/sankey--01-customer-flow.md",
+      "zh-CN": "docs/zh-CN/datasets/sankey--01-customer-flow.md",
+      "enSha256": "8fff9c777d1f01c2025396c12c485facf7046cd23b61f63d347c70e6092135d1",
+      "zhSha256": "7f67f7a70a1638b78e9b3a9db874875b1604e4f2b83cfbfbebecd30aff64f567",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/sankey--02-duplicate-links.md",
+      "zh-CN": "docs/zh-CN/datasets/sankey--02-duplicate-links.md",
+      "enSha256": "390fad17e337e5792c40718ce377279cbb6e515a0e6ca0b224524a7bb7b27660",
+      "zhSha256": "e9a081afba230c4583247a27dbe55ef5b51ed14df5d4d16dc018cdf7bf67db6f",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/sankey--03-zero-links.md",
+      "zh-CN": "docs/zh-CN/datasets/sankey--03-zero-links.md",
+      "enSha256": "42026c061dec10265eb14aa1caf29a9d43f92c1c15d97334c707e5aaf3e2cb27",
+      "zhSha256": "767ab1884a848226cf9f227c318781775e81417f5bca1de28030446899bd4c12",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/sankey--04-cycle.md",
+      "zh-CN": "docs/zh-CN/datasets/sankey--04-cycle.md",
+      "enSha256": "28bfc5499cc38530c864b24f38448b34e397c25958324fcfde0ce059e3acd359",
+      "zhSha256": "3e04152b22332d708b2b0ff0898428af3122d8c70ece24fed16de756b75b7333",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/sankey--05-self-link.md",
+      "zh-CN": "docs/zh-CN/datasets/sankey--05-self-link.md",
+      "enSha256": "1854a0e3640db9f14d4ae177dd47c422be2ac8ac1ab5166f04cb60456fd51d59",
+      "zhSha256": "1aed37564c4376774525fd54d1c51fc9e61927425757e9579b5176b635c45d82",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/sankey--06-2000-flows.md",
+      "zh-CN": "docs/zh-CN/datasets/sankey--06-2000-flows.md",
+      "enSha256": "0f107fee1fa0917707b82b02427e9167aeb48294b5b152a02e7c514f4a055b0f",
+      "zhSha256": "05c3f5db7692047927ba128c8703550eaca6f80c839f0b933d563e0ea331e62f",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/scatter-01-lab.md",
+      "zh-CN": "docs/zh-CN/datasets/scatter-01-lab.md",
+      "enSha256": "0f1ae674edbe7a0e752361b5c496d25f601aa33c04a11156565e2737d842c070",
+      "zhSha256": "3701311f6e7bf9c5f8290cec9a880e5f05b2a204574548ea7cdcf5a51cc0159f",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/scatter-02-regression.md",
+      "zh-CN": "docs/zh-CN/datasets/scatter-02-regression.md",
+      "enSha256": "a4bc5a669c33540a9275d0c74933b60c7c8421dfbdcfce7a21fd837d00e82fd8",
+      "zhSha256": "6254e0bdba734e03fc464d4be9053218b4bf726c1de434dbbbd6dafbc40dc677",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/scatter-03-campaign.md",
+      "zh-CN": "docs/zh-CN/datasets/scatter-03-campaign.md",
+      "enSha256": "15e8c96425ea74684269f41d8eff289501d9244637de3b5e1567fb216bb1d8bc",
+      "zhSha256": "c9e7c2652ec0f4839bcc5d4233861340da956c82a79b17da992137c0e9c617be",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/stacked-area--stacked-area-01.md",
+      "zh-CN": "docs/zh-CN/datasets/stacked-area--stacked-area-01.md",
+      "enSha256": "2cfb3e901212dd4609544419749b2a320803e36d54922b9bc66d7810134b479f",
+      "zhSha256": "a7becc794720b6802f4ef36c7927871bc3e92bc4691d8cd13f90dca476816cb2",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/stacked-area--stacked-area-02.md",
+      "zh-CN": "docs/zh-CN/datasets/stacked-area--stacked-area-02.md",
+      "enSha256": "5429bce857d5038c2dd980f013eab5d3270765cf9eb08be9bc7a1a1c76a15e14",
+      "zhSha256": "672ab8688918c42af1cfbae824aab2232d499a29f883d392c237da6759dede79",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/stacked-area--stacked-area-03.md",
+      "zh-CN": "docs/zh-CN/datasets/stacked-area--stacked-area-03.md",
+      "enSha256": "db1dcc81b62582da3c8d1d30e41b45cd6c661efe0fee17ce9b49894eca3bc792",
+      "zhSha256": "e0f40314678889b37d006c8495814d721226dea682c85aee8becb383e880542e",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/stacked-area--stacked-area-04.md",
+      "zh-CN": "docs/zh-CN/datasets/stacked-area--stacked-area-04.md",
+      "enSha256": "a57e4b0b6d8d0032dc0e38e8bcd21d689c7e4eeb98ca0913dca41408815c41f8",
+      "zhSha256": "9783b602beff0491030e84b07d741a190ed9da0c0288d5b957ed626d924ad6d9",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/stacked-area--stacked-area-05.md",
+      "zh-CN": "docs/zh-CN/datasets/stacked-area--stacked-area-05.md",
+      "enSha256": "ff523ce2ee658e3fa151ab7d52c6e10fe5815b19afd278e9883b5a0433e1f2cc",
+      "zhSha256": "51344022741f6a57ca96ab3d09a371e7603d64a5e37cd8ed669adbf769f58b17",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/stacked-area--stacked-area-06.md",
+      "zh-CN": "docs/zh-CN/datasets/stacked-area--stacked-area-06.md",
+      "enSha256": "b1774e993a92d11ce1846b0641c35fa967dd86ce65b86d85caf5fccff3b5aad4",
+      "zhSha256": "db4dd8282b2198ead1c75a6577ef204206115354c607f4afefafa39521d3e4f6",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/stacked-bar--stacked-bar-01.md",
+      "zh-CN": "docs/zh-CN/datasets/stacked-bar--stacked-bar-01.md",
+      "enSha256": "edadf94ac71813b69308a5b48fce3367156d1c85f5822699e13172fd0ab8e80e",
+      "zhSha256": "a82a27169bb2b976677289da89a75ca59d8ded4868183392dfa4028a7e9083e1",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/stacked-bar--stacked-bar-02.md",
+      "zh-CN": "docs/zh-CN/datasets/stacked-bar--stacked-bar-02.md",
+      "enSha256": "034df1f92f7c64229390aa6d197ca06228f1c94b6d3edb1e5ea00d9c7ec87a86",
+      "zhSha256": "36e3f6eedfb60f2412f07d3e399f80d99a727077b87830e04482601c76efba4c",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/stacked-bar--stacked-bar-03.md",
+      "zh-CN": "docs/zh-CN/datasets/stacked-bar--stacked-bar-03.md",
+      "enSha256": "92f8be8b9c4ea997f68fd69e3a41efd1fbe45d2b66cedde791be5968061d86e8",
+      "zhSha256": "149b2520d209f11ea3786faf05797df00c8620f26648181b03cc5ef676875641",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/stacked-bar--stacked-bar-04.md",
+      "zh-CN": "docs/zh-CN/datasets/stacked-bar--stacked-bar-04.md",
+      "enSha256": "aa5d6fcffc7fe7055d72a8ecd9cd2a1466d1243db6951b2cc336a50f12b8c556",
+      "zhSha256": "2506915f7122cb1aa0626a81273dca93ac42f0cbbf87b29659242f94b0acc098",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/stacked-bar--stacked-bar-05.md",
+      "zh-CN": "docs/zh-CN/datasets/stacked-bar--stacked-bar-05.md",
+      "enSha256": "b27987a0811c9be2b121ba0135b8738985268a59061822fdcee4c897c290002e",
+      "zhSha256": "68bd88cacfdbf82b6858329a97e727649b602b9599d5a85795f903ebbb209d1a",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/stacked-bar--stacked-bar-06.md",
+      "zh-CN": "docs/zh-CN/datasets/stacked-bar--stacked-bar-06.md",
+      "enSha256": "18f6afc0bbe513ef37d383b1e3ec992427e71c46cc757a9c2d96883178774f18",
+      "zhSha256": "e390ef3e61df68373b3c30da274b0f3f11cf2dcd0a802b1552d43cfc95315d56",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/treemap--01-budget.md",
+      "zh-CN": "docs/zh-CN/datasets/treemap--01-budget.md",
+      "enSha256": "2f54e37b23e7c4e0ba55f9b08e54e58b38c612111d7f244b392813c99ddbc225",
+      "zhSha256": "244fb5839191fe7c7a46a393cb97eb92d4b78216b54bc8b2e0428f728529fbef",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/treemap--02-duplicate-path.md",
+      "zh-CN": "docs/zh-CN/datasets/treemap--02-duplicate-path.md",
+      "enSha256": "3312dc3a7f1e134054b4d2786546cd72ed5cf5bedf1731f0c0da417be78cc2bd",
+      "zhSha256": "1c05c945b7156fb56c5731e56cf9e976548dd3fc50b6f52806164afa10326ef7",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/treemap--03-single-level.md",
+      "zh-CN": "docs/zh-CN/datasets/treemap--03-single-level.md",
+      "enSha256": "ed7d472055f3d1d978fb22238e729fd642eae57b37c971484d5876de60e80bcf",
+      "zhSha256": "b0730ca7d5f226642ceac1d9fa0253254bd4e975ef63508df68df5b65f129dad",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/treemap--04-zero-area.md",
+      "zh-CN": "docs/zh-CN/datasets/treemap--04-zero-area.md",
+      "enSha256": "1d41103d28e5d06752c5dace2589529f14faca1651943188730d6143ca2e785d",
+      "zhSha256": "e77bd285210dd93152f4e0cdb371f589d0017ade773ceb7206fbd123d57a7499",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/treemap--05-negative.md",
+      "zh-CN": "docs/zh-CN/datasets/treemap--05-negative.md",
+      "enSha256": "f811c7e55e4388605347685019ee963f9dd09e93d6ab597927873d8fe79a54f4",
+      "zhSha256": "f4131b96c384dcee0c13fdd9608188c44a588d482213e39ae7fa4ed911d4888d",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets/treemap--06-2000-rows.md",
+      "zh-CN": "docs/zh-CN/datasets/treemap--06-2000-rows.md",
+      "enSha256": "012d39a66ce43e697c771d7a4b17a2ebd12cef42c0f9197a43c92bf11bf68855",
+      "zhSha256": "a918e727079a0d681539c41b5bb43149b8dcec69f9cae58c2e0e8d0ddcf835fc",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/datasets.md",
+      "zh-CN": "docs/zh-CN/datasets.md",
+      "enSha256": "cb225255ca1ae3738443c3abddcfd8a64840c2b8127e931755c3e94dbd0408e3",
+      "zhSha256": "6795ca4e26de7c14873ddeb622c4cd748d0bc3701c1376e793f26d2f5d0bd0e5",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/edge-cases.md",
+      "zh-CN": "docs/zh-CN/edge-cases.md",
+      "enSha256": "c1c4403e07e343c9ad884bf9f6dea33888ba191dfb7df23900eb96012dcb7bec",
+      "zhSha256": "547f1c05202e62276f83f3c5c4f4db239dd54a20150dde972be71f470afd8e46",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/examples/budget-comparison.md",
+      "zh-CN": "docs/zh-CN/examples/budget-comparison.md",
+      "enSha256": "30b6ab9a2b7faced7e93e904ec328e6de4154f32b13810919f94ec6c6987d83f",
+      "zhSha256": "13444bf16a9634e0640b907424de0f1b73754214b8317fb21fb2a093f7e04e99",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/examples/monthly-orders.md",
+      "zh-CN": "docs/zh-CN/examples/monthly-orders.md",
+      "enSha256": "461c173282c40f4b82b17c67bd3b8c56f3bfc22e5cd41ad8097caa3839980261",
+      "zhSha256": "1dcc30cd38d1faf7ea0e77cd0e2bee80184b198eb4967e5a832c076c38deece0",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/faq.md",
+      "zh-CN": "docs/zh-CN/faq.md",
+      "enSha256": "1140ad4c769b7ac3e593a3d32ece4ca153e0db08436b9d6d7202dbf5f1149512",
+      "zhSha256": "50ac3f252ecb18f77f583f909c5cc75fbe29f469f7c1de206a0bb51f97712a3c",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/getting-started.md",
+      "zh-CN": "docs/zh-CN/getting-started.md",
+      "enSha256": "e3bcd59c12200eef46d0c0c737bf0776cbb10619d2931ce79dda50312634f9bc",
+      "zhSha256": "30fd6ed3aca8d1dbe6985cd55910bffa91fc0daede21a0e34e225d509044558f",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/README.md",
+      "zh-CN": "docs/zh-CN/README.md",
+      "enSha256": "1e1078e281e984fc820b05c09ff18f90e0ea5984909f2183bce167b6829bbdf6",
+      "zhSha256": "093605d65551817b4b00576cc22194039d8a3682ec7c2548824f4dd5c165a3cd",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "docs/en/settings.md",
+      "zh-CN": "docs/zh-CN/settings.md",
+      "enSha256": "a4596030fd35ce3e76b550f7b0bf1f323bbc47a954ac927e06a627c670ecb9b8",
+      "zhSha256": "2af7747f9c25912f9eb200324fb6a0ce1314599b0827e604dbfd4e960ee6bae0",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "README.md",
+      "zh-CN": "README.zh-CN.md",
+      "enSha256": "2c1ce3c361b2dc0d7e27844801543736fd65546bdcccac9e4d28fe7f6480e9f0",
+      "zhSha256": "b7d79c438620de067314165f840f86accfa51e12c72d74b536ea99a39181df2d",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "CONTRIBUTING.md",
+      "zh-CN": "CONTRIBUTING.zh-CN.md",
+      "enSha256": "2e8b1e039aaaa96b1cb7ca044458ff549fef0802d962b11f59ff8c6b61fcb92a",
+      "zhSha256": "e370de4cb3f4a02527447134bce07af01bc34129c6da072b706710c5098eaa42",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    },
+    {
+      "en": "MAINTAINING.md",
+      "zh-CN": "MAINTAINING.zh-CN.md",
+      "enSha256": "42d079a892d3a34973802cc0c69353253b4866d6454cfa5b861f6d49810ab3d0",
+      "zhSha256": "b854a1097db05f40545f8a34136fa321e216011883a3266edbcd6a2c869e0123",
+      "review": "AI correspondence and facts checked; owner approval pending"
+    }
+  ]
+}

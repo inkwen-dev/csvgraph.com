@@ -1,0 +1,981 @@
+{
+  "chart": "dot",
+  "family": "basic",
+  "scenarios": [
+    {
+      "id": "dot-01-classroom",
+      "chart": "dot",
+      "sheet": "01-classroom",
+      "title": "班级成绩：三组重复值",
+      "csv": "01-classroom.csv",
+      "tsv": "01-classroom.tsv",
+      "workbook": "业务场景.xlsx",
+      "headers": [
+        "Class",
+        "Score"
+      ],
+      "mapping": {
+        "value": "Score",
+        "group": "Class"
+      },
+      "expected": {
+        "rows": 90,
+        "parsedRows": 90,
+        "columns": 2,
+        "validPoints": 90,
+        "minimum": 60,
+        "maximum": 95,
+        "stacks": {
+          "60": 9,
+          "65": 9,
+          "70": 18,
+          "75": 9,
+          "80": 27,
+          "90": 9,
+          "95": 9
+        }
+      },
+      "checks": [
+        "总点数90，关闭分组合并同值堆叠",
+        "每个堆叠最高层等于该值次数"
+      ],
+      "titles": {
+        "en": "Classroom scores",
+        "zh-CN": "班级成绩"
+      },
+      "publicId": "dot--dot-01-classroom",
+      "outcome": "inspect-result",
+      "data": [
+        [
+          "Class 1",
+          60
+        ],
+        [
+          "Class 2",
+          65
+        ],
+        [
+          "Class 3",
+          70
+        ],
+        [
+          "Class 1",
+          70
+        ],
+        [
+          "Class 2",
+          75
+        ],
+        [
+          "Class 3",
+          80
+        ],
+        [
+          "Class 1",
+          80
+        ],
+        [
+          "Class 2",
+          80
+        ],
+        [
+          "Class 3",
+          90
+        ],
+        [
+          "Class 1",
+          95
+        ],
+        [
+          "Class 2",
+          60
+        ],
+        [
+          "Class 3",
+          65
+        ],
+        [
+          "Class 1",
+          70
+        ],
+        [
+          "Class 2",
+          70
+        ],
+        [
+          "Class 3",
+          75
+        ],
+        [
+          "Class 1",
+          80
+        ],
+        [
+          "Class 2",
+          80
+        ],
+        [
+          "Class 3",
+          80
+        ],
+        [
+          "Class 1",
+          90
+        ],
+        [
+          "Class 2",
+          95
+        ],
+        [
+          "Class 3",
+          60
+        ],
+        [
+          "Class 1",
+          65
+        ],
+        [
+          "Class 2",
+          70
+        ],
+        [
+          "Class 3",
+          70
+        ],
+        [
+          "Class 1",
+          75
+        ],
+        [
+          "Class 2",
+          80
+        ],
+        [
+          "Class 3",
+          80
+        ],
+        [
+          "Class 1",
+          80
+        ],
+        [
+          "Class 2",
+          90
+        ],
+        [
+          "Class 3",
+          95
+        ],
+        [
+          "Class 1",
+          60
+        ],
+        [
+          "Class 2",
+          65
+        ],
+        [
+          "Class 3",
+          70
+        ],
+        [
+          "Class 1",
+          70
+        ],
+        [
+          "Class 2",
+          75
+        ],
+        [
+          "Class 3",
+          80
+        ],
+        [
+          "Class 1",
+          80
+        ],
+        [
+          "Class 2",
+          80
+        ],
+        [
+          "Class 3",
+          90
+        ],
+        [
+          "Class 1",
+          95
+        ],
+        [
+          "Class 2",
+          60
+        ],
+        [
+          "Class 3",
+          65
+        ],
+        [
+          "Class 1",
+          70
+        ],
+        [
+          "Class 2",
+          70
+        ],
+        [
+          "Class 3",
+          75
+        ],
+        [
+          "Class 1",
+          80
+        ],
+        [
+          "Class 2",
+          80
+        ],
+        [
+          "Class 3",
+          80
+        ],
+        [
+          "Class 1",
+          90
+        ],
+        [
+          "Class 2",
+          95
+        ],
+        [
+          "Class 3",
+          60
+        ],
+        [
+          "Class 1",
+          65
+        ],
+        [
+          "Class 2",
+          70
+        ],
+        [
+          "Class 3",
+          70
+        ],
+        [
+          "Class 1",
+          75
+        ],
+        [
+          "Class 2",
+          80
+        ],
+        [
+          "Class 3",
+          80
+        ],
+        [
+          "Class 1",
+          80
+        ],
+        [
+          "Class 2",
+          90
+        ],
+        [
+          "Class 3",
+          95
+        ],
+        [
+          "Class 1",
+          60
+        ],
+        [
+          "Class 2",
+          65
+        ],
+        [
+          "Class 3",
+          70
+        ],
+        [
+          "Class 1",
+          70
+        ],
+        [
+          "Class 2",
+          75
+        ],
+        [
+          "Class 3",
+          80
+        ],
+        [
+          "Class 1",
+          80
+        ],
+        [
+          "Class 2",
+          80
+        ],
+        [
+          "Class 3",
+          90
+        ],
+        [
+          "Class 1",
+          95
+        ],
+        [
+          "Class 2",
+          60
+        ],
+        [
+          "Class 3",
+          65
+        ],
+        [
+          "Class 1",
+          70
+        ],
+        [
+          "Class 2",
+          70
+        ],
+        [
+          "Class 3",
+          75
+        ],
+        [
+          "Class 1",
+          80
+        ],
+        [
+          "Class 2",
+          80
+        ],
+        [
+          "Class 3",
+          80
+        ],
+        [
+          "Class 1",
+          90
+        ],
+        [
+          "Class 2",
+          95
+        ],
+        [
+          "Class 3",
+          60
+        ],
+        [
+          "Class 1",
+          65
+        ],
+        [
+          "Class 2",
+          70
+        ],
+        [
+          "Class 3",
+          70
+        ],
+        [
+          "Class 1",
+          75
+        ],
+        [
+          "Class 2",
+          80
+        ],
+        [
+          "Class 3",
+          80
+        ],
+        [
+          "Class 1",
+          80
+        ],
+        [
+          "Class 2",
+          90
+        ],
+        [
+          "Class 3",
+          95
+        ]
+      ]
+    },
+    {
+      "id": "dot-02-precision",
+      "chart": "dot",
+      "sheet": "02-precision",
+      "title": "设备误差：小数、负数和零",
+      "csv": "02-precision.csv",
+      "tsv": "02-precision.tsv",
+      "workbook": "业务场景.xlsx",
+      "headers": [
+        "Batch",
+        "Error"
+      ],
+      "mapping": {
+        "value": "Error",
+        "group": "Batch"
+      },
+      "expected": {
+        "rows": 48,
+        "parsedRows": 48,
+        "columns": 2,
+        "validPoints": 48,
+        "minimum": -0.5,
+        "maximum": 0.5,
+        "stacks": {
+          "-0.5": 8,
+          "-0.25": 8,
+          "0": 8,
+          "0.25": 8,
+          "0.5": 16
+        }
+      },
+      "checks": [
+        "不把不同小数误差合并",
+        "数值精度、点大小和分组图例"
+      ],
+      "titles": {
+        "en": "Decimal signed errors",
+        "zh-CN": "带符号小数误差"
+      },
+      "publicId": "dot--dot-02-precision",
+      "outcome": "inspect-result",
+      "data": [
+        [
+          "Batch 1",
+          -0.5
+        ],
+        [
+          "Batch 2",
+          -0.25
+        ],
+        [
+          "Batch 1",
+          0
+        ],
+        [
+          "Batch 2",
+          0.25
+        ],
+        [
+          "Batch 1",
+          0.5
+        ],
+        [
+          "Batch 2",
+          0.5
+        ],
+        [
+          "Batch 1",
+          -0.5
+        ],
+        [
+          "Batch 2",
+          -0.25
+        ],
+        [
+          "Batch 1",
+          0
+        ],
+        [
+          "Batch 2",
+          0.25
+        ],
+        [
+          "Batch 1",
+          0.5
+        ],
+        [
+          "Batch 2",
+          0.5
+        ],
+        [
+          "Batch 1",
+          -0.5
+        ],
+        [
+          "Batch 2",
+          -0.25
+        ],
+        [
+          "Batch 1",
+          0
+        ],
+        [
+          "Batch 2",
+          0.25
+        ],
+        [
+          "Batch 1",
+          0.5
+        ],
+        [
+          "Batch 2",
+          0.5
+        ],
+        [
+          "Batch 1",
+          -0.5
+        ],
+        [
+          "Batch 2",
+          -0.25
+        ],
+        [
+          "Batch 1",
+          0
+        ],
+        [
+          "Batch 2",
+          0.25
+        ],
+        [
+          "Batch 1",
+          0.5
+        ],
+        [
+          "Batch 2",
+          0.5
+        ],
+        [
+          "Batch 1",
+          -0.5
+        ],
+        [
+          "Batch 2",
+          -0.25
+        ],
+        [
+          "Batch 1",
+          0
+        ],
+        [
+          "Batch 2",
+          0.25
+        ],
+        [
+          "Batch 1",
+          0.5
+        ],
+        [
+          "Batch 2",
+          0.5
+        ],
+        [
+          "Batch 1",
+          -0.5
+        ],
+        [
+          "Batch 2",
+          -0.25
+        ],
+        [
+          "Batch 1",
+          0
+        ],
+        [
+          "Batch 2",
+          0.25
+        ],
+        [
+          "Batch 1",
+          0.5
+        ],
+        [
+          "Batch 2",
+          0.5
+        ],
+        [
+          "Batch 1",
+          -0.5
+        ],
+        [
+          "Batch 2",
+          -0.25
+        ],
+        [
+          "Batch 1",
+          0
+        ],
+        [
+          "Batch 2",
+          0.25
+        ],
+        [
+          "Batch 1",
+          0.5
+        ],
+        [
+          "Batch 2",
+          0.5
+        ],
+        [
+          "Batch 1",
+          -0.5
+        ],
+        [
+          "Batch 2",
+          -0.25
+        ],
+        [
+          "Batch 1",
+          0
+        ],
+        [
+          "Batch 2",
+          0.25
+        ],
+        [
+          "Batch 1",
+          0.5
+        ],
+        [
+          "Batch 2",
+          0.5
+        ]
+      ]
+    },
+    {
+      "id": "dot-03-delivery",
+      "chart": "dot",
+      "sheet": "03-delivery",
+      "title": "送达天数：缺口和离群值",
+      "csv": "03-delivery.csv",
+      "tsv": "03-delivery.tsv",
+      "workbook": "业务场景.xlsx",
+      "headers": [
+        "Team",
+        "Days"
+      ],
+      "mapping": {
+        "value": "Days",
+        "group": "Team"
+      },
+      "expected": {
+        "rows": 72,
+        "parsedRows": 72,
+        "columns": 2,
+        "validPoints": 72,
+        "minimum": 1,
+        "maximum": 20,
+        "stacks": {
+          "1": 8,
+          "2": 16,
+          "3": 24,
+          "5": 8,
+          "8": 8,
+          "20": 8
+        }
+      },
+      "checks": [
+        "同值重复可见；20天离群点保留",
+        "换列、清空与恢复示例"
+      ],
+      "titles": {
+        "en": "Delivery times and outliers",
+        "zh-CN": "送达天数与离群值"
+      },
+      "publicId": "dot--dot-03-delivery",
+      "outcome": "inspect-result",
+      "data": [
+        [
+          "Team 1",
+          1
+        ],
+        [
+          "Team 2",
+          2
+        ],
+        [
+          "Team 1",
+          2
+        ],
+        [
+          "Team 2",
+          3
+        ],
+        [
+          "Team 1",
+          3
+        ],
+        [
+          "Team 2",
+          3
+        ],
+        [
+          "Team 1",
+          5
+        ],
+        [
+          "Team 2",
+          8
+        ],
+        [
+          "Team 1",
+          20
+        ],
+        [
+          "Team 2",
+          1
+        ],
+        [
+          "Team 1",
+          2
+        ],
+        [
+          "Team 2",
+          2
+        ],
+        [
+          "Team 1",
+          3
+        ],
+        [
+          "Team 2",
+          3
+        ],
+        [
+          "Team 1",
+          3
+        ],
+        [
+          "Team 2",
+          5
+        ],
+        [
+          "Team 1",
+          8
+        ],
+        [
+          "Team 2",
+          20
+        ],
+        [
+          "Team 1",
+          1
+        ],
+        [
+          "Team 2",
+          2
+        ],
+        [
+          "Team 1",
+          2
+        ],
+        [
+          "Team 2",
+          3
+        ],
+        [
+          "Team 1",
+          3
+        ],
+        [
+          "Team 2",
+          3
+        ],
+        [
+          "Team 1",
+          5
+        ],
+        [
+          "Team 2",
+          8
+        ],
+        [
+          "Team 1",
+          20
+        ],
+        [
+          "Team 2",
+          1
+        ],
+        [
+          "Team 1",
+          2
+        ],
+        [
+          "Team 2",
+          2
+        ],
+        [
+          "Team 1",
+          3
+        ],
+        [
+          "Team 2",
+          3
+        ],
+        [
+          "Team 1",
+          3
+        ],
+        [
+          "Team 2",
+          5
+        ],
+        [
+          "Team 1",
+          8
+        ],
+        [
+          "Team 2",
+          20
+        ],
+        [
+          "Team 1",
+          1
+        ],
+        [
+          "Team 2",
+          2
+        ],
+        [
+          "Team 1",
+          2
+        ],
+        [
+          "Team 2",
+          3
+        ],
+        [
+          "Team 1",
+          3
+        ],
+        [
+          "Team 2",
+          3
+        ],
+        [
+          "Team 1",
+          5
+        ],
+        [
+          "Team 2",
+          8
+        ],
+        [
+          "Team 1",
+          20
+        ],
+        [
+          "Team 2",
+          1
+        ],
+        [
+          "Team 1",
+          2
+        ],
+        [
+          "Team 2",
+          2
+        ],
+        [
+          "Team 1",
+          3
+        ],
+        [
+          "Team 2",
+          3
+        ],
+        [
+          "Team 1",
+          3
+        ],
+        [
+          "Team 2",
+          5
+        ],
+        [
+          "Team 1",
+          8
+        ],
+        [
+          "Team 2",
+          20
+        ],
+        [
+          "Team 1",
+          1
+        ],
+        [
+          "Team 2",
+          2
+        ],
+        [
+          "Team 1",
+          2
+        ],
+        [
+          "Team 2",
+          3
+        ],
+        [
+          "Team 1",
+          3
+        ],
+        [
+          "Team 2",
+          3
+        ],
+        [
+          "Team 1",
+          5
+        ],
+        [
+          "Team 2",
+          8
+        ],
+        [
+          "Team 1",
+          20
+        ],
+        [
+          "Team 2",
+          1
+        ],
+        [
+          "Team 1",
+          2
+        ],
+        [
+          "Team 2",
+          2
+        ],
+        [
+          "Team 1",
+          3
+        ],
+        [
+          "Team 2",
+          3
+        ],
+        [
+          "Team 1",
+          3
+        ],
+        [
+          "Team 2",
+          5
+        ],
+        [
+          "Team 1",
+          8
+        ],
+        [
+          "Team 2",
+          20
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,350 @@
+{
+  "chart": "bar",
+  "family": "basic",
+  "scenarios": [
+    {
+      "id": "bar-01-regional",
+      "chart": "bar",
+      "sheet": "01-regional",
+      "title": "区域经营月报：对比订单与收入",
+      "csv": "01-regional.csv",
+      "tsv": "01-regional.tsv",
+      "workbook": "业务场景.xlsx",
+      "headers": [
+        "Region",
+        "Orders",
+        "Revenue"
+      ],
+      "mapping": {
+        "category": "Region",
+        "series": [
+          "Orders",
+          "Revenue"
+        ]
+      },
+      "expected": {
+        "rows": 6,
+        "parsedRows": 6,
+        "columns": 3,
+        "totals": {
+          "Orders": 285.0,
+          "Revenue": 11850.0
+        }
+      },
+      "checks": [
+        "Revenue放Right轴，货币前缀不改变Orders",
+        "改横向、排序、柱宽和描边，预览与PNG/SVG对应"
+      ],
+      "titles": {
+        "en": "Regional orders and revenue",
+        "zh-CN": "地区订单与收入"
+      },
+      "publicId": "bar--bar-01-regional",
+      "outcome": "inspect-result",
+      "data": [
+        [
+          "North",
+          30,
+          1200
+        ],
+        [
+          "South",
+          37,
+          1510
+        ],
+        [
+          "East",
+          44,
+          1820
+        ],
+        [
+          "West",
+          51,
+          2130
+        ],
+        [
+          "Central",
+          58,
+          2440
+        ],
+        [
+          "海外渠道",
+          65,
+          2750
+        ]
+      ]
+    },
+    {
+      "id": "bar-02-multilevel",
+      "chart": "bar",
+      "sheet": "02-multilevel",
+      "title": "多地区季度报：分组与异常值",
+      "csv": "02-multilevel.csv",
+      "tsv": "02-multilevel.tsv",
+      "workbook": "业务场景.xlsx",
+      "headers": [
+        "Quarter",
+        "Region",
+        "Orders",
+        "Revenue"
+      ],
+      "mapping": {
+        "category": "Quarter",
+        "secondary": "Region",
+        "series": [
+          "Orders",
+          "Revenue"
+        ]
+      },
+      "expected": {
+        "rows": 16,
+        "parsedRows": 16,
+        "columns": 4,
+        "totals": {
+          "Orders": 386.0,
+          "Revenue": 30350.0
+        }
+      },
+      "checks": [
+        "第二分类按行对应，不自动聚合重复季度",
+        "零、缺值、负数不同；同轴堆叠和右轴分别验"
+      ],
+      "titles": {
+        "en": "Quarterly report with missing and negative values",
+        "zh-CN": "带缺失与负值的季度报表"
+      },
+      "publicId": "bar--bar-02-multilevel",
+      "outcome": "inspect-result",
+      "data": [
+        [
+          "2026-Q1",
+          "华东",
+          20,
+          900
+        ],
+        [
+          "2026-Q1",
+          "North, retail",
+          21,
+          1050
+        ],
+        [
+          "2026-Q1",
+          "Long region name — wholesale",
+          22,
+          1200
+        ],
+        [
+          "2026-Q1",
+          "Online\nPartners",
+          23,
+          1350
+        ],
+        [
+          "2026-Q2",
+          "华东",
+          24,
+          1500
+        ],
+        [
+          "2026-Q2",
+          "North, retail",
+          null,
+          1650
+        ],
+        [
+          "2026-Q2",
+          "Long region name — wholesale",
+          26,
+          -250
+        ],
+        [
+          "2026-Q2",
+          "Online\nPartners",
+          27,
+          1950
+        ],
+        [
+          "2026-Q3",
+          "华东",
+          28,
+          2100
+        ],
+        [
+          "2026-Q3",
+          "North, retail",
+          0,
+          2250
+        ],
+        [
+          "2026-Q3",
+          "Long region name — wholesale",
+          30,
+          2400
+        ],
+        [
+          "2026-Q3",
+          "Online\nPartners",
+          31,
+          2550
+        ],
+        [
+          "2026-Q4",
+          "华东",
+          32,
+          2700
+        ],
+        [
+          "2026-Q4",
+          "North, retail",
+          33,
+          2850
+        ],
+        [
+          "2026-Q4",
+          "Long region name — wholesale",
+          34,
+          3000
+        ],
+        [
+          "2026-Q4",
+          "Online\nPartners",
+          35,
+          3150
+        ]
+      ]
+    },
+    {
+      "id": "bar-03-budget",
+      "chart": "bar",
+      "sheet": "03-budget",
+      "title": "部门预算与实际：长名称和差额",
+      "csv": "03-budget.csv",
+      "tsv": "03-budget.tsv",
+      "workbook": "业务场景.xlsx",
+      "headers": [
+        "Department",
+        "Budget",
+        "Actual"
+      ],
+      "mapping": {
+        "category": "Department",
+        "series": [
+          "Budget",
+          "Actual"
+        ]
+      },
+      "expected": {
+        "rows": 18,
+        "parsedRows": 18,
+        "columns": 3,
+        "totals": {
+          "Budget": 113310.0,
+          "Actual": 114030.0
+        }
+      },
+      "checks": [
+        "长标签旋转、图例汇总完整表格",
+        "分类颜色、数值标签、最大厚度和下载尺寸"
+      ],
+      "titles": {
+        "en": "Budget versus actual spending",
+        "zh-CN": "预算与实际支出"
+      },
+      "publicId": "bar--bar-03-budget",
+      "outcome": "inspect-result",
+      "data": [
+        [
+          "Department 1 / Research & Development",
+          4000,
+          3700
+        ],
+        [
+          "Department 2 / Research & Development",
+          4270,
+          4010
+        ],
+        [
+          "Department 3 / Research & Development",
+          4540,
+          4320
+        ],
+        [
+          "Department 4 / Research & Development",
+          4810,
+          4630
+        ],
+        [
+          "Department 5 / Research & Development",
+          5080,
+          4940
+        ],
+        [
+          "Department 6 / Research & Development",
+          5350,
+          5250
+        ],
+        [
+          "Department 7 / Research & Development",
+          5620,
+          5560
+        ],
+        [
+          "Department 8 / Research & Development",
+          5890,
+          5870
+        ],
+        [
+          "Department 9 / Research & Development",
+          6160,
+          6180
+        ],
+        [
+          "Department 10 / Research & Development",
+          6430,
+          6490
+        ],
+        [
+          "Department 11 / Research & Development",
+          6700,
+          6800
+        ],
+        [
+          "Department 12 / Research & Development",
+          6970,
+          7110
+        ],
+        [
+          "Department 13 / Research & Development",
+          7240,
+          7420
+        ],
+        [
+          "Department 14 / Research & Development",
+          7510,
+          7730
+        ],
+        [
+          "Department 15 / Research & Development",
+          7780,
+          8040
+        ],
+        [
+          "Department 16 / Research & Development",
+          8050,
+          8350
+        ],
+        [
+          "Department 17 / Research & Development",
+          8320,
+          8660
+        ],
+        [
+          "Department 18 / Research & Development",
+          8590,
+          8970
+        ]
+      ]
+    }
+  ]
+}

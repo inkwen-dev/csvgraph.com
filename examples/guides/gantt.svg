@@ -1,0 +1,57 @@
+<svg width="1920" height="612" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" baseProfile="full" viewBox="0 0 960 306">
+<rect width="960" height="306" x="0" y="0" fill="#ffffff"></rect>
+<path d="M300 85L300 240" fill="none" pointer-events="visible" stroke="#789187" class="zr0-cls-0"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font: 400 12px Instrument Sans, sans-serif" x="300" y="67" fill="#182421">2026-01-26</text>
+<path d="M393.1 85L393.1 240" fill="none" pointer-events="visible" stroke="#789187" class="zr0-cls-0"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font: 400 12px Instrument Sans, sans-serif" x="393.0769230769231" y="67" fill="#182421">2026-01-30</text>
+<path d="M486.2 85L486.2 240" fill="none" pointer-events="visible" stroke="#789187" class="zr0-cls-0"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font: 400 12px Instrument Sans, sans-serif" x="486.1538461538462" y="67" fill="#182421">2026-02-03</text>
+<path d="M579.2 85L579.2 240" fill="none" pointer-events="visible" stroke="#789187" class="zr0-cls-0"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font: 400 12px Instrument Sans, sans-serif" x="579.2307692307693" y="67" fill="#182421">2026-02-07</text>
+<path d="M672.3 85L672.3 240" fill="none" pointer-events="visible" stroke="#789187" class="zr0-cls-0"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font: 400 12px Instrument Sans, sans-serif" x="672.3076923076924" y="67" fill="#182421">2026-02-11</text>
+<path d="M765.4 85L765.4 240" fill="none" pointer-events="visible" stroke="#789187" class="zr0-cls-0"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font: 400 12px Instrument Sans, sans-serif" x="765.3846153846154" y="67" fill="#182421">2026-02-15</text>
+<path d="M858.5 85L858.5 240" fill="none" pointer-events="visible" stroke="#789187" class="zr0-cls-0"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font: 400 12px Instrument Sans, sans-serif" x="858.4615384615385" y="67" fill="#182421">2026-02-19</text>
+<path d="M24 90L282 90A4 4 0 0 1 286 94L286 108A4 4 0 0 1 282 112L24 112A4 4 0 0 1 20 108L20 94A4 4 0 0 1 24 90Z" fill="none" pointer-events="visible" class="zr0-cls-1"></path>
+<text dominant-baseline="central" text-anchor="start" style="font: 400 14px Instrument Sans, sans-serif" xml:space="preserve" x="24" y="101" fill="#182421">Project kickoff</text>
+<path d="M304 90L412.3 90A4 4 0 0 1 416.3 94L416.3 108A4 4 0 0 1 412.3 112L304 112A4 4 0 0 1 300 108L300 94A4 4 0 0 1 304 90Z" fill="#4E79A7" class="zr0-cls-2"></path>
+<path d="M24 121L282 121A4 4 0 0 1 286 125L286 139A4 4 0 0 1 282 143L24 143A4 4 0 0 1 20 139L20 125A4 4 0 0 1 24 121Z" fill="none" pointer-events="visible" class="zr0-cls-1"></path>
+<text dominant-baseline="central" text-anchor="start" style="font: 400 14px Instrument Sans, sans-serif" xml:space="preserve" x="24" y="132" fill="#182421">Requirements review</text>
+<path d="M327.3 121L482.2 121A4 4 0 0 1 486.2 125L486.2 139A4 4 0 0 1 482.2 143L327.3 143A4 4 0 0 1 323.3 139L323.3 125A4 4 0 0 1 327.3 121Z" fill="#4E79A7" class="zr0-cls-2"></path>
+<path d="M24 152L282 152A4 4 0 0 1 286 156L286 170A4 4 0 0 1 282 174L24 174A4 4 0 0 1 20 170L20 156A4 4 0 0 1 24 152Z" fill="none" pointer-events="visible" class="zr0-cls-1"></path>
+<text dominant-baseline="central" text-anchor="start" style="font: 400 14px Instrument Sans, sans-serif" xml:space="preserve" x="24" y="163" fill="#182421">Build reporting dashboard</text>
+<path d="M466.9 152L668.3 152A4 4 0 0 1 672.3 156L672.3 170A4 4 0 0 1 668.3 174L466.9 174A4 4 0 0 1 462.9 170L462.9 156A4 4 0 0 1 466.9 152Z" fill="#F28E2C" class="zr0-cls-3"></path>
+<path d="M24 183L282 183A4 4 0 0 1 286 187L286 201A4 4 0 0 1 282 205L24 205A4 4 0 0 1 20 201L20 187A4 4 0 0 1 24 183Z" fill="none" pointer-events="visible" class="zr0-cls-1"></path>
+<text dominant-baseline="central" text-anchor="start" style="font: 400 14px Instrument Sans, sans-serif" xml:space="preserve" x="24" y="194" fill="#182421">Review and testing</text>
+<path d="M629.8 183L738.1 183A4 4 0 0 1 742.1 187L742.1 201A4 4 0 0 1 738.1 205L629.8 205A4 4 0 0 1 625.8 201L625.8 187A4 4 0 0 1 629.8 183Z" fill="#F28E2C" class="zr0-cls-3"></path>
+<path d="M24 214L282 214A4 4 0 0 1 286 218L286 232A4 4 0 0 1 282 236L24 236A4 4 0 0 1 20 232L20 218A4 4 0 0 1 24 214Z" fill="none" pointer-events="visible" class="zr0-cls-1"></path>
+<text dominant-baseline="central" text-anchor="start" style="font: 400 14px Instrument Sans, sans-serif" x="24" y="225" fill="#182421">Launch</text>
+<path d="M792.7 214L901 214A4 4 0 0 1 905 218L905 232A4 4 0 0 1 901 236L792.7 236A4 4 0 0 1 788.7 232L788.7 218A4 4 0 0 1 792.7 214Z" fill="#F28E2C" class="zr0-cls-3"></path>
+<path d="M28 265L31 265A4 4 0 0 1 35 269L35 272A4 4 0 0 1 31 276L28 276A4 4 0 0 1 24 272L24 269A4 4 0 0 1 28 265Z" fill="#4E79A7" class="zr0-cls-2"></path>
+<text dominant-baseline="central" text-anchor="start" style="font: 400 12px Instrument Sans, sans-serif" x="41" y="270" fill="#182421">Planning</text>
+<path d="M210 265L213 265A4 4 0 0 1 217 269L217 272A4 4 0 0 1 213 276L210 276A4 4 0 0 1 206 272L206 269A4 4 0 0 1 210 265Z" fill="#F28E2C" class="zr0-cls-3"></path>
+<text dominant-baseline="central" text-anchor="start" style="font: 400 12px Instrument Sans, sans-serif" x="223" y="270" fill="#182421">Delivery</text>
+<text dominant-baseline="central" text-anchor="middle" style="font: 400 21px Instrument Sans, sans-serif" xml:space="preserve" x="480" y="25" fill="#182421">a Gantt chart from Excel or CSV</text>
+<style ><![CDATA[
+.zr0-cls-0:hover {
+pointer-events:none;
+}
+.zr0-cls-1:hover {
+cursor:pointer;
+fill:rgba(0,0,0,0);
+}
+.zr0-cls-2:hover {
+cursor:pointer;
+fill:rgba(85,133,183,1);
+}
+.zr0-cls-3:hover {
+cursor:pointer;
+fill:rgba(255,156,48,1);
+}
+
+]]>
+
+</style>
+</svg>

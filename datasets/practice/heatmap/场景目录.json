@@ -1,0 +1,156 @@
+{
+  "chart": "heatmap",
+  "family": "comparison",
+  "scenarios": [
+    {
+      "id": "heatmap-01",
+      "chart": "heatmap",
+      "scenario": "零与缺测",
+      "csv": "heatmap-01.csv",
+      "tsv": "heatmap-01.tsv",
+      "expected": {
+        "numeric": 3,
+        "missing": 1,
+        "actualRange": [
+          -1,
+          2
+        ],
+        "autoDivergingDomain": [
+          -2,
+          2
+        ]
+      },
+      "xlsx": "业务场景.xlsx",
+      "status": "fixture-written-not-product-tested",
+      "sheet": "heatmap-01",
+      "titles": {
+        "en": "Zero and missing cells",
+        "zh-CN": "零与缺测格"
+      },
+      "publicId": "heatmap--heatmap-01",
+      "outcome": "inspect-result"
+    },
+    {
+      "id": "heatmap-02",
+      "chart": "heatmap",
+      "scenario": "长表重复坐标",
+      "csv": "heatmap-02.csv",
+      "tsv": "heatmap-02.tsv",
+      "expected": {
+        "sumNorthJan": 5,
+        "meanNorthJan": 2.5,
+        "validCountNorthJan": 2,
+        "numericCoordinates": 2
+      },
+      "xlsx": "业务场景.xlsx",
+      "status": "fixture-written-not-product-tested",
+      "sheet": "heatmap-02",
+      "titles": {
+        "en": "Repeated coordinates in long data",
+        "zh-CN": "长表重复坐标"
+      },
+      "publicId": "heatmap--heatmap-02",
+      "outcome": "inspect-result"
+    },
+    {
+      "id": "heatmap-03",
+      "chart": "heatmap",
+      "scenario": "正值发散",
+      "csv": "heatmap-03.csv",
+      "tsv": "heatmap-03.tsv",
+      "expected": {
+        "actualRange": [
+          10,
+          40
+        ],
+        "autoMidpoint": 25,
+        "autoDivergingDomain": [
+          10,
+          40
+        ]
+      },
+      "xlsx": "业务场景.xlsx",
+      "status": "fixture-written-not-product-tested",
+      "sheet": "heatmap-03",
+      "titles": {
+        "en": "Diverging colors for positive data",
+        "zh-CN": "正值发散色"
+      },
+      "publicId": "heatmap--heatmap-03",
+      "outcome": "inspect-result"
+    },
+    {
+      "id": "heatmap-04",
+      "chart": "heatmap",
+      "scenario": "常数矩阵",
+      "csv": "heatmap-04.csv",
+      "tsv": "heatmap-04.tsv",
+      "expected": {
+        "actualRange": [
+          5,
+          5
+        ],
+        "autoDomain": [
+          4,
+          6
+        ],
+        "numeric": 4
+      },
+      "xlsx": "业务场景.xlsx",
+      "status": "fixture-written-not-product-tested",
+      "sheet": "heatmap-04",
+      "titles": {
+        "en": "Constant matrix",
+        "zh-CN": "恒定矩阵"
+      },
+      "publicId": "heatmap--heatmap-04",
+      "outcome": "inspect-result"
+    },
+    {
+      "id": "heatmap-05",
+      "chart": "heatmap",
+      "scenario": "重名表头",
+      "csv": "heatmap-05.csv",
+      "tsv": "heatmap-05.tsv",
+      "expected": {
+        "numeric": 2,
+        "headerWarning": true,
+        "originalHeaders": [
+          "Store",
+          "Jan",
+          "Jan"
+        ],
+        "uniqueColumnIDs": true
+      },
+      "xlsx": "业务场景.xlsx",
+      "status": "fixture-written-not-product-tested",
+      "sheet": "heatmap-05",
+      "titles": {
+        "en": "Repeated column headings",
+        "zh-CN": "重复列名"
+      },
+      "publicId": "heatmap--heatmap-05",
+      "outcome": "inspect-result"
+    },
+    {
+      "id": "heatmap-06",
+      "chart": "heatmap",
+      "scenario": "重名行",
+      "csv": "heatmap-06.csv",
+      "tsv": "heatmap-06.tsv",
+      "expected": {
+        "matrixError": "duplicate-row-label",
+        "switchToLongNotAutomatic": true
+      },
+      "xlsx": "业务场景.xlsx",
+      "status": "fixture-written-not-product-tested",
+      "sheet": "heatmap-06",
+      "titles": {
+        "en": "Repeated matrix rows",
+        "zh-CN": "重复矩阵行"
+      },
+      "publicId": "heatmap--heatmap-06",
+      "outcome": "inspect-result"
+    }
+  ]
+}

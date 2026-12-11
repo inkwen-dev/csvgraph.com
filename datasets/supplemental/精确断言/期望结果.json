@@ -1,0 +1,116 @@
+{
+  "Bar": {
+    "orders": [
+      12,
+      8,
+      15,
+      10
+    ],
+    "revenue": [
+      1200,
+      900,
+      1800,
+      1000
+    ],
+    "monthRegion": [
+      [
+        "Jan",
+        "North"
+      ],
+      [
+        "Jan",
+        "West"
+      ],
+      [
+        "Feb",
+        "North"
+      ],
+      [
+        "Feb",
+        "West"
+      ]
+    ]
+  },
+  "Line": {
+    "orders": [
+      10,
+      null,
+      18,
+      15
+    ],
+    "revenue": [
+      1200,
+      1800,
+      2400,
+      2000
+    ]
+  },
+  "Pie": {
+    "sum": 100,
+    "percentages": [
+      50,
+      30,
+      20,
+      0
+    ]
+  },
+  "Scatter": {
+    "points": [
+      [
+        0,
+        62
+      ],
+      [
+        2,
+        72
+      ],
+      [
+        4,
+        80
+      ],
+      [
+        -1,
+        55
+      ]
+    ],
+    "labels": [
+      "A",
+      "B",
+      "D",
+      "E"
+    ]
+  },
+  "Dot": {
+    "stacks": {
+      "A": {
+        "2": 2,
+        "4": 1
+      },
+      "B": {
+        "2": 1,
+        "5": 1
+      }
+    },
+    "count": 5
+  },
+  "Histogram": {
+    "edges": [
+      0,
+      2,
+      4
+    ],
+    "counts": [
+      2,
+      4
+    ],
+    "count": 6
+  },
+  "Frequency": {
+    "counts": {
+      "Email": 3,
+      "Search": 2,
+      "Referral": 1
+    },
+    "count": 6
+  }
+}

@@ -1,0 +1,553 @@
+{
+  "source": "Synthetic independent fixtures; values authored before parsing",
+  "cases": [
+    {
+      "id": "01-usd",
+      "title": "美元金额与千分位",
+      "csv": "01-usd.csv",
+      "tsv": "01-usd.tsv",
+      "rows": [
+        [
+          "Item",
+          "Value"
+        ],
+        [
+          "Sales",
+          "$1,234.56"
+        ],
+        [
+          "Other",
+          "$2,345.44"
+        ]
+      ],
+      "expectedValues": [
+        1234.56,
+        2345.44
+      ],
+      "expectedCsvError": null,
+      "notes": "合计3580；CSV中的金额字段必须完整加引号。",
+      "numberOptions": {},
+      "charts": [
+        "bar",
+        "line",
+        "grouped-bar",
+        "stacked-bar",
+        "stacked-area"
+      ],
+      "sheet": "01-usd"
+    },
+    {
+      "id": "02-accounting",
+      "title": "会计负数与零",
+      "csv": "02-accounting.csv",
+      "tsv": "02-accounting.tsv",
+      "rows": [
+        [
+          "Item",
+          "Value"
+        ],
+        [
+          "Refund",
+          "($1,234.50)"
+        ],
+        [
+          "Adjustment",
+          "(25.50)"
+        ],
+        [
+          "Zero",
+          "$0.00"
+        ]
+      ],
+      "expectedValues": [
+        -1234.5,
+        -25.5,
+        0
+      ],
+      "expectedCsvError": null,
+      "notes": "合计-1260；饼/圆环等非负量图不适用。",
+      "numberOptions": {},
+      "charts": [
+        "bar",
+        "line",
+        "grouped-bar",
+        "stacked-bar",
+        "stacked-area"
+      ],
+      "sheet": "02-accounting"
+    },
+    {
+      "id": "03-quoted-thousands",
+      "title": "引号内千分位",
+      "csv": "03-quoted-thousands.csv",
+      "tsv": "03-quoted-thousands.tsv",
+      "rows": [
+        [
+          "Item",
+          "Value"
+        ],
+        [
+          "SKU, A",
+          "1,234.56"
+        ],
+        [
+          "B",
+          "2,345.44"
+        ]
+      ],
+      "expectedValues": [
+        1234.56,
+        2345.44
+      ],
+      "expectedCsvError": null,
+      "notes": "名称里的逗号与数值里的逗号都属于单元格，不产生额外列。",
+      "numberOptions": {},
+      "charts": [
+        "bar",
+        "line",
+        "grouped-bar",
+        "stacked-bar",
+        "stacked-area"
+      ],
+      "sheet": "03-quoted-thousands",
+      "safeTsv": "03-quoted-thousands-safe.tsv"
+    },
+    {
+      "id": "04-percent",
+      "title": "百分比单位",
+      "csv": "04-percent.csv",
+      "tsv": "04-percent.tsv",
+      "rows": [
+        [
+          "Item",
+          "Value"
+        ],
+        [
+          "A",
+          "12%"
+        ],
+        [
+          "B",
+          "25%"
+        ],
+        [
+          "Zero",
+          "0%"
+        ]
+      ],
+      "expectedValues": [
+        0.12,
+        0.25,
+        0
+      ],
+      "expectedCsvError": null,
+      "notes": "底层数值0.12/0.25/0，显示不应变成1200%或重复百分号。",
+      "numberOptions": {},
+      "charts": [
+        "bar",
+        "line",
+        "grouped-bar",
+        "stacked-bar",
+        "stacked-area"
+      ],
+      "sheet": "04-percent"
+    },
+    {
+      "id": "05-mixed-units",
+      "title": "混合百分比与普通数值",
+      "csv": "05-mixed-units.csv",
+      "tsv": "05-mixed-units.tsv",
+      "rows": [
+        [
+          "Item",
+          "Value"
+        ],
+        [
+          "A",
+          "12%"
+        ],
+        [
+          "B",
+          "25"
+        ]
+      ],
+      "expectedValues": [
+        0.12,
+        25
+      ],
+      "expectedCsvError": null,
+      "notes": "提示混合单位，不擅自把25当25%。",
+      "numberOptions": {},
+      "charts": [
+        "bar",
+        "line",
+        "grouped-bar",
+        "stacked-bar",
+        "stacked-area"
+      ],
+      "sheet": "05-mixed-units"
+    },
+    {
+      "id": "06-zero-blank",
+      "title": "零与空值",
+      "csv": "06-zero-blank.csv",
+      "tsv": "06-zero-blank.tsv",
+      "rows": [
+        [
+          "Item",
+          "Value"
+        ],
+        [
+          "Zero",
+          0
+        ],
+        [
+          "Missing",
+          ""
+        ],
+        [
+          "Value",
+          2
+        ]
+      ],
+      "expectedValues": [
+        0,
+        null,
+        2
+      ],
+      "expectedCsvError": null,
+      "notes": "0是有效值，空值不能被伪造为0。",
+      "numberOptions": {},
+      "charts": [
+        "bar",
+        "line",
+        "grouped-bar",
+        "stacked-bar",
+        "stacked-area"
+      ],
+      "sheet": "06-zero-blank"
+    },
+    {
+      "id": "07-quote-newline",
+      "title": "双引号与单元格内换行",
+      "csv": "07-quote-newline.csv",
+      "tsv": "07-quote-newline.tsv",
+      "rows": [
+        [
+          "Item",
+          "Value"
+        ],
+        [
+          "Campaign \"A\"",
+          10
+        ],
+        [
+          "Email, newsletter",
+          20
+        ],
+        [
+          "Direct\nreturn",
+          30
+        ]
+      ],
+      "expectedValues": [
+        10,
+        20,
+        30
+      ],
+      "expectedCsvError": null,
+      "notes": "三条业务数据；物理文本行数不等于业务行数。",
+      "numberOptions": {},
+      "charts": [
+        "bar",
+        "line",
+        "grouped-bar",
+        "stacked-bar",
+        "stacked-area"
+      ],
+      "sheet": "07-quote-newline"
+    },
+    {
+      "id": "08-bad-unquoted",
+      "title": "未编码的CSV千分位",
+      "csv": "08-bad-unquoted.csv",
+      "tsv": "08-bad-unquoted.tsv",
+      "rows": [
+        [
+          "Item",
+          "Value"
+        ],
+        [
+          "A",
+          "1,234.56"
+        ],
+        [
+          "B",
+          500
+        ]
+      ],
+      "expectedValues": [
+        1234.56,
+        500
+      ],
+      "expectedCsvError": "csv_column_count",
+      "notes": "CSV应拒绝多余非空字段；同源TSV/XLSX应成功。",
+      "numberOptions": {},
+      "charts": [
+        "bar",
+        "line",
+        "grouped-bar",
+        "stacked-bar",
+        "stacked-area"
+      ],
+      "sheet": "08-bad-unquoted"
+    },
+    {
+      "id": "09-trailing-empty",
+      "title": "尾部空字段",
+      "csv": "09-trailing-empty.csv",
+      "tsv": "09-trailing-empty.tsv",
+      "rows": [
+        [
+          "Item",
+          "Value"
+        ],
+        [
+          "A",
+          12
+        ],
+        [
+          "B",
+          13
+        ]
+      ],
+      "expectedValues": [
+        12,
+        13
+      ],
+      "expectedCsvError": null,
+      "notes": "忽略尾部额外空字段，不增加业务列。",
+      "numberOptions": {},
+      "charts": [
+        "bar",
+        "line",
+        "grouped-bar",
+        "stacked-bar",
+        "stacked-area"
+      ],
+      "sheet": "09-trailing-empty"
+    },
+    {
+      "id": "10-extra-value",
+      "title": "额外非空字段",
+      "csv": "10-extra-value.csv",
+      "tsv": "10-extra-value.tsv",
+      "rows": [
+        [
+          "Item",
+          "Value"
+        ],
+        [
+          "A",
+          12
+        ],
+        [
+          "B",
+          13
+        ]
+      ],
+      "expectedValues": [
+        12,
+        13
+      ],
+      "expectedCsvError": "csv_column_count",
+      "notes": "CSV应拒绝并定位错误；TSV/XLSX为修正后的两列。",
+      "numberOptions": {},
+      "charts": [
+        "bar",
+        "line",
+        "grouped-bar",
+        "stacked-bar",
+        "stacked-area"
+      ],
+      "sheet": "10-extra-value"
+    },
+    {
+      "id": "11-decimal-comma",
+      "title": "显式逗号小数",
+      "csv": "11-decimal-comma.csv",
+      "tsv": "11-decimal-comma.tsv",
+      "rows": [
+        [
+          "Item",
+          "Value"
+        ],
+        [
+          "A",
+          "1,25"
+        ],
+        [
+          "B",
+          "2,50"
+        ]
+      ],
+      "expectedValues": [
+        1.25,
+        2.5
+      ],
+      "expectedCsvError": null,
+      "notes": "用列数字格式选择comma-decimal；不能靠逗号擅自猜地区。",
+      "numberOptions": {
+        "mode": "comma-decimal"
+      },
+      "charts": [
+        "bar",
+        "line",
+        "grouped-bar",
+        "stacked-bar",
+        "stacked-area"
+      ],
+      "sheet": "11-decimal-comma"
+    },
+    {
+      "id": "12-identifiers",
+      "title": "前导零分类名",
+      "csv": "12-identifiers.csv",
+      "tsv": "12-identifiers.tsv",
+      "rows": [
+        [
+          "Item",
+          "Value"
+        ],
+        [
+          "001",
+          10
+        ],
+        [
+          "002",
+          20
+        ]
+      ],
+      "expectedValues": [
+        10,
+        20
+      ],
+      "expectedCsvError": null,
+      "notes": "分类001/002保持文本身份，不变成1/2。",
+      "numberOptions": {},
+      "charts": [
+        "bar",
+        "line",
+        "grouped-bar",
+        "stacked-bar",
+        "stacked-area"
+      ],
+      "sheet": "12-identifiers"
+    },
+    {
+      "id": "13-negative-percent",
+      "title": "负百分比",
+      "csv": "13-negative-percent.csv",
+      "tsv": "13-negative-percent.tsv",
+      "rows": [
+        [
+          "Item",
+          "Value"
+        ],
+        [
+          "A",
+          "-12.5%"
+        ],
+        [
+          "B",
+          "0.5%"
+        ]
+      ],
+      "expectedValues": [
+        -0.125,
+        0.005
+      ],
+      "expectedCsvError": null,
+      "notes": "有符号百分比用于支持负量的图；不把负数塞进饼图。",
+      "numberOptions": {},
+      "charts": [
+        "bar",
+        "line",
+        "grouped-bar",
+        "stacked-bar",
+        "stacked-area"
+      ],
+      "sheet": "13-negative-percent"
+    },
+    {
+      "id": "14-scientific",
+      "title": "科学计数",
+      "csv": "14-scientific.csv",
+      "tsv": "14-scientific.tsv",
+      "rows": [
+        [
+          "Item",
+          "Value"
+        ],
+        [
+          "A",
+          "1e3"
+        ],
+        [
+          "B",
+          "2.5e-2"
+        ]
+      ],
+      "expectedValues": [
+        1000,
+        0.025
+      ],
+      "expectedCsvError": null,
+      "notes": "底层值1000与0.025；标识符列不强制转数字。",
+      "numberOptions": {},
+      "charts": [
+        "bar",
+        "line",
+        "grouped-bar",
+        "stacked-bar",
+        "stacked-area"
+      ],
+      "sheet": "14-scientific"
+    },
+    {
+      "id": "15-long-unicode",
+      "title": "长名称与Unicode",
+      "csv": "15-long-unicode.csv",
+      "tsv": "15-long-unicode.tsv",
+      "rows": [
+        [
+          "Item",
+          "Value"
+        ],
+        [
+          "华东门店—季度经营汇总（含线上与线下订单）",
+          10
+        ],
+        [
+          "North region / extended campaign label",
+          20
+        ]
+      ],
+      "expectedValues": [
+        10,
+        20
+      ],
+      "expectedCsvError": null,
+      "notes": "长标签可读，导出不丢列或改变数据。",
+      "numberOptions": {},
+      "charts": [
+        "bar",
+        "line",
+        "grouped-bar",
+        "stacked-bar",
+        "stacked-area"
+      ],
+      "sheet": "15-long-unicode"
+    }
+  ]
+}

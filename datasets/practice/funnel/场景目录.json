@@ -1,0 +1,207 @@
+{
+  "chart": "funnel",
+  "family": "extended",
+  "scenarios": [
+    {
+      "id": "01-marketing",
+      "sheet": "01-marketing",
+      "headers": [
+        "Label",
+        "Value"
+      ],
+      "expectedValues": [
+        50,
+        30,
+        20
+      ],
+      "chart": "funnel",
+      "csv": "01-marketing.csv",
+      "tsv": "01-marketing.tsv",
+      "xlsx": "业务场景.xlsx",
+      "titles": {
+        "en": "Marketing stages",
+        "zh-CN": "营销阶段"
+      },
+      "publicId": "funnel--01-marketing",
+      "outcome": "inspect-result",
+      "data": [
+        [
+          "Search",
+          50
+        ],
+        [
+          "Direct",
+          30
+        ],
+        [
+          "Email",
+          20
+        ]
+      ]
+    },
+    {
+      "id": "02-survey",
+      "sheet": "02-survey",
+      "headers": [
+        "Label",
+        "Value"
+      ],
+      "expectedValues": [
+        7,
+        2,
+        1
+      ],
+      "chart": "funnel",
+      "csv": "02-survey.csv",
+      "tsv": "02-survey.tsv",
+      "xlsx": "业务场景.xlsx",
+      "titles": {
+        "en": "Survey stages",
+        "zh-CN": "问卷阶段"
+      },
+      "publicId": "funnel--02-survey",
+      "outcome": "inspect-result",
+      "data": [
+        [
+          "满意",
+          7
+        ],
+        [
+          "Neutral",
+          2
+        ],
+        [
+          "Not satisfied",
+          1
+        ]
+      ]
+    },
+    {
+      "id": "03-repeat-zero",
+      "sheet": "03-repeat-zero",
+      "headers": [
+        "Label",
+        "Value"
+      ],
+      "expectedValues": [
+        10,
+        0,
+        20
+      ],
+      "chart": "funnel",
+      "csv": "03-repeat-zero.csv",
+      "tsv": "03-repeat-zero.tsv",
+      "xlsx": "业务场景.xlsx",
+      "titles": {
+        "en": "Repeated stages and zero",
+        "zh-CN": "重复阶段与零"
+      },
+      "publicId": "funnel--03-repeat-zero",
+      "outcome": "inspect-result",
+      "data": [
+        [
+          "A",
+          10
+        ],
+        [
+          "A",
+          0
+        ],
+        [
+          "B",
+          20
+        ]
+      ]
+    },
+    {
+      "id": "04-decimals",
+      "sheet": "04-decimals",
+      "headers": [
+        "Label",
+        "Value"
+      ],
+      "expectedValues": [
+        0.125,
+        0.375
+      ],
+      "chart": "funnel",
+      "csv": "04-decimals.csv",
+      "tsv": "04-decimals.tsv",
+      "xlsx": "业务场景.xlsx",
+      "titles": {
+        "en": "Decimal quantities",
+        "zh-CN": "小数数量"
+      },
+      "publicId": "funnel--04-decimals",
+      "outcome": "inspect-result",
+      "data": [
+        [
+          "A",
+          0.125
+        ],
+        [
+          "B",
+          0.375
+        ]
+      ]
+    },
+    {
+      "id": "05-negative",
+      "sheet": "05-negative",
+      "headers": [
+        "Label",
+        "Value"
+      ],
+      "error": "category_value",
+      "chart": "funnel",
+      "csv": "05-negative.csv",
+      "tsv": "05-negative.tsv",
+      "xlsx": "业务场景.xlsx",
+      "titles": {
+        "en": "Reject negative values",
+        "zh-CN": "拒绝负值"
+      },
+      "publicId": "funnel--05-negative",
+      "outcome": "correction-required",
+      "data": [
+        [
+          "A",
+          -1
+        ],
+        [
+          "B",
+          2
+        ]
+      ]
+    },
+    {
+      "id": "06-empty-total",
+      "sheet": "06-empty-total",
+      "headers": [
+        "Label",
+        "Value"
+      ],
+      "error": "category_total",
+      "chart": "funnel",
+      "csv": "06-empty-total.csv",
+      "tsv": "06-empty-total.tsv",
+      "xlsx": "业务场景.xlsx",
+      "titles": {
+        "en": "Empty or zero total",
+        "zh-CN": "空或零总量"
+      },
+      "publicId": "funnel--06-empty-total",
+      "outcome": "correction-required",
+      "data": [
+        [
+          "A",
+          0
+        ],
+        [
+          "B",
+          0
+        ]
+      ]
+    }
+  ]
+}

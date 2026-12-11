@@ -1,0 +1,5 @@
+Region	Visitors	Signups
+North	820	64
+South	640	51
+East	710	58
+West	590	47

@@ -1,0 +1,162 @@
+{
+  "chart": "pareto",
+  "family": "comparison",
+  "scenarios": [
+    {
+      "id": "pareto-01",
+      "chart": "pareto",
+      "scenario": "已知累计",
+      "csv": "pareto-01.csv",
+      "tsv": "pareto-01.tsv",
+      "expected": {
+        "order": [
+          "A",
+          "B",
+          "C"
+        ],
+        "values": [
+          60,
+          30,
+          10
+        ],
+        "cumulative": [
+          60,
+          90,
+          100
+        ]
+      },
+      "xlsx": "业务场景.xlsx",
+      "status": "fixture-written-not-product-tested",
+      "sheet": "pareto-01",
+      "titles": {
+        "en": "Known cumulative shares",
+        "zh-CN": "已知累计占比"
+      },
+      "publicId": "pareto--pareto-01",
+      "outcome": "inspect-result"
+    },
+    {
+      "id": "pareto-02",
+      "chart": "pareto",
+      "scenario": "重复原因",
+      "csv": "pareto-02.csv",
+      "tsv": "pareto-02.tsv",
+      "expected": {
+        "sumA": 60,
+        "order": [
+          "A",
+          "B",
+          "C"
+        ],
+        "cumulative": [
+          60,
+          90,
+          100
+        ]
+      },
+      "xlsx": "业务场景.xlsx",
+      "status": "fixture-written-not-product-tested",
+      "sheet": "pareto-02",
+      "titles": {
+        "en": "Repeated causes",
+        "zh-CN": "重复原因"
+      },
+      "publicId": "pareto--pareto-02",
+      "outcome": "inspect-result"
+    },
+    {
+      "id": "pareto-03",
+      "chart": "pareto",
+      "scenario": "并列稳定",
+      "csv": "pareto-03.csv",
+      "tsv": "pareto-03.tsv",
+      "expected": {
+        "order": [
+          "B",
+          "A",
+          "C"
+        ],
+        "cumulative": [
+          50,
+          100,
+          100
+        ]
+      },
+      "xlsx": "业务场景.xlsx",
+      "status": "fixture-written-not-product-tested",
+      "sheet": "pareto-03",
+      "titles": {
+        "en": "Stable ties and zero",
+        "zh-CN": "并列顺序与零"
+      },
+      "publicId": "pareto--pareto-03",
+      "outcome": "inspect-result"
+    },
+    {
+      "id": "pareto-04",
+      "chart": "pareto",
+      "scenario": "全零",
+      "csv": "pareto-04.csv",
+      "tsv": "pareto-04.tsv",
+      "expected": {
+        "error": "non-positive-total",
+        "export": false
+      },
+      "xlsx": "业务场景.xlsx",
+      "status": "fixture-written-not-product-tested",
+      "sheet": "pareto-04",
+      "titles": {
+        "en": "All-zero total",
+        "zh-CN": "全零总量"
+      },
+      "publicId": "pareto--pareto-04",
+      "outcome": "correction-required"
+    },
+    {
+      "id": "pareto-05",
+      "chart": "pareto",
+      "scenario": "负值拒绝",
+      "csv": "pareto-05.csv",
+      "tsv": "pareto-05.tsv",
+      "expected": {
+        "error": "negative-value",
+        "export": false
+      },
+      "xlsx": "业务场景.xlsx",
+      "status": "fixture-written-not-product-tested",
+      "sheet": "pareto-05",
+      "titles": {
+        "en": "Reject negative values",
+        "zh-CN": "拒绝负值"
+      },
+      "publicId": "pareto--pareto-05",
+      "outcome": "correction-required"
+    },
+    {
+      "id": "pareto-06",
+      "chart": "pareto",
+      "scenario": "停机原因",
+      "csv": "pareto-06.csv",
+      "tsv": "pareto-06.tsv",
+      "expected": {
+        "total": 100,
+        "cumulative": [
+          45,
+          75,
+          90,
+          100
+        ],
+        "threshold80ReachedAt": "Setup"
+      },
+      "xlsx": "业务场景.xlsx",
+      "status": "fixture-written-not-product-tested",
+      "sheet": "pareto-06",
+      "titles": {
+        "en": "Downtime causes",
+        "zh-CN": "停机原因"
+      },
+      "publicId": "pareto--pareto-06",
+      "outcome": "inspect-result"
+    }
+  ]
+}

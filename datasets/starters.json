@@ -1,0 +1,119 @@
+{
+  "regional-orders": {
+    "source": "datasets/supplemental/页面样例/bar-sample.csv",
+    "rows": 5
+  },
+  "monthly-orders": {
+    "source": "datasets/supplemental/页面样例/line-orders.csv",
+    "rows": 7
+  },
+  "traffic-share": {
+    "source": "datasets/supplemental/页面样例/pie-channel.csv",
+    "rows": 4
+  },
+  "study-scores": {
+    "source": "datasets/supplemental/页面样例/scatter-pairs.csv",
+    "rows": 8
+  },
+  "waiting-times": [
+    [
+      "Minutes"
+    ],
+    [
+      12
+    ],
+    [
+      14
+    ],
+    [
+      15
+    ],
+    [
+      15
+    ],
+    [
+      16
+    ],
+    [
+      17
+    ],
+    [
+      18
+    ],
+    [
+      19
+    ],
+    [
+      20
+    ],
+    [
+      22
+    ],
+    [
+      24
+    ],
+    [
+      25
+    ]
+  ],
+  "grouped-bar": {
+    "source": "datasets/supplemental/页面样例/grouped-bar-sample.csv"
+  },
+  "stacked-bar": {
+    "source": "datasets/supplemental/页面样例/stacked-bar-sample.csv"
+  },
+  "doughnut": {
+    "source": "datasets/supplemental/页面样例/doughnut-sample.csv"
+  },
+  "area": {
+    "source": "datasets/supplemental/页面样例/area-sample.csv"
+  },
+  "stacked-area": {
+    "source": "datasets/supplemental/页面样例/stacked-area-sample.csv"
+  },
+  "bubble": {
+    "source": "datasets/supplemental/页面样例/bubble-campaigns.csv"
+  },
+  "frequency": {
+    "source": "datasets/supplemental/页面样例/frequency-channel.csv"
+  },
+  "dot": {
+    "source": "datasets/supplemental/页面样例/dot-groups.csv"
+  },
+  "boxplot": {
+    "source": "datasets/supplemental/页面样例/boxplot-groups.csv"
+  },
+  "bell": {
+    "source": "datasets/supplemental/页面样例/bell-sample.csv"
+  },
+  "pareto": {
+    "source": "datasets/supplemental/页面样例/pareto-sample.csv"
+  },
+  "heatmap": {
+    "source": "datasets/supplemental/页面样例/heatmap-sample.csv"
+  },
+  "radar": {
+    "source": "datasets/supplemental/页面样例/radar-products.csv"
+  },
+  "polar": {
+    "source": "datasets/supplemental/页面样例/polar-sample.csv"
+  },
+  "treemap": {
+    "source": "datasets/supplemental/页面样例/treemap-sample.csv"
+  },
+  "funnel": {
+    "source": "datasets/supplemental/页面样例/funnel-sample.csv"
+  },
+  "sankey": {
+    "source": "datasets/supplemental/页面样例/sankey-sample.csv"
+  },
+  "map": {
+    "source": "datasets/supplemental/页面样例/map-sample.csv"
+  },
+  "gantt": {
+    "source": "datasets/supplemental/页面样例/gantt-sample.csv"
+  },
+  "org": {
+    "source": "datasets/supplemental/页面样例/org-sample.csv"
+  }
+}

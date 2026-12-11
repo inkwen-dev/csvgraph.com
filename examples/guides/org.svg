@@ -1,0 +1,53 @@
+<svg width="1536" height="874" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" baseProfile="full" viewBox="0 0 768 437">
+<rect width="768" height="437" x="0" y="0" fill="#ffffff"></rect>
+<path d="M144 251L144 275" fill="none" pointer-events="visible" stroke="#789187" class="zr0-cls-0"></path>
+<path d="M144 275" fill="none" pointer-events="visible" stroke="#789187" class="zr0-cls-0"></path>
+<path d="M144 275L144 299" fill="none" pointer-events="visible" stroke="#789187" class="zr0-cls-0"></path>
+<path d="M504 251L504 275" fill="none" pointer-events="visible" stroke="#789187" class="zr0-cls-0"></path>
+<path d="M504 275L384 275" fill="none" pointer-events="visible" stroke="#789187" class="zr0-cls-0"></path>
+<path d="M384 275L384 299" fill="none" pointer-events="visible" stroke="#789187" class="zr0-cls-0"></path>
+<path d="M504 251L504 275" fill="none" pointer-events="visible" stroke="#789187" class="zr0-cls-0"></path>
+<path d="M504 275L624 275" fill="none" pointer-events="visible" stroke="#789187" class="zr0-cls-0"></path>
+<path d="M624 275L624 299" fill="none" pointer-events="visible" stroke="#789187" class="zr0-cls-0"></path>
+<path d="M384 135L384 159" fill="none" pointer-events="visible" stroke="#789187" class="zr0-cls-0"></path>
+<path d="M384 159L144 159" fill="none" pointer-events="visible" stroke="#789187" class="zr0-cls-0"></path>
+<path d="M144 159L144 183" fill="none" pointer-events="visible" stroke="#789187" class="zr0-cls-0"></path>
+<path d="M384 135L384 159" fill="none" pointer-events="visible" stroke="#789187" class="zr0-cls-0"></path>
+<path d="M384 159L504 159" fill="none" pointer-events="visible" stroke="#789187" class="zr0-cls-0"></path>
+<path d="M504 159L504 183" fill="none" pointer-events="visible" stroke="#789187" class="zr0-cls-0"></path>
+<path d="M38 299L250 299A8 8 0 0 1 258 307L258 359A8 8 0 0 1 250 367L38 367A8 8 0 0 1 30 359L30 307A8 8 0 0 1 38 299Z" fill="#fbebeb" stroke="#E15759" stroke-width="2" class="zr0-cls-1"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font: 650 15px Instrument Sans, sans-serif" xml:space="preserve" x="144" y="323" fill="#182421">Riley Chen</text>
+<text dominant-baseline="central" text-anchor="middle" style="font: 400 12px Instrument Sans, sans-serif" xml:space="preserve" x="144" y="346" fill="#182421">Software Engineer</text>
+<path d="M38 183L250 183A8 8 0 0 1 258 191L258 243A8 8 0 0 1 250 251L38 251A8 8 0 0 1 30 243L30 191A8 8 0 0 1 38 183Z" fill="#fdf1e6" stroke="#F28E2C" stroke-width="2" class="zr0-cls-2"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font: 650 15px Instrument Sans, sans-serif" xml:space="preserve" x="144" y="207" fill="#182421">Sam Taylor</text>
+<text dominant-baseline="central" text-anchor="middle" style="font: 400 12px Instrument Sans, sans-serif" xml:space="preserve" x="144" y="230" fill="#182421">Engineering Manager</text>
+<path d="M278 299L490 299A8 8 0 0 1 498 307L498 359A8 8 0 0 1 490 367L278 367A8 8 0 0 1 270 359L270 307A8 8 0 0 1 278 299Z" fill="#fbebeb" stroke="#E15759" stroke-width="2" class="zr0-cls-1"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font: 650 15px Instrument Sans, sans-serif" xml:space="preserve" x="384" y="323" fill="#182421">Avery Patel</text>
+<text dominant-baseline="central" text-anchor="middle" style="font: 400 12px Instrument Sans, sans-serif" xml:space="preserve" x="384" y="346" fill="#182421">Project Coordinator</text>
+<path d="M518 299L730 299A8 8 0 0 1 738 307L738 359A8 8 0 0 1 730 367L518 367A8 8 0 0 1 510 359L510 307A8 8 0 0 1 518 299Z" fill="#fbebeb" stroke="#E15759" stroke-width="2" class="zr0-cls-1"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font: 650 15px Instrument Sans, sans-serif" xml:space="preserve" x="624" y="323" fill="#182421">Casey Ross</text>
+<text dominant-baseline="central" text-anchor="middle" style="font: 400 12px Instrument Sans, sans-serif" xml:space="preserve" x="624" y="346" fill="#182421">Support Specialist</text>
+<path d="M398 183L610 183A8 8 0 0 1 618 191L618 243A8 8 0 0 1 610 251L398 251A8 8 0 0 1 390 243L390 191A8 8 0 0 1 398 183Z" fill="#fdf1e6" stroke="#F28E2C" stroke-width="2" class="zr0-cls-2"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font: 650 15px Instrument Sans, sans-serif" xml:space="preserve" x="504" y="207" fill="#182421">Jordan Lee</text>
+<text dominant-baseline="central" text-anchor="middle" style="font: 400 12px Instrument Sans, sans-serif" xml:space="preserve" x="504" y="230" fill="#182421">Operations Lead</text>
+<path d="M278 67L490 67A8 8 0 0 1 498 75L498 127A8 8 0 0 1 490 135L278 135A8 8 0 0 1 270 127L270 75A8 8 0 0 1 278 67Z" fill="#eaeff4" stroke="#4E79A7" stroke-width="2" class="zr0-cls-1"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font: 650 15px Instrument Sans, sans-serif" xml:space="preserve" x="384" y="91" fill="#182421">Alex Morgan</text>
+<text dominant-baseline="central" text-anchor="middle" style="font: 400 12px Instrument Sans, sans-serif" x="384" y="114" fill="#182421">Director</text>
+<text dominant-baseline="central" text-anchor="middle" style="font: 400 21px Instrument Sans, sans-serif" xml:space="preserve" x="384" y="25" fill="#182421">an Org chart from Excel or CSV</text>
+<style ><![CDATA[
+.zr0-cls-0:hover {
+pointer-events:none;
+}
+.zr0-cls-1:hover {
+cursor:pointer;
+fill:rgba(255,255,255,1);
+}
+.zr0-cls-2:hover {
+cursor:pointer;
+fill:rgba(255,255,253,1);
+}
+
+]]>
+
+</style>
+</svg>

@@ -1,0 +1,37 @@
+<svg width="1600" height="1000" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" baseProfile="full" viewBox="0 0 800 500">
+<rect width="800" height="500" x="0" y="0" fill="#ffffff"></rect>
+<path d="M56 444.5L776 444.5" fill="none" pointer-events="visible" stroke="#e6eee9" class="zr0-cls-0"></path>
+<path d="M56 317.5L776 317.5" fill="none" pointer-events="visible" stroke="#e6eee9" class="zr0-cls-0"></path>
+<path d="M56 190.5L776 190.5" fill="none" pointer-events="visible" stroke="#e6eee9" class="zr0-cls-0"></path>
+<path d="M56 64.5L776 64.5" fill="none" pointer-events="visible" stroke="#e6eee9" class="zr0-cls-0"></path>
+<path d="M56.5 64L56.5 444" fill="none" pointer-events="visible" stroke="#e6eee9" class="zr0-cls-0"></path>
+<path d="M296.5 64L296.5 444" fill="none" pointer-events="visible" stroke="#e6eee9" class="zr0-cls-0"></path>
+<path d="M536.5 64L536.5 444" fill="none" pointer-events="visible" stroke="#e6eee9" class="zr0-cls-0"></path>
+<path d="M776.5 64L776.5 444" fill="none" pointer-events="visible" stroke="#e6eee9" class="zr0-cls-0"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Arial,sans-serif;" y="-6" transform="translate(56 49)" fill="#182421">Count</text>
+<path d="M56 444.5L776 444.5" fill="none" pointer-events="visible" stroke="#CFDAD3" stroke-linecap="round" class="zr0-cls-0"></path>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Arial,sans-serif;" transform="translate(48 444)" fill="#182421">0</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Arial,sans-serif;" transform="translate(48 317.3333)" fill="#182421">1</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Arial,sans-serif;" transform="translate(48 190.6667)" fill="#182421">2</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Arial,sans-serif;" transform="translate(48 64)" fill="#182421">3</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Arial,sans-serif;" y="6" transform="translate(176 452)" fill="#182421">Email</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Arial,sans-serif;" y="6" transform="translate(416 452)" fill="#182421">Search</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Arial,sans-serif;" y="6" transform="translate(656 452)" fill="#182421">Referral</text>
+<path d="M92 444l168 0l0 -380l-168 0Z" fill="#4E79A7" stroke="#182421" stroke-width="0" ecmeta_series_index="0" ecmeta_data_index="0" ecmeta_ssr_type="chart" class="zr0-cls-1"></path>
+<path d="M332 444l168 0l0 -253.3l-168 0Z" fill="#4E79A7" stroke="#182421" stroke-width="0" ecmeta_series_index="0" ecmeta_data_index="1" ecmeta_ssr_type="chart" class="zr0-cls-1"></path>
+<path d="M572 444l168 0l0 -126.7l-168 0Z" fill="#4E79A7" stroke="#182421" stroke-width="0" ecmeta_series_index="0" ecmeta_data_index="2" ecmeta_ssr_type="chart" class="zr0-cls-1"></path>
+<path d="M-71.7 -5l143.4 0l0 26l-143.4 0Z" transform="translate(400 20)" fill="rgb(0,0,0)" fill-opacity="0" stroke="#3c3c41" stroke-width="0" class="zr0-cls-0"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:16px;font-family:Arial,sans-serif;font-weight:600;" xml:space="preserve" y="8" transform="translate(400 20)" fill="#182421">a frequency chart</text>
+<style ><![CDATA[
+.zr0-cls-0:hover {
+pointer-events:none;
+}
+.zr0-cls-1:hover {
+cursor:pointer;
+fill:rgba(85,133,183,1);
+}
+
+]]>
+
+</style>
+</svg>

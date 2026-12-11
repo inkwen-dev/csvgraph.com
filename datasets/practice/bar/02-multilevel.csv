@@ -1,0 +1,21 @@
+Quarter,Region,Orders,Revenue
+2026-Q1,华东,20,900
+2026-Q1,"North, retail",21,1050
+2026-Q1,Long region name — wholesale,22,1200
+2026-Q1,"Online
+Partners",23,1350
+2026-Q2,华东,24,1500
+2026-Q2,"North, retail",,1650
+2026-Q2,Long region name — wholesale,26,-250
+2026-Q2,"Online
+Partners",27,1950
+2026-Q3,华东,28,2100
+2026-Q3,"North, retail",0,2250
+2026-Q3,Long region name — wholesale,30,2400
+2026-Q3,"Online
+Partners",31,2550
+2026-Q4,华东,32,2700
+2026-Q4,"North, retail",33,2850
+2026-Q4,Long region name — wholesale,34,3000
+2026-Q4,"Online
+Partners",35,3150

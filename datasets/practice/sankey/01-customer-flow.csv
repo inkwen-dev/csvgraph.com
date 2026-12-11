@@ -1,0 +1,7 @@
+Source,Target,Flow
+Search,Product,60
+Social,Product,40
+Product,Cart,70
+Product,Exit,30
+Cart,Buy,50
+Cart,Exit,20

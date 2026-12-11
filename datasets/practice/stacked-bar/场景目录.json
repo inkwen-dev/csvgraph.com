@@ -1,0 +1,165 @@
+{
+  "chart": "stacked-bar",
+  "family": "comparison",
+  "scenarios": [
+    {
+      "id": "stacked-bar-01",
+      "chart": "stacked-bar",
+      "scenario": "渠道总量",
+      "csv": "stacked-bar-01.csv",
+      "tsv": "stacked-bar-01.tsv",
+      "expected": {
+        "totals": [
+          50,
+          55
+        ],
+        "percentNorth": [
+          60,
+          40
+        ],
+        "percentSouth": [
+          72.72727272727273,
+          27.272727272727273
+        ]
+      },
+      "xlsx": "业务场景.xlsx",
+      "status": "fixture-written-not-product-tested",
+      "sheet": "stacked-bar-01",
+      "titles": {
+        "en": "Channel totals and shares",
+        "zh-CN": "渠道总量与占比"
+      },
+      "publicId": "stacked-bar--stacked-bar-01",
+      "outcome": "inspect-result"
+    },
+    {
+      "id": "stacked-bar-02",
+      "chart": "stacked-bar",
+      "scenario": "正负分堆",
+      "csv": "stacked-bar-02.csv",
+      "tsv": "stacked-bar-02.tsv",
+      "expected": {
+        "positive": [
+          30,
+          20
+        ],
+        "negative": [
+          -10,
+          -5
+        ],
+        "net": [
+          20,
+          15
+        ],
+        "percentError": "negative-value"
+      },
+      "xlsx": "业务场景.xlsx",
+      "status": "fixture-written-not-product-tested",
+      "sheet": "stacked-bar-02",
+      "titles": {
+        "en": "Separate positive and negative stacks",
+        "zh-CN": "正负分堆"
+      },
+      "publicId": "stacked-bar--stacked-bar-02",
+      "outcome": "inspect-result"
+    },
+    {
+      "id": "stacked-bar-03",
+      "chart": "stacked-bar",
+      "scenario": "缺测与零",
+      "csv": "stacked-bar-03.csv",
+      "tsv": "stacked-bar-03.tsv",
+      "expected": {
+        "knownTotals": [
+          20,
+          40
+        ],
+        "partial": [
+          false,
+          true
+        ],
+        "percentSouth": "gap"
+      },
+      "xlsx": "业务场景.xlsx",
+      "status": "fixture-written-not-product-tested",
+      "sheet": "stacked-bar-03",
+      "titles": {
+        "en": "Missing values versus zero",
+        "zh-CN": "缺测与零"
+      },
+      "publicId": "stacked-bar--stacked-bar-03",
+      "outcome": "inspect-result"
+    },
+    {
+      "id": "stacked-bar-04",
+      "chart": "stacked-bar",
+      "scenario": "重复类别",
+      "csv": "stacked-bar-04.csv",
+      "tsv": "stacked-bar-04.tsv",
+      "expected": {
+        "keepRows": 3,
+        "sumRows": 2,
+        "sumA": [
+          30,
+          10
+        ]
+      },
+      "xlsx": "业务场景.xlsx",
+      "status": "fixture-written-not-product-tested",
+      "sheet": "stacked-bar-04",
+      "titles": {
+        "en": "Repeated categories",
+        "zh-CN": "重复类别"
+      },
+      "publicId": "stacked-bar--stacked-bar-04",
+      "outcome": "inspect-result"
+    },
+    {
+      "id": "stacked-bar-05",
+      "chart": "stacked-bar",
+      "scenario": "零分母",
+      "csv": "stacked-bar-05.csv",
+      "tsv": "stacked-bar-05.tsv",
+      "expected": {
+        "percentA": "gap",
+        "percentB": [
+          50,
+          50
+        ]
+      },
+      "xlsx": "业务场景.xlsx",
+      "status": "fixture-written-not-product-tested",
+      "sheet": "stacked-bar-05",
+      "titles": {
+        "en": "Zero percentage denominator",
+        "zh-CN": "零百分比分母"
+      },
+      "publicId": "stacked-bar--stacked-bar-05",
+      "outcome": "inspect-result"
+    },
+    {
+      "id": "stacked-bar-06",
+      "chart": "stacked-bar",
+      "scenario": "汇总不能补零",
+      "csv": "stacked-bar-06.csv",
+      "tsv": "stacked-bar-06.tsv",
+      "expected": {
+        "sumA": [
+          30,
+          null
+        ],
+        "knownTotalA": 30,
+        "partialA": true
+      },
+      "xlsx": "业务场景.xlsx",
+      "status": "fixture-written-not-product-tested",
+      "sheet": "stacked-bar-06",
+      "titles": {
+        "en": "Missing values in aggregation",
+        "zh-CN": "汇总中的缺值"
+      },
+      "publicId": "stacked-bar--stacked-bar-06",
+      "outcome": "inspect-result"
+    }
+  ]
+}

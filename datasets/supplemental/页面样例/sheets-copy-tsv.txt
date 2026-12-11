@@ -1,0 +1,4 @@
+Product	Q1 Sales	Q2 Sales
+Alpha Phone	1200	1450
+Beta Tablet	890	910
+Gamma Watch	640	720

@@ -1,0 +1,40 @@
+<svg width="800" height="500" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" baseProfile="full" viewBox="0 0 800 500">
+<rect width="800" height="500" x="0" y="0" fill="#ffffff"></rect>
+<path d="M190 192L190 217" transform="translate(90 64)" fill="none" pointer-events="visible" stroke="#c7d5ce" class="zr24-cls-115"></path>
+<path d="M190 217" transform="translate(90 64)" fill="none" pointer-events="visible" stroke="#c7d5ce" class="zr24-cls-115"></path>
+<path d="M190 217L190 242" transform="translate(90 64)" fill="none" pointer-events="visible" stroke="#c7d5ce" class="zr24-cls-115"></path>
+<path d="M310 86L310 111" transform="translate(90 64)" fill="none" pointer-events="visible" stroke="#c7d5ce" class="zr24-cls-115"></path>
+<path d="M310 111L190 111" transform="translate(90 64)" fill="none" pointer-events="visible" stroke="#c7d5ce" class="zr24-cls-115"></path>
+<path d="M190 111L190 136" transform="translate(90 64)" fill="none" pointer-events="visible" stroke="#c7d5ce" class="zr24-cls-115"></path>
+<path d="M310 86L310 111" transform="translate(90 64)" fill="none" pointer-events="visible" stroke="#c7d5ce" class="zr24-cls-115"></path>
+<path d="M310 111L430 111" transform="translate(90 64)" fill="none" pointer-events="visible" stroke="#c7d5ce" class="zr24-cls-115"></path>
+<path d="M430 111L430 136" transform="translate(90 64)" fill="none" pointer-events="visible" stroke="#c7d5ce" class="zr24-cls-115"></path>
+<path d="M84 242L296 242A4 4 0 0 1 300 246L300 294A4 4 0 0 1 296 298L84 298A4 4 0 0 1 80 294L80 246A4 4 0 0 1 84 242Z" transform="translate(90 64)" fill="#f7faf9" stroke="#E15759" class="zr24-cls-116"></path>
+<path d="M82 246A2 2 0 0 1 84 248L84 292A2 2 0 0 1 82 294A2 2 0 0 1 80 292L80 248A2 2 0 0 1 82 246Z" transform="translate(90 64)" fill="#E15759" class="zr24-cls-115"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font: 14px Instrument Sans, sans-serif" x="190" y="261" transform="translate(90 64)" fill="#182421">Riley</text>
+<text dominant-baseline="central" text-anchor="middle" style="font: 12px Instrument Sans, sans-serif" x="190" y="280" transform="translate(90 64)" fill="#182421">Engineer</text>
+<path d="M84 136L296 136A4 4 0 0 1 300 140L300 188A4 4 0 0 1 296 192L84 192A4 4 0 0 1 80 188L80 140A4 4 0 0 1 84 136Z" transform="translate(90 64)" fill="#f7faf9" stroke="#F28E2C" class="zr24-cls-116"></path>
+<path d="M82 140A2 2 0 0 1 84 142L84 186A2 2 0 0 1 82 188A2 2 0 0 1 80 186L80 142A2 2 0 0 1 82 140Z" transform="translate(90 64)" fill="#F28E2C" class="zr24-cls-115"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font: 14px Instrument Sans, sans-serif" x="190" y="155" transform="translate(90 64)" fill="#182421">Sam</text>
+<text dominant-baseline="central" text-anchor="middle" style="font: 12px Instrument Sans, sans-serif" xml:space="preserve" x="190" y="174" transform="translate(90 64)" fill="#182421">Engineering lead</text>
+<path d="M324 136L536 136A4 4 0 0 1 540 140L540 188A4 4 0 0 1 536 192L324 192A4 4 0 0 1 320 188L320 140A4 4 0 0 1 324 136Z" transform="translate(90 64)" fill="#f7faf9" stroke="#F28E2C" class="zr24-cls-116"></path>
+<path d="M322 140A2 2 0 0 1 324 142L324 186A2 2 0 0 1 322 188A2 2 0 0 1 320 186L320 142A2 2 0 0 1 322 140Z" transform="translate(90 64)" fill="#F28E2C" class="zr24-cls-115"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font: 14px Instrument Sans, sans-serif" x="430" y="155" transform="translate(90 64)" fill="#182421">Jordan</text>
+<text dominant-baseline="central" text-anchor="middle" style="font: 12px Instrument Sans, sans-serif" xml:space="preserve" x="430" y="174" transform="translate(90 64)" fill="#182421">Marketing lead</text>
+<path d="M204 30L416 30A4 4 0 0 1 420 34L420 82A4 4 0 0 1 416 86L204 86A4 4 0 0 1 200 82L200 34A4 4 0 0 1 204 30Z" transform="translate(90 64)" fill="#f7faf9" stroke="#4E79A7" class="zr24-cls-116"></path>
+<path d="M202 34A2 2 0 0 1 204 36L204 80A2 2 0 0 1 202 82A2 2 0 0 1 200 80L200 36A2 2 0 0 1 202 34Z" transform="translate(90 64)" fill="#4E79A7" class="zr24-cls-115"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font: 14px Instrument Sans, sans-serif" x="310" y="49" transform="translate(90 64)" fill="#182421">Alex</text>
+<text dominant-baseline="central" text-anchor="middle" style="font: 12px Instrument Sans, sans-serif" x="310" y="68" transform="translate(90 64)" fill="#182421">CEO</text>
+<style ><![CDATA[
+.zr24-cls-115:hover {
+pointer-events:none;
+}
+.zr24-cls-116:hover {
+cursor:pointer;
+fill:rgba(255,255,255,1);
+}
+
+]]>
+
+</style>
+</svg>

@@ -1,0 +1,45 @@
+<svg width="800" height="500" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" baseProfile="full" viewBox="0 0 800 500">
+<rect width="800" height="500" x="0" y="0" fill="#ffffff"></rect>
+<path d="M56 444.5L776 444.5" fill="none" pointer-events="visible" stroke="#e6eee9" class="zr8-cls-36"></path>
+<path d="M56 375.5L776 375.5" fill="none" pointer-events="visible" stroke="#e6eee9" class="zr8-cls-36"></path>
+<path d="M56 306.5L776 306.5" fill="none" pointer-events="visible" stroke="#e6eee9" class="zr8-cls-36"></path>
+<path d="M56 237.5L776 237.5" fill="none" pointer-events="visible" stroke="#e6eee9" class="zr8-cls-36"></path>
+<path d="M56 168.5L776 168.5" fill="none" pointer-events="visible" stroke="#e6eee9" class="zr8-cls-36"></path>
+<path d="M56 99.5L776 99.5" fill="none" pointer-events="visible" stroke="#e6eee9" class="zr8-cls-36"></path>
+<path d="M56 30.5L776 30.5" fill="none" pointer-events="visible" stroke="#e6eee9" class="zr8-cls-36"></path>
+<path d="M56 444.5L776 444.5" fill="none" pointer-events="visible" stroke="#CFDAD3" stroke-linecap="round" class="zr8-cls-36"></path>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Instrument Sans, system-ui, -apple-system, Segoe UI, Helvetica Neue, Arial, sans-serif;" transform="translate(48 444)" fill="#182421">0</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Instrument Sans, system-ui, -apple-system, Segoe UI, Helvetica Neue, Arial, sans-serif;" transform="translate(48 375)" fill="#182421">5</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Instrument Sans, system-ui, -apple-system, Segoe UI, Helvetica Neue, Arial, sans-serif;" transform="translate(48 306)" fill="#182421">10</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Instrument Sans, system-ui, -apple-system, Segoe UI, Helvetica Neue, Arial, sans-serif;" transform="translate(48 237)" fill="#182421">15</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Instrument Sans, system-ui, -apple-system, Segoe UI, Helvetica Neue, Arial, sans-serif;" transform="translate(48 168)" fill="#182421">20</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Instrument Sans, system-ui, -apple-system, Segoe UI, Helvetica Neue, Arial, sans-serif;" transform="translate(48 99)" fill="#182421">25</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Instrument Sans, system-ui, -apple-system, Segoe UI, Helvetica Neue, Arial, sans-serif;" transform="translate(48 30)" fill="#182421">30</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Instrument Sans, system-ui, -apple-system, Segoe UI, Helvetica Neue, Arial, sans-serif;" xml:space="preserve" y="6" transform="translate(176 452)" fill="#182421">Class A</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Instrument Sans, system-ui, -apple-system, Segoe UI, Helvetica Neue, Arial, sans-serif;" xml:space="preserve" y="6" transform="translate(416 452)" fill="#182421">Class B</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Instrument Sans, system-ui, -apple-system, Segoe UI, Helvetica Neue, Arial, sans-serif;" xml:space="preserve" y="6" transform="translate(656 452)" fill="#182421">Class C</text>
+<path d="M152 278.4L200 278.4L200 168L152 168ZM176 333.6L176 278.4M176 99L176 168M152 333.6L200 333.6M152 99L200 99M152 223.2L200 223.2" fill="rgb(78,121,167)" fill-opacity="0.18" stroke="#4E79A7" stroke-width="2" ecmeta_series_index="0" ecmeta_data_index="0" ecmeta_ssr_type="chart" class="zr8-cls-37"></path>
+<path d="M392 209.4L440 209.4L440 99L392 99ZM416 278.4L416 209.4M416 30L416 99M392 278.4L440 278.4M392 30L440 30M392 154.2L440 154.2" fill="rgb(78,121,167)" fill-opacity="0.18" stroke="#4E79A7" stroke-width="2" ecmeta_series_index="0" ecmeta_data_index="1" ecmeta_ssr_type="chart" class="zr8-cls-37"></path>
+<path d="M632 237L680 237L680 112.8L632 112.8ZM656 306L656 237M656 43.8L656 112.8M632 306L680 306M632 43.8L680 43.8M632 168L680 168" fill="rgb(78,121,167)" fill-opacity="0.18" stroke="#4E79A7" stroke-width="2" ecmeta_series_index="0" ecmeta_data_index="2" ecmeta_ssr_type="chart" class="zr8-cls-37"></path>
+<path d="M-5 -5l101.1 0l0 26l-101.1 0Z" transform="translate(354.44 5)" fill="rgb(0,0,0)" fill-opacity="0" stroke="#b7b9be" stroke-width="0" class="zr8-cls-36"></path>
+<path d="M3.5 0L21.5 0A3.5 3.5 0 0 1 25 3.5L25 10.5A3.5 3.5 0 0 1 21.5 14L3.5 14A3.5 3.5 0 0 1 0 10.5L0 3.5A3.5 3.5 0 0 1 3.5 0Z" transform="translate(355.44 6)" fill="#4E79A7" stroke="#4E79A7" stroke-width="2" stroke-linecap="butt" stroke-miterlimit="10" ecmeta_series_index="0" ecmeta_data_index="0" ecmeta_ssr_type="legend" ecmeta_silent="true" class="zr8-cls-36"></path>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Instrument Sans, system-ui, -apple-system, Segoe UI, Helvetica Neue, Arial, sans-serif;" x="30" y="7" transform="translate(355.44 6)" fill="#182421">Distribution</text>
+<path d="M-1 -1l91.1 0l0 16l-91.1 0Z" transform="translate(355.44 6)" fill="none" pointer-events="visible" ecmeta_series_index="0" ecmeta_data_index="0" ecmeta_ssr_type="legend" class="zr8-cls-38"></path>
+<style ><![CDATA[
+.zr8-cls-36:hover {
+pointer-events:none;
+}
+.zr8-cls-37:hover {
+cursor:pointer;
+fill:rgba(85,133,183,0.18);
+stroke-width:2;
+}
+.zr8-cls-38:hover {
+cursor:pointer;
+fill:rgba(0,0,0,0);
+}
+
+]]>
+
+</style>
+</svg>

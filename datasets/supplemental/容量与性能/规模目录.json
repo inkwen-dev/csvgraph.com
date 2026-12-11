@@ -1,0 +1,57 @@
+{
+  "seed": 20261205,
+  "currentLimits": {
+    "dataRows": 2000,
+    "columns": 50,
+    "cells": 50000,
+    "fileBytes": 5242880
+  },
+  "cases": [
+    {
+      "file": "rows-10000.csv",
+      "rows": 10000,
+      "columns": 2,
+      "bytes": 87804,
+      "expected": "too_many_rows",
+      "purpose": "当前越限拒绝；未来扩容性能评估，不是支持承诺"
+    },
+    {
+      "file": "rows-30000.csv",
+      "rows": 30000,
+      "columns": 2,
+      "bytes": 285604,
+      "expected": "too_many_rows",
+      "purpose": "当前越限拒绝；未来扩容性能评估，不是支持承诺"
+    },
+    {
+      "file": "rows-50000.csv",
+      "rows": 50000,
+      "columns": 2,
+      "bytes": 483404,
+      "expected": "too_many_rows",
+      "purpose": "当前越限拒绝；未来扩容性能评估，不是支持承诺"
+    },
+    {
+      "file": "rows-100000.csv",
+      "rows": 100000,
+      "columns": 2,
+      "bytes": 977905,
+      "expected": "too_many_rows",
+      "purpose": "当前越限拒绝；未来扩容性能评估，不是支持承诺"
+    },
+    {
+      "file": "rows-200000.csv",
+      "rows": 200000,
+      "columns": 2,
+      "bytes": 2066905,
+      "expected": "too_many_rows",
+      "purpose": "当前越限拒绝；未来扩容性能评估，不是支持承诺"
+    }
+  ],
+  "byteBoundaries": [
+    5242879,
+    5242880,
+    5242881
+  ],
+  "note": "字节边界由现有浏览器旅程临时生成，不在仓库保存三份5MiB重复文件。"
+}

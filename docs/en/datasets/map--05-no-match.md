@@ -1,0 +1,35 @@
+# No matching countries
+
+[简体中文](../../zh-CN/datasets/map--05-no-match.md)
+
+Use this example to explore world maps. Read the chart guide before changing settings.
+
+**Rows:** 1. **Sheet:** `05-no-match`.
+
+[CSV](../../../datasets/practice/map/05-no-match.csv) | [TSV](../../../datasets/practice/map/05-no-match.tsv) | [Excel](../../../datasets/practice/map/业务场景.xlsx)
+
+On GitHub select Download raw file. For CSV/TSV you can select Raw and copy the text. TSV is for pasting, not file upload.
+
+## Columns and meaning
+
+`Country`, `Value`
+
+Country names or supported two/three-letter codes and one numeric measure per row. This is not a latitude/longitude point map.
+
+Synthetic numeric quantities have illustrative units unless the column states a count, date, percentage or duration. Keep one consistent unit within each selected measure; no currency conversion is performed.
+
+## Setup and expected behavior
+
+[Chart instructions](../charts/map.md)
+
+This input is deliberately invalid. Expect a clear error and disabled export until corrected. Replace it with the first valid dataset to check recovery.
+
+## Independent check values
+
+The exact check structure is supplied below; these are expected outcomes, not additional rows to plot. False/true indicate whether a condition is expected. Null means missing. A sum in the check can be calculated in your spreadsheet.
+
+| Check | Expected result |
+| --- | --- |
+| Error | `"map_unknown"` |
+
+[Back to examples](../datasets.md#map)

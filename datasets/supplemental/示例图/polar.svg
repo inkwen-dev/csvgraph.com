@@ -1,0 +1,37 @@
+<svg width="800" height="500" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" baseProfile="full" viewBox="0 0 800 500">
+<rect width="800" height="500" x="0" y="0" fill="#ffffff"></rect>
+<path d="M400 265.5A0 0 0 1 1 400 265.5A0 0 0 0 1 400 265.5M439.5 265.5A39.5 39.5 0 1 1 439.3 261.6A39.5 39.5 0 0 1 439.5 265.5M479 265.5A79 79 0 1 1 478.6 257.6A79 79 0 0 1 479 265.5M518.5 265.5A118.5 118.5 0 1 1 517.9 253.7A118.5 118.5 0 0 1 518.5 265.5M558 265.5A158 158 0 1 1 557.2 249.7A158 158 0 0 1 558 265.5M597.5 265.5A197.5 197.5 0 1 1 596.5 245.8A197.5 197.5 0 0 1 597.5 265.5" fill="none" pointer-events="visible" stroke="#d7e2dd" class="zr13-cls-58"></path>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Arial,sans-serif;" x="577.9682204777022" y="156.75" fill="#182421">Search</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Arial,sans-serif;" x="400" y="477" fill="#182421">Direct</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Arial,sans-serif;" x="222.03177952229788" y="156.74999999999997" fill="#182421">Email</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Arial,sans-serif;" transform="translate(392 265.5)" fill="#182421">0</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Arial,sans-serif;" transform="translate(392 226)" fill="#182421">10</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Arial,sans-serif;" transform="translate(392 186.5)" fill="#182421">20</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Arial,sans-serif;" transform="translate(392 147)" fill="#182421">30</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Arial,sans-serif;" transform="translate(392 107.5)" fill="#182421">40</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Arial,sans-serif;" transform="translate(392 68)" fill="#182421">50</text>
+<path d="M400 68A197.5 197.5 0 0 1 571 364.3L400 265.5Z" fill="#4E79A7" stroke="#ffffff" stroke-width="0" ecmeta_series_index="0" ecmeta_data_index="0" ecmeta_ssr_type="chart" class="zr13-cls-59"></path>
+<path d="M502.6 324.8A118.5 118.5 0 0 1 297.4 324.7L400 265.5Z" fill="#F28E2C" stroke="#ffffff" stroke-width="0" ecmeta_series_index="0" ecmeta_data_index="1" ecmeta_ssr_type="chart" class="zr13-cls-60"></path>
+<path d="M331.6 305A79 79 0 0 1 400 186.5L400 265.5Z" fill="#E15759" stroke="#ffffff" stroke-width="0" ecmeta_series_index="0" ecmeta_data_index="2" ecmeta_ssr_type="chart" class="zr13-cls-61"></path>
+<path d="M-5 -5l10 0l0 10l-10 0Z" transform="translate(400 9)" fill="rgb(0,0,0)" fill-opacity="0" stroke="#b7b9be" stroke-width="0" class="zr13-cls-58"></path>
+<style ><![CDATA[
+.zr13-cls-58:hover {
+pointer-events:none;
+}
+.zr13-cls-59:hover {
+cursor:pointer;
+fill:rgba(85,133,183,1);
+}
+.zr13-cls-60:hover {
+cursor:pointer;
+fill:rgba(255,156,48,1);
+}
+.zr13-cls-61:hover {
+cursor:pointer;
+fill:rgba(247,95,97,1);
+}
+
+]]>
+
+</style>
+</svg>

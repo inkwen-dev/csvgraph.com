@@ -1,0 +1,235 @@
+{
+  "chart": "pie",
+  "family": "basic",
+  "scenarios": [
+    {
+      "id": "pie-01-channels",
+      "chart": "pie",
+      "sheet": "01-channels",
+      "title": "网站渠道：流量份额",
+      "csv": "01-channels.csv",
+      "tsv": "01-channels.tsv",
+      "workbook": "业务场景.xlsx",
+      "headers": [
+        "Channel",
+        "Sessions"
+      ],
+      "mapping": {
+        "label": "Channel",
+        "value": "Sessions"
+      },
+      "expected": {
+        "rows": 6,
+        "parsedRows": 6,
+        "columns": 2,
+        "total": 1000.0,
+        "positiveSlices": 5,
+        "values": [
+          500.0,
+          300.0,
+          120.0,
+          50.0,
+          30.0,
+          0.0
+        ]
+      },
+      "checks": [
+        "总数1000，Search50%，零类无非零扇区",
+        "名称、颜色、图例和百分比"
+      ],
+      "titles": {
+        "en": "Share of traffic by source",
+        "zh-CN": "访问渠道占比"
+      },
+      "publicId": "pie--pie-01-channels",
+      "outcome": "inspect-result",
+      "data": [
+        [
+          "Search",
+          500
+        ],
+        [
+          "Direct",
+          300
+        ],
+        [
+          "Email",
+          120
+        ],
+        [
+          "Social",
+          50
+        ],
+        [
+          "Referral",
+          30
+        ],
+        [
+          "Unused",
+          0
+        ]
+      ]
+    },
+    {
+      "id": "pie-02-budget",
+      "chart": "pie",
+      "sheet": "02-budget",
+      "title": "年度预算：12类支出",
+      "csv": "02-budget.csv",
+      "tsv": "02-budget.tsv",
+      "workbook": "业务场景.xlsx",
+      "headers": [
+        "Category",
+        "Amount"
+      ],
+      "mapping": {
+        "label": "Category",
+        "value": "Amount"
+      },
+      "expected": {
+        "rows": 12,
+        "parsedRows": 12,
+        "columns": 2,
+        "total": 3642.0,
+        "positiveSlices": 12,
+        "values": [
+          100.0,
+          137.0,
+          174.0,
+          211.0,
+          248.0,
+          285.0,
+          322.0,
+          359.0,
+          396.0,
+          433.0,
+          470.0,
+          507.0
+        ]
+      },
+      "checks": [
+        "摘要全量查看，标签数量上限",
+        "角度、间距、圆角、内半径与拉开不改总额"
+      ],
+      "titles": {
+        "en": "Twelve budget categories",
+        "zh-CN": "12类预算构成"
+      },
+      "publicId": "pie--pie-02-budget",
+      "outcome": "inspect-result",
+      "data": [
+        [
+          "Budget category 1",
+          100
+        ],
+        [
+          "Budget category 2",
+          137
+        ],
+        [
+          "Budget category 3",
+          174
+        ],
+        [
+          "Budget category 4",
+          211
+        ],
+        [
+          "Budget category 5",
+          248
+        ],
+        [
+          "Budget category 6",
+          285
+        ],
+        [
+          "Budget category 7",
+          322
+        ],
+        [
+          "Budget category 8",
+          359
+        ],
+        [
+          "Budget category 9",
+          396
+        ],
+        [
+          "Budget category 10",
+          433
+        ],
+        [
+          "Budget category 11",
+          470
+        ],
+        [
+          "Budget category 12",
+          507
+        ]
+      ]
+    },
+    {
+      "id": "pie-03-small-slices",
+      "chart": "pie",
+      "sheet": "03-small-slices",
+      "title": "大小悬殊：极小份额和长标签",
+      "csv": "03-small-slices.csv",
+      "tsv": "03-small-slices.tsv",
+      "workbook": "业务场景.xlsx",
+      "headers": [
+        "Segment",
+        "Value"
+      ],
+      "mapping": {
+        "label": "Segment",
+        "value": "Value"
+      },
+      "expected": {
+        "rows": 5,
+        "parsedRows": 5,
+        "columns": 2,
+        "total": 1000.0,
+        "positiveSlices": 4,
+        "values": [
+          990.0,
+          8.0,
+          1.0,
+          1.0,
+          0.0
+        ]
+      },
+      "checks": [
+        "99:0.8:0.1:0.1，间距不会吞掉正值扇区",
+        "390px和最大拉开；静态下载不含瞬时悬停"
+      ],
+      "titles": {
+        "en": "One large share and tiny slices",
+        "zh-CN": "大份额与极小扇区"
+      },
+      "publicId": "pie--pie-03-small-slices",
+      "outcome": "inspect-result",
+      "data": [
+        [
+          "Main segment",
+          990
+        ],
+        [
+          "Small, tagged segment",
+          8
+        ],
+        [
+          "微小份额",
+          1
+        ],
+        [
+          "Another small segment",
+          1
+        ],
+        [
+          "Zero",
+          0
+        ]
+      ]
+    }
+  ]
+}

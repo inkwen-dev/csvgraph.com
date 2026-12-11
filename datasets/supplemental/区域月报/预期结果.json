@@ -1,0 +1,137 @@
+{
+  "header": [
+    "Month",
+    "Region",
+    "Orders",
+    "Revenue"
+  ],
+  "clean": {
+    "orders": [
+      12,
+      8,
+      15
+    ],
+    "revenue": [
+      1200,
+      900,
+      1800
+    ],
+    "ordersSum": 35,
+    "revenueSum": 3900
+  },
+  "business": {
+    "orders": [
+      15,
+      12,
+      8,
+      0,
+      null,
+      -2
+    ],
+    "revenue": [
+      1800,
+      1200,
+      900,
+      0,
+      400,
+      -250
+    ],
+    "ordersSum": 33,
+    "revenueSum": 4050
+  },
+  "capacity": [
+    {
+      "id": "rows-1999x3",
+      "rows": 1999,
+      "columns": 3,
+      "cells": 5997,
+      "expected": "accepted",
+      "file": "../../04-容量与性能/边界/rows-1999x3.csv"
+    },
+    {
+      "id": "rows-2000x3",
+      "rows": 2000,
+      "columns": 3,
+      "cells": 6000,
+      "expected": "accepted",
+      "file": "../../04-容量与性能/边界/rows-2000x3.csv"
+    },
+    {
+      "id": "rows-2001x3",
+      "rows": 2001,
+      "columns": 3,
+      "cells": 6003,
+      "expected": "too_many_rows",
+      "file": "../../04-容量与性能/边界/rows-2001x3.csv"
+    },
+    {
+      "id": "cols-3x49",
+      "rows": 3,
+      "columns": 49,
+      "cells": 147,
+      "expected": "accepted",
+      "file": "../../04-容量与性能/边界/cols-3x49.csv"
+    },
+    {
+      "id": "cols-3x50",
+      "rows": 3,
+      "columns": 50,
+      "cells": 150,
+      "expected": "accepted",
+      "file": "../../04-容量与性能/边界/cols-3x50.csv"
+    },
+    {
+      "id": "cols-3x51",
+      "rows": 3,
+      "columns": 51,
+      "cells": 153,
+      "expected": "too_many_columns",
+      "file": "../../04-容量与性能/边界/cols-3x51.csv"
+    },
+    {
+      "id": "cells-1999x25",
+      "rows": 1999,
+      "columns": 25,
+      "cells": 49975,
+      "expected": "accepted",
+      "file": "../../04-容量与性能/边界/cells-1999x25.csv"
+    },
+    {
+      "id": "cells-2000x25",
+      "rows": 2000,
+      "columns": 25,
+      "cells": 50000,
+      "expected": "accepted",
+      "file": "../../04-容量与性能/边界/cells-2000x25.csv"
+    },
+    {
+      "id": "cells-1961x26",
+      "rows": 1961,
+      "columns": 26,
+      "cells": 50986,
+      "expected": "too_many_cells",
+      "file": "../../04-容量与性能/边界/cells-1961x26.csv"
+    },
+    {
+      "id": "stress-10000x3",
+      "rows": 10000,
+      "columns": 3,
+      "cells": 30000,
+      "expected": "too_many_rows"
+    },
+    {
+      "id": "stress-30000x3",
+      "rows": 30000,
+      "columns": 3,
+      "cells": 90000,
+      "expected": "too_many_rows"
+    },
+    {
+      "id": "stress-50000x3",
+      "rows": 50000,
+      "columns": 3,
+      "cells": 150000,
+      "expected": "too_many_rows"
+    }
+  ]
+}

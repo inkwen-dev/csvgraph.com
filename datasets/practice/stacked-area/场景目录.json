@@ -1,0 +1,163 @@
+{
+  "chart": "stacked-area",
+  "family": "comparison",
+  "scenarios": [
+    {
+      "id": "stacked-area-01",
+      "chart": "stacked-area",
+      "scenario": "已知累计层",
+      "csv": "stacked-area-01.csv",
+      "tsv": "stacked-area-01.tsv",
+      "expected": {
+        "totals": [
+          30,
+          45,
+          42
+        ],
+        "storeThickness": [
+          10,
+          15,
+          18
+        ]
+      },
+      "xlsx": "业务场景.xlsx",
+      "status": "fixture-written-not-product-tested",
+      "sheet": "stacked-area-01",
+      "titles": {
+        "en": "Known cumulative layers",
+        "zh-CN": "已知累计层"
+      },
+      "publicId": "stacked-area--stacked-area-01",
+      "outcome": "inspect-result"
+    },
+    {
+      "id": "stacked-area-02",
+      "chart": "stacked-area",
+      "scenario": "不等时间间隔",
+      "csv": "stacked-area-02.csv",
+      "tsv": "stacked-area-02.tsv",
+      "expected": {
+        "categoryIntervals": [
+          1,
+          1
+        ],
+        "timeIntervalsDays": [
+          1,
+          6
+        ],
+        "totals": [
+          15,
+          30,
+          45
+        ]
+      },
+      "xlsx": "业务场景.xlsx",
+      "status": "fixture-written-not-product-tested",
+      "sheet": "stacked-area-02",
+      "titles": {
+        "en": "Unequal time intervals",
+        "zh-CN": "不等时间间隔"
+      },
+      "publicId": "stacked-area--stacked-area-02",
+      "outcome": "inspect-result"
+    },
+    {
+      "id": "stacked-area-03",
+      "chart": "stacked-area",
+      "scenario": "重复连续X",
+      "csv": "stacked-area-03.csv",
+      "tsv": "stacked-area-03.tsv",
+      "expected": {
+        "timeKeepError": "duplicate-x",
+        "sumFirst": [
+          30,
+          15
+        ],
+        "categoryRows": 3
+      },
+      "xlsx": "业务场景.xlsx",
+      "status": "fixture-written-not-product-tested",
+      "sheet": "stacked-area-03",
+      "titles": {
+        "en": "Repeated continuous X",
+        "zh-CN": "重复连续横轴值"
+      },
+      "publicId": "stacked-area--stacked-area-03",
+      "outcome": "inspect-result"
+    },
+    {
+      "id": "stacked-area-04",
+      "chart": "stacked-area",
+      "scenario": "缺测与补零",
+      "csv": "stacked-area-04.csv",
+      "tsv": "stacked-area-04.tsv",
+      "expected": {
+        "gapTotals": [
+          30,
+          null,
+          42
+        ],
+        "zeroTotals": [
+          30,
+          30,
+          42
+        ],
+        "originalCellPreserved": true
+      },
+      "xlsx": "业务场景.xlsx",
+      "status": "fixture-written-not-product-tested",
+      "sheet": "stacked-area-04",
+      "titles": {
+        "en": "Gaps versus explicit zero filling",
+        "zh-CN": "断点与明确补零"
+      },
+      "publicId": "stacked-area--stacked-area-04",
+      "outcome": "inspect-result"
+    },
+    {
+      "id": "stacked-area-05",
+      "chart": "stacked-area",
+      "scenario": "负值拒绝",
+      "csv": "stacked-area-05.csv",
+      "tsv": "stacked-area-05.tsv",
+      "expected": {
+        "error": "negative-value",
+        "export": false
+      },
+      "xlsx": "业务场景.xlsx",
+      "status": "fixture-written-not-product-tested",
+      "sheet": "stacked-area-05",
+      "titles": {
+        "en": "Reject negative parts",
+        "zh-CN": "拒绝负组成"
+      },
+      "publicId": "stacked-area--stacked-area-05",
+      "outcome": "correction-required"
+    },
+    {
+      "id": "stacked-area-06",
+      "chart": "stacked-area",
+      "scenario": "乱序与零分母",
+      "csv": "stacked-area-06.csv",
+      "tsv": "stacked-area-06.tsv",
+      "expected": {
+        "numberUnsortedError": "x-not-increasing",
+        "sortByX": [
+          1,
+          2,
+          3
+        ],
+        "percentZero": "gap"
+      },
+      "xlsx": "业务场景.xlsx",
+      "status": "fixture-written-not-product-tested",
+      "sheet": "stacked-area-06",
+      "titles": {
+        "en": "Unsorted X and zero totals",
+        "zh-CN": "乱序横轴与零总量"
+      },
+      "publicId": "stacked-area--stacked-area-06",
+      "outcome": "inspect-result"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+<svg width="1600" height="1000" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" baseProfile="full" viewBox="0 0 800 500">
+<rect width="800" height="500" x="0" y="0" fill="#ffffff"></rect>
+<path d="M56 444.5L776 444.5" fill="none" pointer-events="visible" stroke="#e6eee9" class="zr0-cls-0"></path>
+<path d="M56 380.5L776 380.5" fill="none" pointer-events="visible" stroke="#e6eee9" class="zr0-cls-0"></path>
+<path d="M56 317.5L776 317.5" fill="none" pointer-events="visible" stroke="#e6eee9" class="zr0-cls-0"></path>
+<path d="M56 254.5L776 254.5" fill="none" pointer-events="visible" stroke="#e6eee9" class="zr0-cls-0"></path>
+<path d="M56 190.5L776 190.5" fill="none" pointer-events="visible" stroke="#e6eee9" class="zr0-cls-0"></path>
+<path d="M56 127.5L776 127.5" fill="none" pointer-events="visible" stroke="#e6eee9" class="zr0-cls-0"></path>
+<path d="M56 64.5L776 64.5" fill="none" pointer-events="visible" stroke="#e6eee9" class="zr0-cls-0"></path>
+<path d="M56 444.5L776 444.5" fill="none" pointer-events="visible" stroke="#CFDAD3" stroke-linecap="round" class="zr0-cls-0"></path>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Arial,sans-serif;" transform="translate(48 444)" fill="#182421">0</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Arial,sans-serif;" transform="translate(48 380.6667)" fill="#182421">5</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Arial,sans-serif;" transform="translate(48 317.3333)" fill="#182421">10</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Arial,sans-serif;" transform="translate(48 254)" fill="#182421">15</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Arial,sans-serif;" transform="translate(48 190.6667)" fill="#182421">20</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Arial,sans-serif;" transform="translate(48 127.3333)" fill="#182421">25</text>
+<text dominant-baseline="central" text-anchor="end" style="font-size:12px;font-family:Arial,sans-serif;" transform="translate(48 64)" fill="#182421">30</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Arial,sans-serif;" xml:space="preserve" y="6" transform="translate(176 452)" fill="#182421">Class A</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Arial,sans-serif;" xml:space="preserve" y="6" transform="translate(416 452)" fill="#182421">Class B</text>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:12px;font-family:Arial,sans-serif;" xml:space="preserve" y="6" transform="translate(656 452)" fill="#182421">Class C</text>
+<path d="M152 292L200 292L200 190.7L152 190.7ZM176 342.7L176 292M176 127.3L176 190.7M152 342.7L200 342.7M152 127.3L200 127.3M152 241.3L200 241.3" fill="rgb(78,121,167)" fill-opacity="0.18" stroke="#4E79A7" stroke-width="2" ecmeta_series_index="0" ecmeta_data_index="0" ecmeta_ssr_type="chart" class="zr0-cls-1"></path>
+<path d="M392 228.7L440 228.7L440 127.3L392 127.3ZM416 292L416 228.7M416 64L416 127.3M392 292L440 292M392 64L440 64M392 178L440 178" fill="rgb(78,121,167)" fill-opacity="0.18" stroke="#4E79A7" stroke-width="2" ecmeta_series_index="0" ecmeta_data_index="1" ecmeta_ssr_type="chart" class="zr0-cls-1"></path>
+<path d="M632 254L680 254L680 140L632 140ZM656 317.3L656 254M656 76.7L656 140M632 317.3L680 317.3M632 76.7L680 76.7M632 190.7L680 190.7" fill="rgb(78,121,167)" fill-opacity="0.18" stroke="#4E79A7" stroke-width="2" ecmeta_series_index="0" ecmeta_data_index="2" ecmeta_ssr_type="chart" class="zr0-cls-1"></path>
+<path d="M-5 -5l101 0l0 26l-101 0Z" transform="translate(354.4883 5)" fill="rgb(0,0,0)" fill-opacity="0" stroke="#b7b9be" stroke-width="0" class="zr0-cls-0"></path>
+<path d="M3.5 0L21.5 0A3.5 3.5 0 0 1 25 3.5L25 10.5A3.5 3.5 0 0 1 21.5 14L3.5 14A3.5 3.5 0 0 1 0 10.5L0 3.5A3.5 3.5 0 0 1 3.5 0Z" transform="translate(355.4883 6)" fill="#4E79A7" stroke="#4E79A7" stroke-width="2" stroke-linecap="butt" stroke-miterlimit="10" ecmeta_series_index="0" ecmeta_data_index="0" ecmeta_ssr_type="legend" ecmeta_silent="true" class="zr0-cls-0"></path>
+<text dominant-baseline="central" text-anchor="start" style="font-size:12px;font-family:Arial,sans-serif;" x="30" y="7" transform="translate(355.4883 6)" fill="#182421">Distribution</text>
+<path d="M-1 -1l91 0l0 16l-91 0Z" transform="translate(355.4883 6)" fill="none" pointer-events="visible" ecmeta_series_index="0" ecmeta_data_index="0" ecmeta_ssr_type="legend" class="zr0-cls-2"></path>
+<path d="M-42.8 -5l85.6 0l0 26l-85.6 0Z" transform="translate(400 20)" fill="rgb(0,0,0)" fill-opacity="0" stroke="#3c3c41" stroke-width="0" class="zr0-cls-0"></path>
+<text dominant-baseline="central" text-anchor="middle" style="font-size:16px;font-family:Arial,sans-serif;font-weight:600;" xml:space="preserve" y="8" transform="translate(400 20)" fill="#182421">a box plot</text>
+<style ><![CDATA[
+.zr0-cls-0:hover {
+pointer-events:none;
+}
+.zr0-cls-1:hover {
+cursor:pointer;
+fill:rgba(85,133,183,0.18);
+stroke-width:2;
+}
+.zr0-cls-2:hover {
+cursor:pointer;
+fill:rgba(0,0,0,0);
+}
+
+]]>
+
+</style>
+</svg>

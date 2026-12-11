@@ -1,0 +1,15 @@
+{
+  "default": "en",
+  "languages": [
+    {
+      "id": "en",
+      "name": "English",
+      "home": "README.md"
+    },
+    {
+      "id": "zh-CN",
+      "name": "简体中文",
+      "home": "README.zh-CN.md"
+    }
+  ]
+}
